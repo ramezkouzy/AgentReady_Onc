@@ -14,3 +14,4 @@ reproduced_results/
 expanded_audit/runs/
 *.inspect.ndjson
 *.log
+reproduced_recovery_results/

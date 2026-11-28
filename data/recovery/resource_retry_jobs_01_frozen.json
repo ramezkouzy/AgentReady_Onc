@@ -1,0 +1,86 @@
+[
+  {
+    "kind": "robots",
+    "url": "https://www.uchicagomedicine.org/robots.txt",
+    "page_ids": [
+      "p-a1cf170a097c9b75",
+      "p-baec6ce650b61d08"
+    ],
+    "rate_keys": [
+      "https://www.uchicagomedicine.org",
+      "uchicagomedicine.org"
+    ],
+    "headers": {
+      "Accept": "text/plain"
+    },
+    "job_id": "robots-3b8405932dc6914a895d--retry1",
+    "retry_of_job_id": "robots-3b8405932dc6914a895d"
+  },
+  {
+    "kind": "markdown",
+    "url": "https://www.centralfloridahealth.org/",
+    "page_ids": [
+      "p-a31e254ec49619d7"
+    ],
+    "rate_keys": [
+      "centralfloridahealth.org",
+      "https://www.centralfloridahealth.org"
+    ],
+    "headers": {
+      "Accept": "text/markdown"
+    },
+    "job_id": "markdown-4cb0d4c2720708234db3--retry1",
+    "retry_of_job_id": "markdown-4cb0d4c2720708234db3"
+  },
+  {
+    "kind": "sitemap",
+    "url": "https://www.meritushealth.com/sitemap.xml",
+    "page_ids": [
+      "p-2fba4ce04991c76d"
+    ],
+    "rate_keys": [
+      "https://www.meritushealth.com",
+      "meritushealth.com"
+    ],
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "job_id": "sitemap-f51faf5fa11900a6ad88--retry1",
+    "retry_of_job_id": "sitemap-f51faf5fa11900a6ad88"
+  },
+  {
+    "kind": "sitemap",
+    "url": "https://www.christushealth.org/sitemap.xml",
+    "page_ids": [
+      "p-22b2e16512187ff9",
+      "p-70be635e9d494016",
+      "p-ad52ac80c6a8157a"
+    ],
+    "rate_keys": [
+      "christushealth.org",
+      "https://www.christushealth.org"
+    ],
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "job_id": "sitemap-2c2e4a3d13b65430ed95--retry1",
+    "retry_of_job_id": "sitemap-2c2e4a3d13b65430ed95"
+  },
+  {
+    "kind": "api_catalog",
+    "url": "https://iuhealth.org/.well-known/api-catalog",
+    "page_ids": [
+      "p-69163397987ae8b8",
+      "p-c9139bba4ce2a8a4"
+    ],
+    "rate_keys": [
+      "https://iuhealth.org",
+      "iuhealth.org"
+    ],
+    "headers": {
+      "Accept": "application/linkset+json, application/json"
+    },
+    "job_id": "api_catalog-99d5f640ef5cb9ab7588--retry1",
+    "retry_of_job_id": "api_catalog-99d5f640ef5cb9ab7588"
+  }
+]

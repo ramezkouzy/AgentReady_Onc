@@ -1,0 +1,24 @@
+{
+  "title": "Updated CoC/NCI website audit analysis",
+  "images": 6,
+  "tables": 24,
+  "viewport": 1440,
+  "documentWidth": 1440,
+  "headings": [
+    "Recovery audit: archives and targeted missing-variable checks",
+    "Supplemented four-domain aggregate composite",
+    "Retained vendor-score and component analyses",
+    "Cohort and observation coverage",
+    "Score and content summaries",
+    "Page components",
+    "Cloudflare and Lighthouse checks",
+    "Institutional comparisons",
+    "Score alignment",
+    "Adjusted associations",
+    "Model sample coverage and sensitivity tests",
+    "Planned endpoints and limits",
+    "Methods and reproducibility"
+  ],
+  "imagesLoaded": true,
+  "external_requests": 0
+}

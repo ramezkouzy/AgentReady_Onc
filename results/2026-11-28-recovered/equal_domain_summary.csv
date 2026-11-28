@@ -1,0 +1,6 @@
+unit,metric,n,mean,median,q1,q3
+"Mapped registrable domain, mean of its linked program observations",Lighthouse agentic category (0–100),575,61.363306485620384,50.0,48.0,96.5
+"Mapped registrable domain, mean of its linked program observations",Lighthouse accessibility (0–100),575,92.16963638539112,95.0,88.0,98.16666666666666
+"Mapped registrable domain, mean of its linked program observations",Cloudflare seven-check Content Site profile (0–100),424,38.25082904516867,43.0,43.0,43.0
+"Mapped registrable domain, mean of its linked program observations",Same-navigation initial HTML token coverage (%),557,89.03810665505965,99.0178209801539,88.75584112149534,100.0
+"Mapped registrable domain, mean of its linked program observations",Separate HTTP rendered-token coverage (%),476,86.01200589843916,98.59891053638907,86.60554561717353,100.0

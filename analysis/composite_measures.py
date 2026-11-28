@@ -19,7 +19,7 @@ TRAINING=['gptbot','claudebot','ccbot']
 def origin(url):
     try:
         p=urlsplit(url or '')
-        if p.scheme.lower() not in ['https','http'] or not p.hostname or p.username or p.password:return None
+        if p.scheme.lower() not in ['https','http'] or not p.hostname or p.username or p.password or any(c.isspace() for c in p.netloc):return None
         host=p.hostname.lower();port=p.port
         if ':' in host:host='['+host+']'
         if port and (p.scheme.lower(),port) not in [('https',443),('http',80)]:host+=':'+str(port)

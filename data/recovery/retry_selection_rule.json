@@ -1,0 +1,3010 @@
+{
+  "rule": "At most one retry, with unchanged client/timeout, for an unresolved transient timeout/reset or 5xx on an origin independently observed to respond 200/201/204/404/410 in the same wave. No retry of determinate cells, 401/403, TLS/certificate validation failures, persistent DNS failure, or arbitrary endpoint failure. Eligibility uses responsiveness, never positive/negative feature value.",
+  "followup": "New finite-panel same-origin sitemap URLs found in complete saved/current robots evidence; no XML link crawl.",
+  "resources_to_retry": 5,
+  "pages_to_retry": 0,
+  "page_retry_policy": "No additional page/browser attempts after baseline plus targeted collection",
+  "new_discovery_requests": 7,
+  "nonresponsive_origin_deferrals": [
+    {
+      "job_id": "mcp-de038e1709945affad30",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/mcp-de038e1709945affad30.json"
+    },
+    {
+      "job_id": "markdown-56cd6d78762c408c33d0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/markdown-56cd6d78762c408c33d0.json"
+    },
+    {
+      "job_id": "sitemap-eaff4d1e223822c7dbd1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/sitemap-eaff4d1e223822c7dbd1.json"
+    },
+    {
+      "job_id": "sitemap-27d0f9647560e9661a61",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/sitemap-27d0f9647560e9661a61.json"
+    },
+    {
+      "job_id": "markdown-eb6dfad10a84c5975865",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/markdown-eb6dfad10a84c5975865.json"
+    },
+    {
+      "job_id": "llms-70cfe0380bdf01628a6c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/llms-70cfe0380bdf01628a6c.json"
+    },
+    {
+      "job_id": "llms-eac7a470d7ff385cfd43",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/llms-eac7a470d7ff385cfd43.json"
+    },
+    {
+      "job_id": "sitemap-386105c64624f91c295a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/sitemap-386105c64624f91c295a.json"
+    },
+    {
+      "job_id": "markdown-756f78f880694ab34933",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/markdown-756f78f880694ab34933.json"
+    },
+    {
+      "job_id": "sitemap-b82b5d0def8da454f9cc",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/sitemap-b82b5d0def8da454f9cc.json"
+    },
+    {
+      "job_id": "mcp-451ef881f3ca37f0206c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/mcp-451ef881f3ca37f0206c.json"
+    },
+    {
+      "job_id": "robots-3a7c409811ad21582c96",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/robots-3a7c409811ad21582c96.json"
+    },
+    {
+      "job_id": "markdown-5f592b162ed454a67121",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/markdown-5f592b162ed454a67121.json"
+    },
+    {
+      "job_id": "llms-e208071a001e33acd6f4",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/llms-e208071a001e33acd6f4.json"
+    },
+    {
+      "job_id": "markdown-f02c070516e9c4f63678",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/markdown-f02c070516e9c4f63678.json"
+    },
+    {
+      "job_id": "markdown-718aab911e679af71ee2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks/sites/markdown-718aab911e679af71ee2.json"
+    },
+    {
+      "job_id": "oauth-b895b720910e762f5e1e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-b895b720910e762f5e1e.json"
+    },
+    {
+      "job_id": "markdown-3193ea646b5c0195418a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-3193ea646b5c0195418a.json"
+    },
+    {
+      "job_id": "sitemap-b10180e2a7f24c3a395c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-b10180e2a7f24c3a395c.json"
+    },
+    {
+      "job_id": "llms-7d53e6356cd5e38424cf",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-7d53e6356cd5e38424cf.json"
+    },
+    {
+      "job_id": "oauth-b2a237b3a83fbfbe653c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-b2a237b3a83fbfbe653c.json"
+    },
+    {
+      "job_id": "llms-9c3be61e6b8d634f5366",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-9c3be61e6b8d634f5366.json"
+    },
+    {
+      "job_id": "oauth-d603a4fd6e1e67d349e2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-d603a4fd6e1e67d349e2.json"
+    },
+    {
+      "job_id": "protected_resource-c0c1285a8433bbde1605",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-c0c1285a8433bbde1605.json"
+    },
+    {
+      "job_id": "llms-52ccc8be6b30442f4b00",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-52ccc8be6b30442f4b00.json"
+    },
+    {
+      "job_id": "api_catalog-d467513cbfa2d396948b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-d467513cbfa2d396948b.json"
+    },
+    {
+      "job_id": "protected_resource-eef4b1f0ceba5b7e3030",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-eef4b1f0ceba5b7e3030.json"
+    },
+    {
+      "job_id": "robots-2711afe8b434f206c179",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-2711afe8b434f206c179.json"
+    },
+    {
+      "job_id": "markdown-24015181ba307f167be8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-24015181ba307f167be8.json"
+    },
+    {
+      "job_id": "sitemap-fbf4071fa1f87be867a1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-fbf4071fa1f87be867a1.json"
+    },
+    {
+      "job_id": "robots-af8ce81648701e6fb456",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-af8ce81648701e6fb456.json"
+    },
+    {
+      "job_id": "llms-f8db34c41364d5250e25",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-f8db34c41364d5250e25.json"
+    },
+    {
+      "job_id": "sitemap-75bf4d1fbad336b67651",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-75bf4d1fbad336b67651.json"
+    },
+    {
+      "job_id": "sitemap-a0030cac643989b269a0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-a0030cac643989b269a0.json"
+    },
+    {
+      "job_id": "sitemap-8353ec697a04ec91ee78",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-8353ec697a04ec91ee78.json"
+    },
+    {
+      "job_id": "mcp-031d2ee73a026d972a17",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-031d2ee73a026d972a17.json"
+    },
+    {
+      "job_id": "oauth-ad146840c7bd6c091a34",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-ad146840c7bd6c091a34.json"
+    },
+    {
+      "job_id": "sitemap-bcafd6f0da35b1fd83db",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-bcafd6f0da35b1fd83db.json"
+    },
+    {
+      "job_id": "sitemap-425e6d41cd03de86ecba",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-425e6d41cd03de86ecba.json"
+    },
+    {
+      "job_id": "mcp-5e8d005690be0cf5e5f1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-5e8d005690be0cf5e5f1.json"
+    },
+    {
+      "job_id": "sitemap-c4c5d9d019f646220014",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-c4c5d9d019f646220014.json"
+    },
+    {
+      "job_id": "markdown-b19ab75926a59b628a10",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-b19ab75926a59b628a10.json"
+    },
+    {
+      "job_id": "protected_resource-c3aeee3ffc0352764649",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-c3aeee3ffc0352764649.json"
+    },
+    {
+      "job_id": "oauth-35b4fa5a51b83a0d6db9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-35b4fa5a51b83a0d6db9.json"
+    },
+    {
+      "job_id": "protected_resource-b7ae329f76bff154e5fd",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-b7ae329f76bff154e5fd.json"
+    },
+    {
+      "job_id": "sitemap-fc7320351f71f40e6f3c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-fc7320351f71f40e6f3c.json"
+    },
+    {
+      "job_id": "sitemap-25e07e97835731d2e444",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-25e07e97835731d2e444.json"
+    },
+    {
+      "job_id": "mcp-0104b98da4138c50bbed",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-0104b98da4138c50bbed.json"
+    },
+    {
+      "job_id": "api_catalog-78a79a24e9c53faa898f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-78a79a24e9c53faa898f.json"
+    },
+    {
+      "job_id": "sitemap-98ae36f6a1648a2dcbc4",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-98ae36f6a1648a2dcbc4.json"
+    },
+    {
+      "job_id": "api_catalog-e4d9b6c798cd239e2e93",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-e4d9b6c798cd239e2e93.json"
+    },
+    {
+      "job_id": "llms-b4f610f2f6e7d70656e8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-b4f610f2f6e7d70656e8.json"
+    },
+    {
+      "job_id": "mcp-e556b992a31073d73878",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-e556b992a31073d73878.json"
+    },
+    {
+      "job_id": "oauth-3c38226596f55c0350dd",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-3c38226596f55c0350dd.json"
+    },
+    {
+      "job_id": "robots-cf6eaed905966be097d7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-cf6eaed905966be097d7.json"
+    },
+    {
+      "job_id": "oauth-97b9db2d858f5463f7fd",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-97b9db2d858f5463f7fd.json"
+    },
+    {
+      "job_id": "mcp-3fbcb7525f27e84ab1f7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-3fbcb7525f27e84ab1f7.json"
+    },
+    {
+      "job_id": "sitemap-717ee8cd204ee0919b30",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-717ee8cd204ee0919b30.json"
+    },
+    {
+      "job_id": "sitemap-fd66c823dbc1a37a6940",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-fd66c823dbc1a37a6940.json"
+    },
+    {
+      "job_id": "mcp-68d7fef7a6d3a0b98286",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-68d7fef7a6d3a0b98286.json"
+    },
+    {
+      "job_id": "api_catalog-51014ad1f1f237330cfa",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-51014ad1f1f237330cfa.json"
+    },
+    {
+      "job_id": "robots-a40128d8c38cc52988ed",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-a40128d8c38cc52988ed.json"
+    },
+    {
+      "job_id": "oauth-413498dcfbfee18d6cde",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-413498dcfbfee18d6cde.json"
+    },
+    {
+      "job_id": "mcp-f8bffc93efcc43909b82",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-f8bffc93efcc43909b82.json"
+    },
+    {
+      "job_id": "mcp-44e0de1386aa549f7372",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-44e0de1386aa549f7372.json"
+    },
+    {
+      "job_id": "sitemap-b2d86908535f763c86f9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-b2d86908535f763c86f9.json"
+    },
+    {
+      "job_id": "oauth-3bb77627b8172910a173",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-3bb77627b8172910a173.json"
+    },
+    {
+      "job_id": "sitemap-e6609e42734d7f747ecb",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-e6609e42734d7f747ecb.json"
+    },
+    {
+      "job_id": "oauth-ec438c798a969d3d6aab",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-ec438c798a969d3d6aab.json"
+    },
+    {
+      "job_id": "api_catalog-8893cceece1f2098aef3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-8893cceece1f2098aef3.json"
+    },
+    {
+      "job_id": "robots-cea5e83afefd3427da54",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-cea5e83afefd3427da54.json"
+    },
+    {
+      "job_id": "mcp-ee76d532d1d575810070",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-ee76d532d1d575810070.json"
+    },
+    {
+      "job_id": "llms-2e39d8bfc0c4e2504a0f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-2e39d8bfc0c4e2504a0f.json"
+    },
+    {
+      "job_id": "markdown-4518b5c1543c50e9b75c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-4518b5c1543c50e9b75c.json"
+    },
+    {
+      "job_id": "protected_resource-f5f737c351339fcbe2ef",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-f5f737c351339fcbe2ef.json"
+    },
+    {
+      "job_id": "sitemap-2898b15b6768680b7572",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-2898b15b6768680b7572.json"
+    },
+    {
+      "job_id": "robots-cae696c2d900e7021678",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-cae696c2d900e7021678.json"
+    },
+    {
+      "job_id": "api_catalog-699ef04ebe47c0aaad6c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-699ef04ebe47c0aaad6c.json"
+    },
+    {
+      "job_id": "sitemap-d6ac03b398a1babeb153",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-d6ac03b398a1babeb153.json"
+    },
+    {
+      "job_id": "api_catalog-ed27f415b9e21c5d181c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-ed27f415b9e21c5d181c.json"
+    },
+    {
+      "job_id": "oauth-f6cf97fb01d40c7dbdf9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-f6cf97fb01d40c7dbdf9.json"
+    },
+    {
+      "job_id": "mcp-e6c8bf02349ff5338e33",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-e6c8bf02349ff5338e33.json"
+    },
+    {
+      "job_id": "mcp-de8af6bb9d8c5a336d09",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-de8af6bb9d8c5a336d09.json"
+    },
+    {
+      "job_id": "sitemap-c258b62bb9d1e92aeb68",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-c258b62bb9d1e92aeb68.json"
+    },
+    {
+      "job_id": "markdown-c67c84957d1f30da29b6",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-c67c84957d1f30da29b6.json"
+    },
+    {
+      "job_id": "mcp-923d58920a1b3856eac1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-923d58920a1b3856eac1.json"
+    },
+    {
+      "job_id": "sitemap-c8113f035429c8cce84c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-c8113f035429c8cce84c.json"
+    },
+    {
+      "job_id": "oauth-f81cfae10a60bb6b3fc9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-f81cfae10a60bb6b3fc9.json"
+    },
+    {
+      "job_id": "sitemap-64b5a9e6fd019c51ebdc",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-64b5a9e6fd019c51ebdc.json"
+    },
+    {
+      "job_id": "protected_resource-f3c2a5b3c0b033dc00a4",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-f3c2a5b3c0b033dc00a4.json"
+    },
+    {
+      "job_id": "oauth-f642da611a59d58cd10e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-f642da611a59d58cd10e.json"
+    },
+    {
+      "job_id": "sitemap-ed17d1be9ee950f15afa",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-ed17d1be9ee950f15afa.json"
+    },
+    {
+      "job_id": "mcp-4176b7cf9d13a0903826",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-4176b7cf9d13a0903826.json"
+    },
+    {
+      "job_id": "sitemap-66041c894b0ed850653a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-66041c894b0ed850653a.json"
+    },
+    {
+      "job_id": "mcp-b1eb1836f546c1f94bb1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-b1eb1836f546c1f94bb1.json"
+    },
+    {
+      "job_id": "api_catalog-b684f295046ade746504",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-b684f295046ade746504.json"
+    },
+    {
+      "job_id": "sitemap-3ae61cb34a72102d2a6f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-3ae61cb34a72102d2a6f.json"
+    },
+    {
+      "job_id": "robots-b89b2977fc18d5e7cdcc",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-b89b2977fc18d5e7cdcc.json"
+    },
+    {
+      "job_id": "sitemap-e1b4fd42cd0053796d26",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-e1b4fd42cd0053796d26.json"
+    },
+    {
+      "job_id": "markdown-40357b0fdfa9d4e25ce8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-40357b0fdfa9d4e25ce8.json"
+    },
+    {
+      "job_id": "sitemap-e4bece1738cec3e85222",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-e4bece1738cec3e85222.json"
+    },
+    {
+      "job_id": "sitemap-caa6fea2e5bae71427ad",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-caa6fea2e5bae71427ad.json"
+    },
+    {
+      "job_id": "mcp-54659c4982625951d2ca",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-54659c4982625951d2ca.json"
+    },
+    {
+      "job_id": "oauth-2d3878430f9f9d73e7db",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-2d3878430f9f9d73e7db.json"
+    },
+    {
+      "job_id": "sitemap-5a08bec709fdff06f51a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-5a08bec709fdff06f51a.json"
+    },
+    {
+      "job_id": "markdown-d6cfe5e2e476995535ec",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-d6cfe5e2e476995535ec.json"
+    },
+    {
+      "job_id": "oauth-217cd7fe23f2fa793570",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-217cd7fe23f2fa793570.json"
+    },
+    {
+      "job_id": "mcp-087005fcb3978f6cd038",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-087005fcb3978f6cd038.json"
+    },
+    {
+      "job_id": "sitemap-f91ba51394050fb7d1ea",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-f91ba51394050fb7d1ea.json"
+    },
+    {
+      "job_id": "robots-e4ab532c9b42f80eff76",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-e4ab532c9b42f80eff76.json"
+    },
+    {
+      "job_id": "api_catalog-5100d493bb8aa8ee79db",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-5100d493bb8aa8ee79db.json"
+    },
+    {
+      "job_id": "oauth-de51617c6e0f43e71ba4",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-de51617c6e0f43e71ba4.json"
+    },
+    {
+      "job_id": "oauth-8b10c9e564e2f4ecf7e5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-8b10c9e564e2f4ecf7e5.json"
+    },
+    {
+      "job_id": "sitemap-8379423ec13e3a23b30a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-8379423ec13e3a23b30a.json"
+    },
+    {
+      "job_id": "sitemap-de56cae49bc7a0f126e3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-de56cae49bc7a0f126e3.json"
+    },
+    {
+      "job_id": "sitemap-9fd97244f1f686ef5a19",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-9fd97244f1f686ef5a19.json"
+    },
+    {
+      "job_id": "sitemap-18697a192f9292ea519d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-18697a192f9292ea519d.json"
+    },
+    {
+      "job_id": "api_catalog-c014a3e3c6caa855e543",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-c014a3e3c6caa855e543.json"
+    },
+    {
+      "job_id": "protected_resource-77e38281610352ee3092",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-77e38281610352ee3092.json"
+    },
+    {
+      "job_id": "oauth-2ce5e755a674e6c7b144",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-2ce5e755a674e6c7b144.json"
+    },
+    {
+      "job_id": "mcp-9ee0094b33511160039b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-9ee0094b33511160039b.json"
+    },
+    {
+      "job_id": "sitemap-c060e298468357fb2014",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-c060e298468357fb2014.json"
+    },
+    {
+      "job_id": "sitemap-196ff0c8c8789bcfe210",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-196ff0c8c8789bcfe210.json"
+    },
+    {
+      "job_id": "llms-47849f7d90c58fb5d3bb",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-47849f7d90c58fb5d3bb.json"
+    },
+    {
+      "job_id": "robots-4e92c583c9b78a49a41f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-4e92c583c9b78a49a41f.json"
+    },
+    {
+      "job_id": "api_catalog-6e7c415fb7d484cbce31",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-6e7c415fb7d484cbce31.json"
+    },
+    {
+      "job_id": "sitemap-f198196dfa1924ce53d8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-f198196dfa1924ce53d8.json"
+    },
+    {
+      "job_id": "markdown-0363bf3497f04574d04a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-0363bf3497f04574d04a.json"
+    },
+    {
+      "job_id": "sitemap-834d46e549309e9da49d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-834d46e549309e9da49d.json"
+    },
+    {
+      "job_id": "oauth-da3f10dce3779a3d9573",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-da3f10dce3779a3d9573.json"
+    },
+    {
+      "job_id": "sitemap-785d521d7697bd27e409",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-785d521d7697bd27e409.json"
+    },
+    {
+      "job_id": "sitemap-b94c034fcaabaf8ec6d0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-b94c034fcaabaf8ec6d0.json"
+    },
+    {
+      "job_id": "sitemap-b160c41fc51870af71f0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-b160c41fc51870af71f0.json"
+    },
+    {
+      "job_id": "mcp-e590c411b18e7be48254",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-e590c411b18e7be48254.json"
+    },
+    {
+      "job_id": "llms-b5eef6278519360c575b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-b5eef6278519360c575b.json"
+    },
+    {
+      "job_id": "oauth-da88bea3947521211f04",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-da88bea3947521211f04.json"
+    },
+    {
+      "job_id": "llms-d1752103b11c175bedc6",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-d1752103b11c175bedc6.json"
+    },
+    {
+      "job_id": "sitemap-d280602dc7009ea21adb",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-d280602dc7009ea21adb.json"
+    },
+    {
+      "job_id": "mcp-53c26f4f47a4756d95fe",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-53c26f4f47a4756d95fe.json"
+    },
+    {
+      "job_id": "mcp-708f0ff910d5fa84173c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-708f0ff910d5fa84173c.json"
+    },
+    {
+      "job_id": "protected_resource-748191ff3f5a16679b93",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-748191ff3f5a16679b93.json"
+    },
+    {
+      "job_id": "sitemap-0d9d1068f9e0b895f518",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-0d9d1068f9e0b895f518.json"
+    },
+    {
+      "job_id": "sitemap-b283ce0507a0a790d6d9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-b283ce0507a0a790d6d9.json"
+    },
+    {
+      "job_id": "sitemap-0c4a6a19f1e700831aef",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-0c4a6a19f1e700831aef.json"
+    },
+    {
+      "job_id": "mcp-8c1d58726dacf9847abf",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-8c1d58726dacf9847abf.json"
+    },
+    {
+      "job_id": "markdown-b3e04b0fa5fdc528a48e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-b3e04b0fa5fdc528a48e.json"
+    },
+    {
+      "job_id": "sitemap-41000f8963fa2d6b72fa",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-41000f8963fa2d6b72fa.json"
+    },
+    {
+      "job_id": "protected_resource-1586817cc92d52721307",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-1586817cc92d52721307.json"
+    },
+    {
+      "job_id": "mcp-92c576efc2cdf0bb4bd9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-92c576efc2cdf0bb4bd9.json"
+    },
+    {
+      "job_id": "oauth-1115c5c13670aa26bde2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-1115c5c13670aa26bde2.json"
+    },
+    {
+      "job_id": "sitemap-406783dc1b2a9a625c7b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-406783dc1b2a9a625c7b.json"
+    },
+    {
+      "job_id": "sitemap-bea8766283840c8d9ad6",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-bea8766283840c8d9ad6.json"
+    },
+    {
+      "job_id": "sitemap-bf7e79474f86a0657264",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-bf7e79474f86a0657264.json"
+    },
+    {
+      "job_id": "sitemap-bc63838b4e6a5684b41e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-bc63838b4e6a5684b41e.json"
+    },
+    {
+      "job_id": "oauth-822dfd803dbffd23dcb6",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-822dfd803dbffd23dcb6.json"
+    },
+    {
+      "job_id": "oauth-ddc81ba8407414045c06",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-ddc81ba8407414045c06.json"
+    },
+    {
+      "job_id": "llms-4c0b40b98a43c63def99",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-4c0b40b98a43c63def99.json"
+    },
+    {
+      "job_id": "sitemap-c1bc27b96c1bf114de65",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-c1bc27b96c1bf114de65.json"
+    },
+    {
+      "job_id": "mcp-d801f9584d1d2994cdd5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-d801f9584d1d2994cdd5.json"
+    },
+    {
+      "job_id": "mcp-a734a681d31a63dd312e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-a734a681d31a63dd312e.json"
+    },
+    {
+      "job_id": "robots-6acc314012dd56ca4bda",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-6acc314012dd56ca4bda.json"
+    },
+    {
+      "job_id": "mcp-bdeb2175777849cc6ccb",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-bdeb2175777849cc6ccb.json"
+    },
+    {
+      "job_id": "protected_resource-c315bd328fd0d509d12e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-c315bd328fd0d509d12e.json"
+    },
+    {
+      "job_id": "sitemap-61749cd043ffca2c7a0b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-61749cd043ffca2c7a0b.json"
+    },
+    {
+      "job_id": "protected_resource-cc86079b0c0f4aa1e350",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-cc86079b0c0f4aa1e350.json"
+    },
+    {
+      "job_id": "protected_resource-0a7e55bfa69170cb6e7a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-0a7e55bfa69170cb6e7a.json"
+    },
+    {
+      "job_id": "mcp-594712ccda783daeb44c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-594712ccda783daeb44c.json"
+    },
+    {
+      "job_id": "oauth-277ee64bcc0b0b15df9e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-277ee64bcc0b0b15df9e.json"
+    },
+    {
+      "job_id": "sitemap-eb10b35ba52fe06065db",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-eb10b35ba52fe06065db.json"
+    },
+    {
+      "job_id": "sitemap-53b4abc80513424ac2d3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-53b4abc80513424ac2d3.json"
+    },
+    {
+      "job_id": "oauth-5214d4f15d6d0f76d76b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-5214d4f15d6d0f76d76b.json"
+    },
+    {
+      "job_id": "llms-5bf240d62815b6b6e591",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-5bf240d62815b6b6e591.json"
+    },
+    {
+      "job_id": "robots-1f0710b342cead0163e1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-1f0710b342cead0163e1.json"
+    },
+    {
+      "job_id": "mcp-2143996cb9b1449b1828",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-2143996cb9b1449b1828.json"
+    },
+    {
+      "job_id": "sitemap-eb286d2f8c816b3a0b68",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-eb286d2f8c816b3a0b68.json"
+    },
+    {
+      "job_id": "sitemap-d95cf22a105f8659836b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-d95cf22a105f8659836b.json"
+    },
+    {
+      "job_id": "sitemap-19338e528993894cea18",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-19338e528993894cea18.json"
+    },
+    {
+      "job_id": "markdown-292abd94a51d098b4f64",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-292abd94a51d098b4f64.json"
+    },
+    {
+      "job_id": "sitemap-416bbf31d8208610b6ed",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-416bbf31d8208610b6ed.json"
+    },
+    {
+      "job_id": "mcp-4cdb681056425bf11660",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-4cdb681056425bf11660.json"
+    },
+    {
+      "job_id": "oauth-aac6c214bb3ca8f02c0e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-aac6c214bb3ca8f02c0e.json"
+    },
+    {
+      "job_id": "robots-df26dc8788cafca137cb",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-df26dc8788cafca137cb.json"
+    },
+    {
+      "job_id": "protected_resource-13ded17eaa7a1191ddbd",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-13ded17eaa7a1191ddbd.json"
+    },
+    {
+      "job_id": "protected_resource-dccd9fda8601b152e1da",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-dccd9fda8601b152e1da.json"
+    },
+    {
+      "job_id": "mcp-835cf87a43a1cc423e2f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-835cf87a43a1cc423e2f.json"
+    },
+    {
+      "job_id": "sitemap-c1b6225f7bc2bc6fb7e5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-c1b6225f7bc2bc6fb7e5.json"
+    },
+    {
+      "job_id": "api_catalog-08f6ac86c7e23eeb78fd",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-08f6ac86c7e23eeb78fd.json"
+    },
+    {
+      "job_id": "oauth-fbd400dee84c26ed95e1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-fbd400dee84c26ed95e1.json"
+    },
+    {
+      "job_id": "oauth-3f284d38098971adaba9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-3f284d38098971adaba9.json"
+    },
+    {
+      "job_id": "mcp-39ad2c567c93b3f2de2d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-39ad2c567c93b3f2de2d.json"
+    },
+    {
+      "job_id": "oauth-6f41d38e6c00ed4beb36",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-6f41d38e6c00ed4beb36.json"
+    },
+    {
+      "job_id": "mcp-a0ceba59a573fcdfb26e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-a0ceba59a573fcdfb26e.json"
+    },
+    {
+      "job_id": "robots-b4cae12126c400929324",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-b4cae12126c400929324.json"
+    },
+    {
+      "job_id": "robots-d707af33ccc567036fda",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-d707af33ccc567036fda.json"
+    },
+    {
+      "job_id": "oauth-bbc85c66740fa677be56",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-bbc85c66740fa677be56.json"
+    },
+    {
+      "job_id": "mcp-d79d56b98cffd8139cb7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-d79d56b98cffd8139cb7.json"
+    },
+    {
+      "job_id": "mcp-a735a43d4b5c8dee4872",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-a735a43d4b5c8dee4872.json"
+    },
+    {
+      "job_id": "markdown-e8735ab72a33b7d7cedc",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-e8735ab72a33b7d7cedc.json"
+    },
+    {
+      "job_id": "sitemap-79e451aafd54c7b18f45",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-79e451aafd54c7b18f45.json"
+    },
+    {
+      "job_id": "api_catalog-6b200747bfaefcb0c971",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-6b200747bfaefcb0c971.json"
+    },
+    {
+      "job_id": "sitemap-90c3dabd2e6cb2100bb6",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-90c3dabd2e6cb2100bb6.json"
+    },
+    {
+      "job_id": "sitemap-d783bd0340e84083b23f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-d783bd0340e84083b23f.json"
+    },
+    {
+      "job_id": "sitemap-6b5d686834fd3fd81c9c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-6b5d686834fd3fd81c9c.json"
+    },
+    {
+      "job_id": "llms-95acef9edaec0a1e91e2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-95acef9edaec0a1e91e2.json"
+    },
+    {
+      "job_id": "mcp-4f3f34442c36d967b956",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-4f3f34442c36d967b956.json"
+    },
+    {
+      "job_id": "sitemap-788f2d7ce193c3ef759c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-788f2d7ce193c3ef759c.json"
+    },
+    {
+      "job_id": "mcp-bd31ab5625c31ec7a370",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-bd31ab5625c31ec7a370.json"
+    },
+    {
+      "job_id": "oauth-fc89793e9e54b607989e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-fc89793e9e54b607989e.json"
+    },
+    {
+      "job_id": "robots-62c4028364e6792ff721",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-62c4028364e6792ff721.json"
+    },
+    {
+      "job_id": "protected_resource-2c7b6b533ab9817ef486",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-2c7b6b533ab9817ef486.json"
+    },
+    {
+      "job_id": "oauth-e48a4c2ab797baf28456",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-e48a4c2ab797baf28456.json"
+    },
+    {
+      "job_id": "llms-26df7f31d5c955b08417",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-26df7f31d5c955b08417.json"
+    },
+    {
+      "job_id": "markdown-6ca545d743982a21a26c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-6ca545d743982a21a26c.json"
+    },
+    {
+      "job_id": "sitemap-72d6a7975fb97f79c33f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-72d6a7975fb97f79c33f.json"
+    },
+    {
+      "job_id": "api_catalog-31ff245d26a6e06653e4",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-31ff245d26a6e06653e4.json"
+    },
+    {
+      "job_id": "oauth-d24666ea42f020cbaff2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-d24666ea42f020cbaff2.json"
+    },
+    {
+      "job_id": "sitemap-af51fba3fcf803666047",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-af51fba3fcf803666047.json"
+    },
+    {
+      "job_id": "oauth-1c767ccb040f38a1407a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-1c767ccb040f38a1407a.json"
+    },
+    {
+      "job_id": "mcp-f3a7e4ced0ee11827fef",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-f3a7e4ced0ee11827fef.json"
+    },
+    {
+      "job_id": "protected_resource-0c002c9664a2fd05be06",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-0c002c9664a2fd05be06.json"
+    },
+    {
+      "job_id": "sitemap-894209f328936919df52",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-894209f328936919df52.json"
+    },
+    {
+      "job_id": "robots-38dd56c561968176b4fe",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-38dd56c561968176b4fe.json"
+    },
+    {
+      "job_id": "mcp-8996e64a165f0316f4d5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-8996e64a165f0316f4d5.json"
+    },
+    {
+      "job_id": "llms-cacc56b62888d6223f47",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-cacc56b62888d6223f47.json"
+    },
+    {
+      "job_id": "oauth-9ec803a2a12f361bda34",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-9ec803a2a12f361bda34.json"
+    },
+    {
+      "job_id": "mcp-62c961a8fa18b51413f3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-62c961a8fa18b51413f3.json"
+    },
+    {
+      "job_id": "sitemap-5abf2e50a79cd2d90ba2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-5abf2e50a79cd2d90ba2.json"
+    },
+    {
+      "job_id": "protected_resource-b660caf2a34164429024",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-b660caf2a34164429024.json"
+    },
+    {
+      "job_id": "sitemap-dc385a4ae32caf6e19c4",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-dc385a4ae32caf6e19c4.json"
+    },
+    {
+      "job_id": "oauth-8bb42a41d71f25365c5f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-8bb42a41d71f25365c5f.json"
+    },
+    {
+      "job_id": "sitemap-473950bcd4948ecb3561",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-473950bcd4948ecb3561.json"
+    },
+    {
+      "job_id": "mcp-c61878019a230f60b0f3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-c61878019a230f60b0f3.json"
+    },
+    {
+      "job_id": "markdown-047880b69cd84ece518d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-047880b69cd84ece518d.json"
+    },
+    {
+      "job_id": "sitemap-a07794dcc241254eb2d6",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-a07794dcc241254eb2d6.json"
+    },
+    {
+      "job_id": "api_catalog-3b050db41557a6b8b1c8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-3b050db41557a6b8b1c8.json"
+    },
+    {
+      "job_id": "mcp-200579516ebff50490d8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-200579516ebff50490d8.json"
+    },
+    {
+      "job_id": "oauth-f298ff94f6a2ba3c5e38",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-f298ff94f6a2ba3c5e38.json"
+    },
+    {
+      "job_id": "mcp-a248732313ec6420ba41",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-a248732313ec6420ba41.json"
+    },
+    {
+      "job_id": "protected_resource-fba81abaa8e2f7bf866a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-fba81abaa8e2f7bf866a.json"
+    },
+    {
+      "job_id": "mcp-91eed57a90d03fdf9bb6",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-91eed57a90d03fdf9bb6.json"
+    },
+    {
+      "job_id": "markdown-c3ded85873a358ce1fe0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-c3ded85873a358ce1fe0.json"
+    },
+    {
+      "job_id": "oauth-fc2334a7b9a6206606c9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-fc2334a7b9a6206606c9.json"
+    },
+    {
+      "job_id": "llms-9c7ac6148a29fb74e24e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-9c7ac6148a29fb74e24e.json"
+    },
+    {
+      "job_id": "sitemap-cf4fa8f54312bf6cff5b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-cf4fa8f54312bf6cff5b.json"
+    },
+    {
+      "job_id": "sitemap-aae2a31493fac0188eeb",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-aae2a31493fac0188eeb.json"
+    },
+    {
+      "job_id": "sitemap-9adb4b72e0c53f474df9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-9adb4b72e0c53f474df9.json"
+    },
+    {
+      "job_id": "mcp-49edb61d9714d5502d3f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-49edb61d9714d5502d3f.json"
+    },
+    {
+      "job_id": "markdown-5a2d6be7f52102583472",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-5a2d6be7f52102583472.json"
+    },
+    {
+      "job_id": "api_catalog-2e299ef7c9158a2078f5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-2e299ef7c9158a2078f5.json"
+    },
+    {
+      "job_id": "sitemap-7c425f92d14aadebdaf0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-7c425f92d14aadebdaf0.json"
+    },
+    {
+      "job_id": "llms-e3485d7c3e3a8fcee57d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-e3485d7c3e3a8fcee57d.json"
+    },
+    {
+      "job_id": "oauth-ac95d5ed1a0c442ad80f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-ac95d5ed1a0c442ad80f.json"
+    },
+    {
+      "job_id": "sitemap-634cae191be26018d7f3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-634cae191be26018d7f3.json"
+    },
+    {
+      "job_id": "api_catalog-210922450b6729bbf45b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-210922450b6729bbf45b.json"
+    },
+    {
+      "job_id": "sitemap-97d62a087f6200c5fdc2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-97d62a087f6200c5fdc2.json"
+    },
+    {
+      "job_id": "llms-91f5162f856b37b02c65",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-91f5162f856b37b02c65.json"
+    },
+    {
+      "job_id": "robots-d31d479952e138971f07",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-d31d479952e138971f07.json"
+    },
+    {
+      "job_id": "oauth-2c94582297d40677f517",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-2c94582297d40677f517.json"
+    },
+    {
+      "job_id": "llms-1188bf7745c38dc583fa",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-1188bf7745c38dc583fa.json"
+    },
+    {
+      "job_id": "sitemap-87bf5db08982bdb20a1f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-87bf5db08982bdb20a1f.json"
+    },
+    {
+      "job_id": "markdown-ea0e2d5dc8a750221482",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-ea0e2d5dc8a750221482.json"
+    },
+    {
+      "job_id": "sitemap-d14413dc8ccb3f11e22c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-d14413dc8ccb3f11e22c.json"
+    },
+    {
+      "job_id": "protected_resource-4a0f90d060e3703132a4",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-4a0f90d060e3703132a4.json"
+    },
+    {
+      "job_id": "llms-87df4c58526baf8b633d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-87df4c58526baf8b633d.json"
+    },
+    {
+      "job_id": "api_catalog-6cd69e7e3af021c8b985",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-6cd69e7e3af021c8b985.json"
+    },
+    {
+      "job_id": "oauth-f6f9cb92ad8e2bd2be02",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-f6f9cb92ad8e2bd2be02.json"
+    },
+    {
+      "job_id": "markdown-5460a9db8a92c5c53360",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-5460a9db8a92c5c53360.json"
+    },
+    {
+      "job_id": "api_catalog-f48a73e5b6f742fdae8b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-f48a73e5b6f742fdae8b.json"
+    },
+    {
+      "job_id": "mcp-07a715195fddab6474f2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-07a715195fddab6474f2.json"
+    },
+    {
+      "job_id": "sitemap-55316d9f6bf5c314ca49",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-55316d9f6bf5c314ca49.json"
+    },
+    {
+      "job_id": "mcp-6a5217f2e0960410336d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-6a5217f2e0960410336d.json"
+    },
+    {
+      "job_id": "robots-4d960d9d7199d0ca7d82",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-4d960d9d7199d0ca7d82.json"
+    },
+    {
+      "job_id": "sitemap-11b6458ec1e5a13a592e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-11b6458ec1e5a13a592e.json"
+    },
+    {
+      "job_id": "robots-c6d57f7eb8ac297361ba",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-c6d57f7eb8ac297361ba.json"
+    },
+    {
+      "job_id": "oauth-20d4d14e6aba35caaa74",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-20d4d14e6aba35caaa74.json"
+    },
+    {
+      "job_id": "sitemap-8b52b624c8763520f633",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-8b52b624c8763520f633.json"
+    },
+    {
+      "job_id": "robots-ee3f39f15507002ae812",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-ee3f39f15507002ae812.json"
+    },
+    {
+      "job_id": "mcp-c8b66bb10a5c70e34161",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-c8b66bb10a5c70e34161.json"
+    },
+    {
+      "job_id": "sitemap-e06433a81932174e099a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-e06433a81932174e099a.json"
+    },
+    {
+      "job_id": "robots-65c67e83e836e471c2f7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-65c67e83e836e471c2f7.json"
+    },
+    {
+      "job_id": "markdown-5587a1de44b7714e8c1e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-5587a1de44b7714e8c1e.json"
+    },
+    {
+      "job_id": "sitemap-2b7a368475630f145ce9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-2b7a368475630f145ce9.json"
+    },
+    {
+      "job_id": "markdown-4d129862e23fd9822693",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-4d129862e23fd9822693.json"
+    },
+    {
+      "job_id": "robots-6e41c3b3a7f391e0e244",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-6e41c3b3a7f391e0e244.json"
+    },
+    {
+      "job_id": "oauth-d5acc364a3189fe65b62",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-d5acc364a3189fe65b62.json"
+    },
+    {
+      "job_id": "protected_resource-a55ebfc4c7e90b371936",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-a55ebfc4c7e90b371936.json"
+    },
+    {
+      "job_id": "api_catalog-6598edb09b8e218cbdf0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-6598edb09b8e218cbdf0.json"
+    },
+    {
+      "job_id": "mcp-1d4d6ab866f9708dc2df",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-1d4d6ab866f9708dc2df.json"
+    },
+    {
+      "job_id": "oauth-ee1e0e27a7ca284e5c9c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-ee1e0e27a7ca284e5c9c.json"
+    },
+    {
+      "job_id": "robots-0e7aa1e9d144ae57ff14",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-0e7aa1e9d144ae57ff14.json"
+    },
+    {
+      "job_id": "markdown-22bdca958ea0dcca360d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-22bdca958ea0dcca360d.json"
+    },
+    {
+      "job_id": "mcp-617a4db80d86892e2dd9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-617a4db80d86892e2dd9.json"
+    },
+    {
+      "job_id": "protected_resource-592c91fdbeb486cc5483",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-592c91fdbeb486cc5483.json"
+    },
+    {
+      "job_id": "oauth-be5651146306aa887013",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-be5651146306aa887013.json"
+    },
+    {
+      "job_id": "sitemap-975aab2f8a339e781921",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-975aab2f8a339e781921.json"
+    },
+    {
+      "job_id": "sitemap-71c48eef78e2d69ca48a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-71c48eef78e2d69ca48a.json"
+    },
+    {
+      "job_id": "sitemap-c0f96addb6bac1e7c658",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-c0f96addb6bac1e7c658.json"
+    },
+    {
+      "job_id": "mcp-2c522fb353a98b97834d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-2c522fb353a98b97834d.json"
+    },
+    {
+      "job_id": "sitemap-65f2bda93123f24428de",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-65f2bda93123f24428de.json"
+    },
+    {
+      "job_id": "oauth-8f74ebaca99fa85aa606",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-8f74ebaca99fa85aa606.json"
+    },
+    {
+      "job_id": "mcp-811bcd5a82e3b85428cd",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-811bcd5a82e3b85428cd.json"
+    },
+    {
+      "job_id": "sitemap-dc98696c61b04f179fc8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-dc98696c61b04f179fc8.json"
+    },
+    {
+      "job_id": "api_catalog-b500a60c3cf1baebe51a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-b500a60c3cf1baebe51a.json"
+    },
+    {
+      "job_id": "mcp-102deba47e51f6d23633",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-102deba47e51f6d23633.json"
+    },
+    {
+      "job_id": "api_catalog-9a98d5b8c86765ddd8de",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-9a98d5b8c86765ddd8de.json"
+    },
+    {
+      "job_id": "sitemap-46166b01ca05ca51a1bc",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-46166b01ca05ca51a1bc.json"
+    },
+    {
+      "job_id": "markdown-e50cf4e2f754b3921c7a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-e50cf4e2f754b3921c7a.json"
+    },
+    {
+      "job_id": "llms-05da85ef1593066bcc43",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-05da85ef1593066bcc43.json"
+    },
+    {
+      "job_id": "markdown-4e65e0db6157819a0877",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-4e65e0db6157819a0877.json"
+    },
+    {
+      "job_id": "sitemap-c9ae47ebdf627ee0ee68",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-c9ae47ebdf627ee0ee68.json"
+    },
+    {
+      "job_id": "protected_resource-0f4710fbca4a0016dd94",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-0f4710fbca4a0016dd94.json"
+    },
+    {
+      "job_id": "sitemap-d150d1eeee7389eff3ae",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-d150d1eeee7389eff3ae.json"
+    },
+    {
+      "job_id": "protected_resource-8d8df404b0bce0f8a72f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-8d8df404b0bce0f8a72f.json"
+    },
+    {
+      "job_id": "oauth-4f84ac851bf2720ad731",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-4f84ac851bf2720ad731.json"
+    },
+    {
+      "job_id": "robots-59de067ac80f55079c43",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-59de067ac80f55079c43.json"
+    },
+    {
+      "job_id": "mcp-b6b527ebb8abe2a20b69",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-b6b527ebb8abe2a20b69.json"
+    },
+    {
+      "job_id": "mcp-7137886e7ebb0435e7ac",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-7137886e7ebb0435e7ac.json"
+    },
+    {
+      "job_id": "oauth-22b2e6c8742a2607c22a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-22b2e6c8742a2607c22a.json"
+    },
+    {
+      "job_id": "sitemap-8514edc8cb8c2b26adc1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-8514edc8cb8c2b26adc1.json"
+    },
+    {
+      "job_id": "sitemap-7a6be9a918b0085023eb",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-7a6be9a918b0085023eb.json"
+    },
+    {
+      "job_id": "oauth-c9624b451f32d62b84b5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-c9624b451f32d62b84b5.json"
+    },
+    {
+      "job_id": "oauth-e2989ab61dcdd2b9d8f5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-e2989ab61dcdd2b9d8f5.json"
+    },
+    {
+      "job_id": "sitemap-0cb02058026af24fbef3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-0cb02058026af24fbef3.json"
+    },
+    {
+      "job_id": "llms-ab6a5b252fd38b8d486c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-ab6a5b252fd38b8d486c.json"
+    },
+    {
+      "job_id": "robots-5336dc1e043365ad9ce0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-5336dc1e043365ad9ce0.json"
+    },
+    {
+      "job_id": "mcp-cbec0fad92481be5e9b7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-cbec0fad92481be5e9b7.json"
+    },
+    {
+      "job_id": "mcp-2fae323fdf0e9626f26b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-2fae323fdf0e9626f26b.json"
+    },
+    {
+      "job_id": "mcp-b233cb9d357a54b3b54e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-b233cb9d357a54b3b54e.json"
+    },
+    {
+      "job_id": "sitemap-d1542f14efd4852b1083",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-d1542f14efd4852b1083.json"
+    },
+    {
+      "job_id": "mcp-1db9d568a3b92a866d93",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-1db9d568a3b92a866d93.json"
+    },
+    {
+      "job_id": "mcp-8408dbc2f57856a4c0ae",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-8408dbc2f57856a4c0ae.json"
+    },
+    {
+      "job_id": "mcp-1a5dc0a2c68c52f806de",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-1a5dc0a2c68c52f806de.json"
+    },
+    {
+      "job_id": "api_catalog-5cf1902255b266a41485",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-5cf1902255b266a41485.json"
+    },
+    {
+      "job_id": "sitemap-67d0b9c43482825e0e7a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-67d0b9c43482825e0e7a.json"
+    },
+    {
+      "job_id": "mcp-bea5b5eaf7950e1d0970",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-bea5b5eaf7950e1d0970.json"
+    },
+    {
+      "job_id": "sitemap-9807eb2d0a59ffc332da",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-9807eb2d0a59ffc332da.json"
+    },
+    {
+      "job_id": "sitemap-711950b414d5b8f68e74",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-711950b414d5b8f68e74.json"
+    },
+    {
+      "job_id": "protected_resource-5c7de405914bc74eac07",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-5c7de405914bc74eac07.json"
+    },
+    {
+      "job_id": "mcp-c6d9317946d0fe8ea7e5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-c6d9317946d0fe8ea7e5.json"
+    },
+    {
+      "job_id": "mcp-6d23ba684c13a1bad75c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-6d23ba684c13a1bad75c.json"
+    },
+    {
+      "job_id": "api_catalog-a69286d3acf775069e20",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-a69286d3acf775069e20.json"
+    },
+    {
+      "job_id": "protected_resource-64e442ba42c6f765394e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-64e442ba42c6f765394e.json"
+    },
+    {
+      "job_id": "sitemap-faaabfa6fa1319aa7d36",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-faaabfa6fa1319aa7d36.json"
+    },
+    {
+      "job_id": "sitemap-44eb85dcb15a2c9df10f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-44eb85dcb15a2c9df10f.json"
+    },
+    {
+      "job_id": "protected_resource-6e7bc58ffd80d14ac452",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-6e7bc58ffd80d14ac452.json"
+    },
+    {
+      "job_id": "sitemap-9d8bb68700a0b1bf8cc3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-9d8bb68700a0b1bf8cc3.json"
+    },
+    {
+      "job_id": "sitemap-1900a09e63ba0865a114",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-1900a09e63ba0865a114.json"
+    },
+    {
+      "job_id": "llms-d98006725e7e980ace0a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-d98006725e7e980ace0a.json"
+    },
+    {
+      "job_id": "sitemap-629881f1e814d9cbbf07",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-629881f1e814d9cbbf07.json"
+    },
+    {
+      "job_id": "robots-7dee8bfc161a1fdd464f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-7dee8bfc161a1fdd464f.json"
+    },
+    {
+      "job_id": "llms-0296d65718d3e1cf155c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-0296d65718d3e1cf155c.json"
+    },
+    {
+      "job_id": "mcp-9caec5f94ba667387577",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-9caec5f94ba667387577.json"
+    },
+    {
+      "job_id": "oauth-2d0a6aba29804ecae3d3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-2d0a6aba29804ecae3d3.json"
+    },
+    {
+      "job_id": "protected_resource-5b736681db5539f38cf8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-5b736681db5539f38cf8.json"
+    },
+    {
+      "job_id": "sitemap-3ca68fec06d5caf63a1f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-3ca68fec06d5caf63a1f.json"
+    },
+    {
+      "job_id": "sitemap-ebbac4a526043b2243da",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-ebbac4a526043b2243da.json"
+    },
+    {
+      "job_id": "oauth-81ecafefa95898ce866b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-81ecafefa95898ce866b.json"
+    },
+    {
+      "job_id": "sitemap-90592079a035a342f844",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-90592079a035a342f844.json"
+    },
+    {
+      "job_id": "api_catalog-cc1c27cfc77c7235bf05",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-cc1c27cfc77c7235bf05.json"
+    },
+    {
+      "job_id": "sitemap-6a1683afddf71f00611d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-6a1683afddf71f00611d.json"
+    },
+    {
+      "job_id": "mcp-de2ed1bbb9406ddd59a8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-de2ed1bbb9406ddd59a8.json"
+    },
+    {
+      "job_id": "mcp-fe3c809e85affd7c2aba",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-fe3c809e85affd7c2aba.json"
+    },
+    {
+      "job_id": "sitemap-986cfe52db79ea49e4a2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-986cfe52db79ea49e4a2.json"
+    },
+    {
+      "job_id": "sitemap-cd46b17b9bd9f9d35f06",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-cd46b17b9bd9f9d35f06.json"
+    },
+    {
+      "job_id": "mcp-9b89b2f32190cf7d6e31",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-9b89b2f32190cf7d6e31.json"
+    },
+    {
+      "job_id": "sitemap-e1fd6c658ae9ee1356eb",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-e1fd6c658ae9ee1356eb.json"
+    },
+    {
+      "job_id": "mcp-3330408de2a690ebe78e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-3330408de2a690ebe78e.json"
+    },
+    {
+      "job_id": "sitemap-d5361feab9ae3a1402dc",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-d5361feab9ae3a1402dc.json"
+    },
+    {
+      "job_id": "robots-fc10d37b202a0b902bdb",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-fc10d37b202a0b902bdb.json"
+    },
+    {
+      "job_id": "sitemap-8819e9ceef0f7178c442",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-8819e9ceef0f7178c442.json"
+    },
+    {
+      "job_id": "markdown-afe72ee95caf4647056a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-afe72ee95caf4647056a.json"
+    },
+    {
+      "job_id": "robots-dc5bce4a4a8311a8b384",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-dc5bce4a4a8311a8b384.json"
+    },
+    {
+      "job_id": "oauth-bbc636cb68d4b2be7e75",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-bbc636cb68d4b2be7e75.json"
+    },
+    {
+      "job_id": "protected_resource-fa818cfd55ef5204e137",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-fa818cfd55ef5204e137.json"
+    },
+    {
+      "job_id": "mcp-eb0e97d76809981316f9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-eb0e97d76809981316f9.json"
+    },
+    {
+      "job_id": "api_catalog-509fefb0202d54c874cc",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-509fefb0202d54c874cc.json"
+    },
+    {
+      "job_id": "markdown-06b35d0fc7ff3ba9c20d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-06b35d0fc7ff3ba9c20d.json"
+    },
+    {
+      "job_id": "mcp-4b05144c8d29c140278c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-4b05144c8d29c140278c.json"
+    },
+    {
+      "job_id": "sitemap-e83ccd05ec6223815677",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-e83ccd05ec6223815677.json"
+    },
+    {
+      "job_id": "markdown-ae40b8f7d2c63694679f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-ae40b8f7d2c63694679f.json"
+    },
+    {
+      "job_id": "mcp-9b5275d2620da0eb3d09",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-9b5275d2620da0eb3d09.json"
+    },
+    {
+      "job_id": "mcp-05b87474d19f99906745",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-05b87474d19f99906745.json"
+    },
+    {
+      "job_id": "sitemap-4e46334e57b226b69c6d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-4e46334e57b226b69c6d.json"
+    },
+    {
+      "job_id": "protected_resource-22d4ee57213bda18f7ac",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-22d4ee57213bda18f7ac.json"
+    },
+    {
+      "job_id": "markdown-75ea3223338e71eaa2d8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-75ea3223338e71eaa2d8.json"
+    },
+    {
+      "job_id": "robots-9efe2470f0cf82127623",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-9efe2470f0cf82127623.json"
+    },
+    {
+      "job_id": "oauth-aff1f8e4819694419879",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-aff1f8e4819694419879.json"
+    },
+    {
+      "job_id": "mcp-74e0db2212eeb2dd8a96",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-74e0db2212eeb2dd8a96.json"
+    },
+    {
+      "job_id": "protected_resource-ccfb04913431d9641249",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-ccfb04913431d9641249.json"
+    },
+    {
+      "job_id": "llms-23d4999462c7e7d487a0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-23d4999462c7e7d487a0.json"
+    },
+    {
+      "job_id": "sitemap-9b00347287956224d179",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-9b00347287956224d179.json"
+    },
+    {
+      "job_id": "llms-f162d6123a96fbe4e405",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-f162d6123a96fbe4e405.json"
+    },
+    {
+      "job_id": "protected_resource-c4d172cab1c6613397f6",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-c4d172cab1c6613397f6.json"
+    },
+    {
+      "job_id": "sitemap-6068163ca8205cf23ef0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-6068163ca8205cf23ef0.json"
+    },
+    {
+      "job_id": "sitemap-de620d4861477cde44e4",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-de620d4861477cde44e4.json"
+    },
+    {
+      "job_id": "robots-cd8e02d16fc24ec35af3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-cd8e02d16fc24ec35af3.json"
+    },
+    {
+      "job_id": "robots-fa4804ad279efa00b140",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-fa4804ad279efa00b140.json"
+    },
+    {
+      "job_id": "mcp-82aafc2d978ada81f837",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-82aafc2d978ada81f837.json"
+    },
+    {
+      "job_id": "api_catalog-b24fe562be2c6b962fd3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-b24fe562be2c6b962fd3.json"
+    },
+    {
+      "job_id": "sitemap-ff1f7e180e8f7af94643",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-ff1f7e180e8f7af94643.json"
+    },
+    {
+      "job_id": "oauth-adaa45fded4a277acd22",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-adaa45fded4a277acd22.json"
+    },
+    {
+      "job_id": "robots-0dc4029a2dafa13a6292",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-0dc4029a2dafa13a6292.json"
+    },
+    {
+      "job_id": "mcp-bb7bc095056eae2ba7d9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-bb7bc095056eae2ba7d9.json"
+    },
+    {
+      "job_id": "mcp-2356ad3c048785d635ee",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-2356ad3c048785d635ee.json"
+    },
+    {
+      "job_id": "sitemap-6f1c1f8569550718e48c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-6f1c1f8569550718e48c.json"
+    },
+    {
+      "job_id": "sitemap-0a8dfe5af9e437a15e6a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-0a8dfe5af9e437a15e6a.json"
+    },
+    {
+      "job_id": "api_catalog-abbe8d662433390a97e0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-abbe8d662433390a97e0.json"
+    },
+    {
+      "job_id": "oauth-fdc0b570bfa378a05e4f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-fdc0b570bfa378a05e4f.json"
+    },
+    {
+      "job_id": "mcp-643ff73ec47d26409e62",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-643ff73ec47d26409e62.json"
+    },
+    {
+      "job_id": "sitemap-d2f18be7ecfb2f968db3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-d2f18be7ecfb2f968db3.json"
+    },
+    {
+      "job_id": "robots-2561764af43f65815be2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-2561764af43f65815be2.json"
+    },
+    {
+      "job_id": "sitemap-3c967278abd3a3f098d9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-3c967278abd3a3f098d9.json"
+    },
+    {
+      "job_id": "oauth-04f6a1436a4c2cfbbf7e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-04f6a1436a4c2cfbbf7e.json"
+    },
+    {
+      "job_id": "sitemap-ace60a788de9ccb5c85d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-ace60a788de9ccb5c85d.json"
+    },
+    {
+      "job_id": "oauth-258955e3faf997a8ffe4",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-258955e3faf997a8ffe4.json"
+    },
+    {
+      "job_id": "mcp-61484abd67d4eead0fa9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-61484abd67d4eead0fa9.json"
+    },
+    {
+      "job_id": "llms-bc737cd62aaabf04138e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-bc737cd62aaabf04138e.json"
+    },
+    {
+      "job_id": "mcp-02ea99b550b6b22fa055",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-02ea99b550b6b22fa055.json"
+    },
+    {
+      "job_id": "llms-0dc6cf90833809b851ee",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-0dc6cf90833809b851ee.json"
+    },
+    {
+      "job_id": "protected_resource-63028ba01b0e6fb8d8e5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-63028ba01b0e6fb8d8e5.json"
+    },
+    {
+      "job_id": "api_catalog-90a03c2042c28e9570b1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-90a03c2042c28e9570b1.json"
+    },
+    {
+      "job_id": "robots-1ca59d23a1e2f6d49726",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-1ca59d23a1e2f6d49726.json"
+    },
+    {
+      "job_id": "mcp-9b03b22199fba529849f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-9b03b22199fba529849f.json"
+    },
+    {
+      "job_id": "sitemap-e17dc0a72b7eca4191b8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-e17dc0a72b7eca4191b8.json"
+    },
+    {
+      "job_id": "oauth-a08e12189084c15beccf",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-a08e12189084c15beccf.json"
+    },
+    {
+      "job_id": "sitemap-3112981486a5121957a4",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-3112981486a5121957a4.json"
+    },
+    {
+      "job_id": "sitemap-5bd0f0be404b3b3cb6f8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-5bd0f0be404b3b3cb6f8.json"
+    },
+    {
+      "job_id": "llms-e4cbe0378ac653291d53",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-e4cbe0378ac653291d53.json"
+    },
+    {
+      "job_id": "llms-d4879ecb4e202c2d360a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-d4879ecb4e202c2d360a.json"
+    },
+    {
+      "job_id": "mcp-4c3ace06204f5b48a1da",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-4c3ace06204f5b48a1da.json"
+    },
+    {
+      "job_id": "mcp-5c45b7117d79d46cdbc7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-5c45b7117d79d46cdbc7.json"
+    },
+    {
+      "job_id": "llms-048c03f13d7763f6db67",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-048c03f13d7763f6db67.json"
+    },
+    {
+      "job_id": "sitemap-50bf82cc8bbb98b6d363",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-50bf82cc8bbb98b6d363.json"
+    },
+    {
+      "job_id": "mcp-879994758971bd558b7d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-879994758971bd558b7d.json"
+    },
+    {
+      "job_id": "protected_resource-363d1b4eec8aad7da308",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-363d1b4eec8aad7da308.json"
+    },
+    {
+      "job_id": "markdown-f211c605b77b681e7c3e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-f211c605b77b681e7c3e.json"
+    },
+    {
+      "job_id": "sitemap-bfb14e4a44fd7943b1fd",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-bfb14e4a44fd7943b1fd.json"
+    },
+    {
+      "job_id": "api_catalog-ef4c59346c9fe42227b2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-ef4c59346c9fe42227b2.json"
+    },
+    {
+      "job_id": "mcp-0cec2ad4798a033da1d8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-0cec2ad4798a033da1d8.json"
+    },
+    {
+      "job_id": "oauth-3c9bde6af3966fcc8bad",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-3c9bde6af3966fcc8bad.json"
+    },
+    {
+      "job_id": "protected_resource-a7d403e0b2b08af29af5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-a7d403e0b2b08af29af5.json"
+    },
+    {
+      "job_id": "sitemap-b2e39e20593c090feec4",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-b2e39e20593c090feec4.json"
+    },
+    {
+      "job_id": "mcp-b373536a72808893e1fd",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-b373536a72808893e1fd.json"
+    },
+    {
+      "job_id": "mcp-a1f2878af8519c36619a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-a1f2878af8519c36619a.json"
+    },
+    {
+      "job_id": "markdown-41291c9f0a0b1c4ae0ae",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-41291c9f0a0b1c4ae0ae.json"
+    },
+    {
+      "job_id": "mcp-68e479b43ca8a187f6fa",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-68e479b43ca8a187f6fa.json"
+    },
+    {
+      "job_id": "oauth-f5739f47481e0e0150c0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-f5739f47481e0e0150c0.json"
+    },
+    {
+      "job_id": "api_catalog-d3a04c91f89378a62364",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-d3a04c91f89378a62364.json"
+    },
+    {
+      "job_id": "sitemap-924ad688d82884b2559f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-924ad688d82884b2559f.json"
+    },
+    {
+      "job_id": "markdown-77b151bd58933461c78f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-77b151bd58933461c78f.json"
+    },
+    {
+      "job_id": "oauth-d0991a23bcbe76b6a812",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-d0991a23bcbe76b6a812.json"
+    },
+    {
+      "job_id": "sitemap-cebed8b712a088017970",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-cebed8b712a088017970.json"
+    },
+    {
+      "job_id": "sitemap-2c4487e0a66bec820d5a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-2c4487e0a66bec820d5a.json"
+    },
+    {
+      "job_id": "robots-dd0582bf43e8160a9c2d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-dd0582bf43e8160a9c2d.json"
+    },
+    {
+      "job_id": "api_catalog-93340702f17c64aab008",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-93340702f17c64aab008.json"
+    },
+    {
+      "job_id": "oauth-8c520d8ca62c07a7a6b7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-8c520d8ca62c07a7a6b7.json"
+    },
+    {
+      "job_id": "mcp-924468f16bc23014a9c7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-924468f16bc23014a9c7.json"
+    },
+    {
+      "job_id": "oauth-a72b3005aed709b11eda",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-a72b3005aed709b11eda.json"
+    },
+    {
+      "job_id": "mcp-cad2d3919bf3e184b7b0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-cad2d3919bf3e184b7b0.json"
+    },
+    {
+      "job_id": "mcp-ae7ddc1cf346885545a8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-ae7ddc1cf346885545a8.json"
+    },
+    {
+      "job_id": "oauth-de822022a1860196a66c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-de822022a1860196a66c.json"
+    },
+    {
+      "job_id": "llms-3e9824b5c10d66dd29bd",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-3e9824b5c10d66dd29bd.json"
+    },
+    {
+      "job_id": "sitemap-a7fc599ce3d199fd8406",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-a7fc599ce3d199fd8406.json"
+    },
+    {
+      "job_id": "mcp-dfe1855df56dfe5b8c98",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-dfe1855df56dfe5b8c98.json"
+    },
+    {
+      "job_id": "oauth-671e8d10250fa75833e1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-671e8d10250fa75833e1.json"
+    },
+    {
+      "job_id": "mcp-6edaf6f5e462b0365f88",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-6edaf6f5e462b0365f88.json"
+    },
+    {
+      "job_id": "llms-e7b2292df4491d4ed431",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-e7b2292df4491d4ed431.json"
+    },
+    {
+      "job_id": "sitemap-6fd0eab77c5577278438",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-6fd0eab77c5577278438.json"
+    },
+    {
+      "job_id": "markdown-f0f7ad9f62380064c91c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-f0f7ad9f62380064c91c.json"
+    },
+    {
+      "job_id": "sitemap-493f8dea6fce908dcf09",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-493f8dea6fce908dcf09.json"
+    },
+    {
+      "job_id": "sitemap-8a6b67d8f3f5521781d5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-8a6b67d8f3f5521781d5.json"
+    },
+    {
+      "job_id": "llms-8e4b9e48d5c09eac7ff8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-8e4b9e48d5c09eac7ff8.json"
+    },
+    {
+      "job_id": "api_catalog-cb1442b5305804d98a14",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-cb1442b5305804d98a14.json"
+    },
+    {
+      "job_id": "api_catalog-be728d11495c7c2d3588",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-be728d11495c7c2d3588.json"
+    },
+    {
+      "job_id": "robots-290274d01f643fe1a2aa",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-290274d01f643fe1a2aa.json"
+    },
+    {
+      "job_id": "api_catalog-49bf0b7e7d99e01c65c6",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-49bf0b7e7d99e01c65c6.json"
+    },
+    {
+      "job_id": "mcp-616ff67e1d19054e3c5d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-616ff67e1d19054e3c5d.json"
+    },
+    {
+      "job_id": "api_catalog-ffaed37c4964cf6c54ae",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-ffaed37c4964cf6c54ae.json"
+    },
+    {
+      "job_id": "mcp-f2a0769373625fccebb1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-f2a0769373625fccebb1.json"
+    },
+    {
+      "job_id": "oauth-54128b204fff76e422b5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-54128b204fff76e422b5.json"
+    },
+    {
+      "job_id": "markdown-403902b902fbf1d212f0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-403902b902fbf1d212f0.json"
+    },
+    {
+      "job_id": "protected_resource-3b8d3f951f8b3d6ae7d2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-3b8d3f951f8b3d6ae7d2.json"
+    },
+    {
+      "job_id": "mcp-a2518fb25ae5a42ea682",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-a2518fb25ae5a42ea682.json"
+    },
+    {
+      "job_id": "markdown-5b9de2d4e95b82901ff3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-5b9de2d4e95b82901ff3.json"
+    },
+    {
+      "job_id": "protected_resource-f41bf97fe19fa6b191b5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-f41bf97fe19fa6b191b5.json"
+    },
+    {
+      "job_id": "mcp-0874b0cd439420f57c56",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-0874b0cd439420f57c56.json"
+    },
+    {
+      "job_id": "sitemap-54700c177e0643afc71a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-54700c177e0643afc71a.json"
+    },
+    {
+      "job_id": "mcp-04af7447dc87d65ebb5d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-04af7447dc87d65ebb5d.json"
+    },
+    {
+      "job_id": "mcp-43201d9c5ebae8e67379",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-43201d9c5ebae8e67379.json"
+    },
+    {
+      "job_id": "oauth-8d8d305aa983448728dc",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-8d8d305aa983448728dc.json"
+    },
+    {
+      "job_id": "llms-680db747badf94ce41fd",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-680db747badf94ce41fd.json"
+    },
+    {
+      "job_id": "sitemap-cdadb720f78a7c871b02",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-cdadb720f78a7c871b02.json"
+    },
+    {
+      "job_id": "mcp-151fe7dcdb4399d60810",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-151fe7dcdb4399d60810.json"
+    },
+    {
+      "job_id": "sitemap-b70e646d837e22b6b330",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-b70e646d837e22b6b330.json"
+    },
+    {
+      "job_id": "sitemap-8d178ce0c314d494fe17",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-8d178ce0c314d494fe17.json"
+    },
+    {
+      "job_id": "oauth-41ad60a41965332f6597",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-41ad60a41965332f6597.json"
+    },
+    {
+      "job_id": "mcp-67f42ff15671edebbbb0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-67f42ff15671edebbbb0.json"
+    },
+    {
+      "job_id": "protected_resource-6b15016b5ab1de7d530f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-6b15016b5ab1de7d530f.json"
+    },
+    {
+      "job_id": "sitemap-7de22b091dbf3a7c88c3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-7de22b091dbf3a7c88c3.json"
+    },
+    {
+      "job_id": "mcp-0f1c6437053ccd7ed4af",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-0f1c6437053ccd7ed4af.json"
+    },
+    {
+      "job_id": "mcp-e276301fcdc3fe129d0e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-e276301fcdc3fe129d0e.json"
+    },
+    {
+      "job_id": "mcp-a98bf795281827aa0302",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-a98bf795281827aa0302.json"
+    },
+    {
+      "job_id": "sitemap-3510fe0571d336afe560",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-3510fe0571d336afe560.json"
+    },
+    {
+      "job_id": "api_catalog-7d64770cb99e1fc6a347",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-7d64770cb99e1fc6a347.json"
+    },
+    {
+      "job_id": "markdown-c48efa85f80d0747d8f0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-c48efa85f80d0747d8f0.json"
+    },
+    {
+      "job_id": "sitemap-3b69661ff93dfb3af6f1",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-3b69661ff93dfb3af6f1.json"
+    },
+    {
+      "job_id": "oauth-ab1a76f091311543581f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-ab1a76f091311543581f.json"
+    },
+    {
+      "job_id": "mcp-2f6a203b247a6d29e99d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-2f6a203b247a6d29e99d.json"
+    },
+    {
+      "job_id": "oauth-d40fa22d7098e33028d7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-d40fa22d7098e33028d7.json"
+    },
+    {
+      "job_id": "mcp-508e2a90683547137a72",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-508e2a90683547137a72.json"
+    },
+    {
+      "job_id": "sitemap-698e956e9fa58d95bfad",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-698e956e9fa58d95bfad.json"
+    },
+    {
+      "job_id": "oauth-576f2fd965c3fa47f813",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-576f2fd965c3fa47f813.json"
+    },
+    {
+      "job_id": "oauth-e90ef5b12b65a4fd1f22",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-e90ef5b12b65a4fd1f22.json"
+    },
+    {
+      "job_id": "protected_resource-5e93b192958da6a3a7b9",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-5e93b192958da6a3a7b9.json"
+    },
+    {
+      "job_id": "robots-916ae5503c1023033598",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-916ae5503c1023033598.json"
+    },
+    {
+      "job_id": "sitemap-2c90e89558c78988c67e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-2c90e89558c78988c67e.json"
+    },
+    {
+      "job_id": "protected_resource-925c3d670ef4fa444529",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-925c3d670ef4fa444529.json"
+    },
+    {
+      "job_id": "sitemap-09fd9f63c52ce67ced79",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-09fd9f63c52ce67ced79.json"
+    },
+    {
+      "job_id": "robots-1d07c250fc4765563328",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-1d07c250fc4765563328.json"
+    },
+    {
+      "job_id": "sitemap-2abbd4cfcd83f844f5da",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-2abbd4cfcd83f844f5da.json"
+    },
+    {
+      "job_id": "protected_resource-c72fe56a1780a523c6a2",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-c72fe56a1780a523c6a2.json"
+    },
+    {
+      "job_id": "oauth-16b8dc8e861c97c1853f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-16b8dc8e861c97c1853f.json"
+    },
+    {
+      "job_id": "protected_resource-2d5d0d4546fc193c9c01",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-2d5d0d4546fc193c9c01.json"
+    },
+    {
+      "job_id": "llms-4e82884485783dda877d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-4e82884485783dda877d.json"
+    },
+    {
+      "job_id": "oauth-a5fc77abe1e910d91952",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-a5fc77abe1e910d91952.json"
+    },
+    {
+      "job_id": "oauth-69d295a5a711ea2219ba",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-69d295a5a711ea2219ba.json"
+    },
+    {
+      "job_id": "protected_resource-757e5a0efb4ddccdfdb7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-757e5a0efb4ddccdfdb7.json"
+    },
+    {
+      "job_id": "sitemap-742e20850fa08c4b4a65",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-742e20850fa08c4b4a65.json"
+    },
+    {
+      "job_id": "oauth-63d5d5804cf584c1ff50",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-63d5d5804cf584c1ff50.json"
+    },
+    {
+      "job_id": "markdown-f449d3653be5f470b5b8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-f449d3653be5f470b5b8.json"
+    },
+    {
+      "job_id": "sitemap-a8c207170c2f209163bf",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-a8c207170c2f209163bf.json"
+    },
+    {
+      "job_id": "oauth-c32148a4efb1a7f3eac3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-c32148a4efb1a7f3eac3.json"
+    },
+    {
+      "job_id": "mcp-3221ff415722bb67c312",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-3221ff415722bb67c312.json"
+    },
+    {
+      "job_id": "mcp-7efa36b3b0d8fc7f6bbb",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-7efa36b3b0d8fc7f6bbb.json"
+    },
+    {
+      "job_id": "sitemap-379c2ba3e427fc1a3d36",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-379c2ba3e427fc1a3d36.json"
+    },
+    {
+      "job_id": "oauth-daf92b931804cf5ef931",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-daf92b931804cf5ef931.json"
+    },
+    {
+      "job_id": "sitemap-a040abde69812629464e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-a040abde69812629464e.json"
+    },
+    {
+      "job_id": "mcp-24a29f34242e46b5d6c0",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-24a29f34242e46b5d6c0.json"
+    },
+    {
+      "job_id": "sitemap-4594a7505e1d822b4bfa",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-4594a7505e1d822b4bfa.json"
+    },
+    {
+      "job_id": "sitemap-451ff8daedd4c36fbf21",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-451ff8daedd4c36fbf21.json"
+    },
+    {
+      "job_id": "sitemap-b064771010a9a13eacd6",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-b064771010a9a13eacd6.json"
+    },
+    {
+      "job_id": "mcp-4c3b5e9a4630492d6938",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-4c3b5e9a4630492d6938.json"
+    },
+    {
+      "job_id": "sitemap-c83a8a02b6db92fdc4a7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-c83a8a02b6db92fdc4a7.json"
+    },
+    {
+      "job_id": "mcp-b4ba1e9543eaa6b50174",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-b4ba1e9543eaa6b50174.json"
+    },
+    {
+      "job_id": "mcp-7d2535e76425bce7a0ef",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-7d2535e76425bce7a0ef.json"
+    },
+    {
+      "job_id": "sitemap-b0f12706e0269fa5f90b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-b0f12706e0269fa5f90b.json"
+    },
+    {
+      "job_id": "oauth-dfa5d6220277e35a55a7",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-dfa5d6220277e35a55a7.json"
+    },
+    {
+      "job_id": "api_catalog-4deb5cc81fef3ebe4a4a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-4deb5cc81fef3ebe4a4a.json"
+    },
+    {
+      "job_id": "markdown-47a5047d2549959c5d39",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-47a5047d2549959c5d39.json"
+    },
+    {
+      "job_id": "oauth-a8c345da6af7094ea797",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-a8c345da6af7094ea797.json"
+    },
+    {
+      "job_id": "markdown-43791612c3f48dd826fd",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-43791612c3f48dd826fd.json"
+    },
+    {
+      "job_id": "protected_resource-f14de4974dfb619f409b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-f14de4974dfb619f409b.json"
+    },
+    {
+      "job_id": "llms-b2b52738e7b96fb47a52",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-b2b52738e7b96fb47a52.json"
+    },
+    {
+      "job_id": "api_catalog-42d90baae6b243840387",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-42d90baae6b243840387.json"
+    },
+    {
+      "job_id": "markdown-a7b64fa46e623559a445",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-a7b64fa46e623559a445.json"
+    },
+    {
+      "job_id": "oauth-bc1e43b34c6e9569c92d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-bc1e43b34c6e9569c92d.json"
+    },
+    {
+      "job_id": "protected_resource-0b337ca06b19ebfa9509",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-0b337ca06b19ebfa9509.json"
+    },
+    {
+      "job_id": "sitemap-b23b6820944d36f32306",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-b23b6820944d36f32306.json"
+    },
+    {
+      "job_id": "api_catalog-a647b508dc96d0c8004a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-a647b508dc96d0c8004a.json"
+    },
+    {
+      "job_id": "mcp-72671258d3d11dfc9b72",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-72671258d3d11dfc9b72.json"
+    },
+    {
+      "job_id": "mcp-5044a5895202e941e483",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-5044a5895202e941e483.json"
+    },
+    {
+      "job_id": "api_catalog-0fa389947a42085e9336",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-0fa389947a42085e9336.json"
+    },
+    {
+      "job_id": "mcp-4a409357428950f6fdcf",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-4a409357428950f6fdcf.json"
+    },
+    {
+      "job_id": "mcp-5759c141a7c7fcf4966e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-5759c141a7c7fcf4966e.json"
+    },
+    {
+      "job_id": "mcp-da11b330f10f4f2e58e8",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-da11b330f10f4f2e58e8.json"
+    },
+    {
+      "job_id": "sitemap-ed5854316f4d8b377d22",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-ed5854316f4d8b377d22.json"
+    },
+    {
+      "job_id": "mcp-e14ba2fb780334c1607c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-e14ba2fb780334c1607c.json"
+    },
+    {
+      "job_id": "mcp-a3cab1c686072aee5dcc",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-a3cab1c686072aee5dcc.json"
+    },
+    {
+      "job_id": "mcp-b50d0634fc7e6a27dd82",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-b50d0634fc7e6a27dd82.json"
+    },
+    {
+      "job_id": "protected_resource-d951c2a24bb23db4bf66",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-d951c2a24bb23db4bf66.json"
+    },
+    {
+      "job_id": "mcp-b07d919e076a93725234",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-b07d919e076a93725234.json"
+    },
+    {
+      "job_id": "sitemap-4908b0d0c921cf31bc4a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-4908b0d0c921cf31bc4a.json"
+    },
+    {
+      "job_id": "markdown-c1e225ced5cde9c7aa83",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-c1e225ced5cde9c7aa83.json"
+    },
+    {
+      "job_id": "robots-e52e30b436864bae999e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-e52e30b436864bae999e.json"
+    },
+    {
+      "job_id": "oauth-3658a37e87e2f5f0450e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-3658a37e87e2f5f0450e.json"
+    },
+    {
+      "job_id": "mcp-c929ae23a09884c22e49",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-c929ae23a09884c22e49.json"
+    },
+    {
+      "job_id": "llms-c366b2312abb6eac3aae",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-c366b2312abb6eac3aae.json"
+    },
+    {
+      "job_id": "oauth-f0df7a40544a6ea5b7ac",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-f0df7a40544a6ea5b7ac.json"
+    },
+    {
+      "job_id": "sitemap-9259c906d78cbea34fce",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-9259c906d78cbea34fce.json"
+    },
+    {
+      "job_id": "protected_resource-19f2573681bc84eb2f79",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-19f2573681bc84eb2f79.json"
+    },
+    {
+      "job_id": "sitemap-cb56a224c5ac6de711e5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-cb56a224c5ac6de711e5.json"
+    },
+    {
+      "job_id": "protected_resource-3762e6a49253f8eb1648",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-3762e6a49253f8eb1648.json"
+    },
+    {
+      "job_id": "protected_resource-d578894cf2d473039c66",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/protected_resource-d578894cf2d473039c66.json"
+    },
+    {
+      "job_id": "mcp-c17cbd448398b2d5ff14",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-c17cbd448398b2d5ff14.json"
+    },
+    {
+      "job_id": "mcp-c307ca87eb28951b1e07",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-c307ca87eb28951b1e07.json"
+    },
+    {
+      "job_id": "api_catalog-b742eb7b3b6a9e640d7e",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-b742eb7b3b6a9e640d7e.json"
+    },
+    {
+      "job_id": "sitemap-ab6278f5150dbba9c9c5",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-ab6278f5150dbba9c9c5.json"
+    },
+    {
+      "job_id": "oauth-0d5a91c1a73f0b87dc63",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-0d5a91c1a73f0b87dc63.json"
+    },
+    {
+      "job_id": "mcp-08d13c3e3062e1bbad1b",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-08d13c3e3062e1bbad1b.json"
+    },
+    {
+      "job_id": "oauth-e8b5e9af551a45046127",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/oauth-e8b5e9af551a45046127.json"
+    },
+    {
+      "job_id": "markdown-ad9b1e06ba76e89fa904",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/markdown-ad9b1e06ba76e89fa904.json"
+    },
+    {
+      "job_id": "sitemap-85a0c1de51c0e970c21d",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-85a0c1de51c0e970c21d.json"
+    },
+    {
+      "job_id": "robots-08d65b026ba10b18fe08",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-08d65b026ba10b18fe08.json"
+    },
+    {
+      "job_id": "llms-44fc4b0d237f5baebc4f",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-44fc4b0d237f5baebc4f.json"
+    },
+    {
+      "job_id": "llms-7f5215f1547bbea72feb",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-7f5215f1547bbea72feb.json"
+    },
+    {
+      "job_id": "mcp-a0138da8a5ca0147958c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/mcp-a0138da8a5ca0147958c.json"
+    },
+    {
+      "job_id": "api_catalog-a78b3ef1691dfb0bb1a3",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/api_catalog-a78b3ef1691dfb0bb1a3.json"
+    },
+    {
+      "job_id": "llms-62871ca77a641a47c31c",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/llms-62871ca77a641a47c31c.json"
+    },
+    {
+      "job_id": "robots-59a3e1fd1531a700ba1a",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/robots-59a3e1fd1531a700ba1a.json"
+    },
+    {
+      "job_id": "sitemap-4114d78eea6197be6187",
+      "reason": "no_independent_responsive_origin_observation_in_this_wave",
+      "source": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/resource_checks_continuation/sites/sitemap-4114d78eea6197be6187.json"
+    }
+  ]
+}

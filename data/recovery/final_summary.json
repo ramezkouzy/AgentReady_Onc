@@ -1,0 +1,69 @@
+{
+  "urls": 1204,
+  "components_per_url": 15,
+  "baseline_complete": 332,
+  "archive_complete": 384,
+  "final_complete": 636,
+  "scope_qualified_complete": 636,
+  "coverage_qualified": 693,
+  "remaining_unknown_cells": 4504,
+  "remaining_incomplete_urls": 568,
+  "unknown_states": {
+    "transport_or_server_limited": 3534,
+    "access_limited": 539,
+    "scope_mismatch": 115,
+    "definition_limited": 101,
+    "invalid_or_nonweb_target": 90,
+    "unknown": 71,
+    "structural_or_definition_limited": 54
+  },
+  "coding_corrections": 54,
+  "direct_component_cells": 1288,
+  "newly_complete": 304,
+  "baseline_complete_lost": 0,
+  "transport_limited_urls": 408,
+  "run_summaries": [
+    {
+      "run": "page_checks",
+      "planned_jobs": 590,
+      "completed_records": 590,
+      "started_utc": "2026-11-28T22:19:21.706Z",
+      "finished_utc": "2026-11-28T22:28:25.652Z",
+      "lighthouse_scans": 0,
+      "cloudflare_scans": 0
+    },
+    {
+      "run": "resource_checks",
+      "planned_jobs": 4336,
+      "completed_records": 413,
+      "started_utc": "2026-11-28T22:29:41.416Z",
+      "finished_utc": "2026-11-28T22:30:28.331Z",
+      "lighthouse_scans": 0,
+      "cloudflare_scans": 0
+    },
+    {
+      "run": "resource_checks_continuation",
+      "planned_jobs": 3881,
+      "completed_records": 3881,
+      "started_utc": "2026-11-28T22:31:56.489Z",
+      "finished_utc": "2026-11-28T23:04:16.335Z",
+      "lighthouse_scans": 0,
+      "cloudflare_scans": 0
+    },
+    {
+      "run": "resource_checks_final_followups",
+      "planned_jobs": 12,
+      "completed_records": 12,
+      "started_utc": "2026-11-28T23:05:55.051Z",
+      "finished_utc": "2026-11-28T23:06:16.247Z",
+      "lighthouse_scans": 0,
+      "cloudflare_scans": 0
+    }
+  ],
+  "collection_complete": true,
+  "unfinished_valid_jobs": 0,
+  "lighthouse_scans_repeated": 0,
+  "cloudflare_scans_repeated": 0,
+  "original_scores_preserved_except_documented_corrections": true,
+  "unknowns_imputed_as_zero": false
+}

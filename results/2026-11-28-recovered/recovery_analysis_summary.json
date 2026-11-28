@@ -1,0 +1,96 @@
+{
+  "stage_summaries": [
+    {
+      "analysis": "Original delivered baseline",
+      "observed_urls": 332,
+      "missing_urls": 872,
+      "median": 51.75097998358569,
+      "q1": 47.07672030673599,
+      "q3": 55.25878302694282,
+      "median_ci_low": 51.49558984309558,
+      "median_ci_high": 52.32182188424949
+    },
+    {
+      "analysis": "Baseline after documented coding corrections",
+      "observed_urls": 329,
+      "missing_urls": 875,
+      "median": 51.84819503525963,
+      "q1": 47.12482561127836,
+      "q3": 55.26950512324877,
+      "median_ci_low": 51.50314121885458,
+      "median_ci_high": 52.36488401839112
+    },
+    {
+      "analysis": "Archive-only supplement",
+      "observed_urls": 384,
+      "missing_urls": 820,
+      "median": 51.72366795429973,
+      "q1": 47.07672030673599,
+      "q3": 55.25345500394175,
+      "median_ci_low": 51.49837812334329,
+      "median_ci_high": 52.24351308697853
+    },
+    {
+      "analysis": "Completed best-available evidence supplement",
+      "observed_urls": 636,
+      "missing_urls": 568,
+      "median": 52.04913977529098,
+      "q1": 47.06039432520079,
+      "q3": 56.642283068821534,
+      "median_ci_low": 51.560593430052094,
+      "median_ci_high": 53.06260422583271
+    },
+    {
+      "analysis": "Exclude source-scope/status conflicts",
+      "observed_urls": 636,
+      "missing_urls": 568,
+      "median": 52.04913977529098,
+      "q1": 47.06039432520079,
+      "q3": 56.642283068821534,
+      "median_ci_low": 51.560593430052094,
+      "median_ci_high": 53.06260422583271
+    },
+    {
+      "analysis": "No direct-client component evidence",
+      "observed_urls": 384,
+      "missing_urls": 820,
+      "median": 51.72366795429973,
+      "q1": 47.07672030673599,
+      "q3": 55.25345500394175,
+      "median_ci_low": 51.49837812334329,
+      "median_ci_high": 52.24351308697853
+    },
+    {
+      "analysis": "Coverage-qualified sensitivity",
+      "observed_urls": 693,
+      "missing_urls": 511,
+      "median": 52.028107005608966,
+      "q1": 47.10381990278157,
+      "q3": 56.017593611557885,
+      "median_ci_low": 51.53968203980139,
+      "median_ci_high": 53.00774165678527
+    }
+  ],
+  "paired_complete_urls": 332,
+  "paired_changed_scores": 0,
+  "paired_max_absolute_change": 0.0,
+  "interpretation": "Each stage has a selected complete-case sample; changing stage medians does not measure longitudinal improvement. Source-quality sensitivities do not correct all measurement heterogeneity or missing-not-at-random selection.",
+  "source_quality_models": [
+    {
+      "analysis": "Exclude source-scope/status conflicts",
+      "status": "estimated",
+      "program_n": 567,
+      "clusters": 316,
+      "formula": "strict_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+      "coefficient_and_cluster_covariance_independently_verified": true
+    },
+    {
+      "analysis": "No direct-client component evidence",
+      "status": "estimated",
+      "program_n": 341,
+      "clusters": 201,
+      "formula": "strict_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+      "coefficient_and_cluster_covariance_independently_verified": true
+    }
+  ]
+}

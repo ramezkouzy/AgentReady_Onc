@@ -1,0 +1,31 @@
+variable,table,type_or_units,definition
+recovered_any_schema_markup,recovered_measurements.csv,0/1/unknown,Supplemental rendered evidence of any schema format. Fills only missing any-schema auxiliary data used by archetypes; not a new composite component.
+recovery_destination_changed,recovered_measurements.csv,boolean,Targeted observed final document differs from retained known baseline final document. Page-derived supplement is rejected for that document.
+recovery_access_conflict,recovered_measurements.csv,boolean,A targeted raw HTTP observation disagrees with retained determinate baseline HTTP access. Baseline value remains retained.
+recovery_page_record,recovered_measurements.csv,path,"Original local targeted page-record path. Metadata, not a portable dependency."
+recovery_http_status,recovered_measurements.csv,HTTP status/unknown,"Status of targeted raw HTTP observation, including failed status responses. Not necessarily a usable HTML measurement."
+recovery_http_state,recovered_measurements.csv,category/unknown,"Collector HTTP outcome state. Measured, non_html, http_error, network_error, challenge_signature or extraction_error."
+recovery_browser_state,recovered_measurements.csv,category/unknown,Collector passive browser outcome; blank if browser evidence was not requested.
+recovery_resource_origin,recovered_measurements.csv,origin/unknown,Observed retained or newly resolved origin used to match root-resource evidence.
+recovery_origin_basis,recovered_measurements.csv,category,"Reason for the retained or newly resolved resource origin, or invalid/nonweb target."
+recovery_document_url,recovered_measurements.csv,URL/unknown,"Retained final document anchor for page-level headers, Markdown and path-specific robots policy."
+external_sitemap_declared_unverified,recovered_measurements.csv,boolean/unknown,External Sitemap directive exists without a positive same-origin panel; external resource remains outside the finite same-origin panel.
+baseline_value,component_provenance.csv,fraction/unknown,Original delivered component before recovery and documented correction.
+value,component_provenance.csv,fraction/unknown,"Final component, before multiplication by its 0-100 point weight."
+weight,component_provenance.csv,points,Maximum possible contribution to the 100-point composite.
+stage,component_provenance.csv,category,"Baseline retention, archive extraction/correction, archived endpoint union, or targeted page/resource stage. See recovery_changes.csv for supplemental decisions."
+validation_reason,component_provenance.csv,category/text,Evidence-selection/extraction decision or exact unresolved reason.
+source_mode,component_provenance.csv,category,"direct_study_client, archived_provider_or_technical, or unresolved. Direct indicates at least one direct source used by a resolved cell."
+source_files_json,component_provenance.csv,JSON array of paths,Original local source references; redacted direct observation export maps original records by path/hash. Raw source files remain local.
+source_sha256_json,component_provenance.csv,JSON array of hashes,Original source-byte SHA-256 values in the same order as source_files_json. Repository manifest separately hashes exported files.
+first_observed_utc,component_provenance.csv,UTC timestamp/unknown,Earliest referenced source observation time; not processing time.
+last_observed_utc,component_provenance.csv,UTC timestamp/unknown,Latest referenced source observation time. Mixed-date cells remain explicit.
+baseline_coding_correction,component_provenance.csv,boolean,Cell is among the 54 documented extraction corrections. See baseline_corrections.csv.
+state,component_provenance.csv; unresolved_components.csv,category,"Resolved: measured_zero, measured_positive or measured_fraction. Unresolved: transport_or_server_limited, access_limited, scope_mismatch, definition_limited, structural_or_definition_limited, invalid_or_nonweb_target, or unknown for inconclusive representations/panels."
+scope_qualified_strict_composite,url_recovery_status.csv,0-100/unknown,"Strict score retained only if source final-document keys and HTTP statuses are consistent and destination did not change. Sensitivity, not a replacement score."
+direct_component_count,url_recovery_status.csv,count,Number of resolved components with any new direct study-client source. Count does not imply a contemporaneous complete score.
+component_source_span_days,url_recovery_status.csv,days/unknown,Difference between earliest/latest resolved component source timestamps. Not time spent collecting the individual address.
+detail_json,targeted_attempts.csv,JSON object,"Parsed endpoint evidence: robots rules and declarations, Link relations, text size, XML structure or protocol shape. Missing bodies remain referenced only by hash."
+original_record_sha256,direct_observations.jsonl.gz,SHA-256,Hash of original unredacted local record; does not equal redacted export serialization hash.
+narrow_healthcare_types,measurement_sensitivity_inputs.csv,0/1/unknown,"JSON-LD includes Hospital, MedicalOrganization, Physician, MedicalClinic or MedicalBusiness; Organization and FAQPage excluded."
+minimal_link_relations,measurement_sensitivity_inputs.csv,0/1/unknown,"For direct source cells, alternate/service-doc/service-desc/describedby/license relation detection. Retains provider-based cells for paired construction sensitivity."

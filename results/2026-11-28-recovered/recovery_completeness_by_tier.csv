@@ -1,0 +1,7 @@
+tier,program_records,complete_composite_programs,scope_qualified_complete,any_direct_component,median_missing_components
+academic,261,153,153,101,0.0
+descriptive,41,7,7,2,15.0
+large_community,802,435,435,292,0.0
+missing,46,32,32,16,0.0
+nci,67,38,38,28,0.0
+small_community,157,80,80,57,0.0

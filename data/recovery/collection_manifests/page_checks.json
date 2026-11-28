@@ -1,0 +1,33 @@
+{
+  "schema": "aro.targeted-composite/1",
+  "fingerprint": "4f35df92b9ffb9e09efc90af2235619c0fb9be2d84e7f77e055b7b3b37d00480",
+  "started_utc": "2026-11-28T22:19:21.706Z",
+  "job_count": 590,
+  "code_sha256": "1f1ee7a5c4b9ed2e2d6058b1b4acd27bde359e1a2ce77876dbf0797412c4aa12",
+  "jobs_sha256": "0ec2dba3f4fd5b149720c1ec4f5da8798e0d29f0c6db5460bd0bd643ae249936",
+  "protocol_sha256": "672139d17f30f208c3757e63568c650b7e36a980d191dc442d3dcb0c8f860527",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.37 Safari/537.36 AgentReadyOncologyResearch/1.1.1",
+  "node": "v22.14.0",
+  "chrome": "158.0.8127.37",
+  "lighthouse_scans": 0,
+  "cloudflare_scans": 0,
+  "finished_utc": "2026-11-28T22:28:25.652Z",
+  "completed_this_invocation": 590,
+  "skipped": 0,
+  "outcomes": {
+    "http_error/not_requested": 148,
+    "measured/not_requested": 167,
+    "network_error/not_requested": 11,
+    "network_error/browser_error": 180,
+    "http_error/http_error": 51,
+    "non_html/browser_error": 1,
+    "measured/measured": 18,
+    "http_error/measured": 6,
+    "http_error/browser_error": 3,
+    "not_requested/measured": 1,
+    "network_error/http_error": 1,
+    "not_requested/http_error": 1,
+    "network_error/measured": 1,
+    "measured/browser_error": 1
+  }
+}

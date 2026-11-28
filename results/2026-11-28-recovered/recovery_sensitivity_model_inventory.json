@@ -1,0 +1,18 @@
+[
+  {
+    "analysis": "Exclude source-scope/status conflicts",
+    "status": "estimated",
+    "program_n": 567,
+    "clusters": 316,
+    "formula": "strict_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+    "coefficient_and_cluster_covariance_independently_verified": true
+  },
+  {
+    "analysis": "No direct-client component evidence",
+    "status": "estimated",
+    "program_n": 341,
+    "clusters": 201,
+    "formula": "strict_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+    "coefficient_and_cluster_covariance_independently_verified": true
+  }
+]

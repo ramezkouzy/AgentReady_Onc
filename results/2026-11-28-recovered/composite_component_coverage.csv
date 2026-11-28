@@ -1,0 +1,16 @@
+component,domain,max_points,observed_n,unavailable_n,mean_fraction,fully_met_n,zero_n
+access_http,Access and bot governance,10,1007,197,0.8401191658391262,846,161
+robots_present,Access and bot governance,5,958,246,0.9572025052192067,917,41
+retrieval_allowed,Access and bot governance,5,958,246,0.9624217118997912,922,36
+content_signal,Access and bot governance,5,966,238,0.020703933747412008,20,946
+sitemap,Machine-readable delivery,5,808,396,0.9084158415841584,734,74
+link_header,Machine-readable delivery,5,809,395,0.11124845488257108,90,719
+markdown,Machine-readable delivery,10,866,338,0.04734411085450346,41,825
+llms_within_ceiling,Machine-readable delivery,5,945,259,0.08677248677248678,82,863
+ssr_ratio,Semantic and JS interpretability,10,790,414,0.9100247970399523,553,7
+healthcare_jsonld,Semantic and JS interpretability,8,947,257,0.5374868004223865,509,438
+semantic_controls,Semantic and JS interpretability,7,947,257,0.8286873806468205,350,3
+canonical,Protocols and trust signals,5,947,257,0.877507919746568,831,116
+temporal,Protocols and trust signals,5,948,256,0.3924050632911392,372,576
+protocol,Protocols and trust signals,10,814,390,0.052825552825552825,43,771
+html_efficiency,Protocols and trust signals,5,846,358,0.03173741576053858,0,31

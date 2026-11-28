@@ -1,0 +1,476 @@
+[
+  {
+    "page_id": "p-0681e0d8a2d5b1b7",
+    "reason": "non_html_target_core_features_not_applicable",
+    "components": [
+      "ssr_ratio",
+      "healthcare_jsonld",
+      "semantic_controls",
+      "canonical",
+      "temporal",
+      "html_efficiency"
+    ]
+  },
+  {
+    "page_id": "p-07b39ce511ac8613",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-0a40711c7672f942",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-0b24aee9cd14750f",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-0e687626ac088648",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-1057e68763324d36",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-129d06ee0e27040b",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-13dcf1a94a0233dd",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-18dd087b119c94b6",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-1a0c3244f1aa39d1",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-1cd0499a7d6a394a",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-1eff63a72897db17",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-231084ea93b6b373",
+    "reason": "invalid_or_nonweb_listed_address",
+    "components": [
+      "access_http",
+      "robots_present",
+      "retrieval_allowed",
+      "content_signal",
+      "sitemap",
+      "link_header",
+      "markdown",
+      "llms_within_ceiling",
+      "ssr_ratio",
+      "healthcare_jsonld",
+      "semantic_controls",
+      "canonical",
+      "temporal",
+      "protocol",
+      "html_efficiency"
+    ]
+  },
+  {
+    "page_id": "p-2a1b5ea360fee39b",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-3d6cf9d88f0d02fc",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-3ebf4d5f630dd7bb",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-3f8e2f9395574104",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-49309eb519d1dc16",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-4ce662bea0393c20",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-5478f53fdb3bf1e2",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-551a6b122424f234",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-5743d8dfb3150c72",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-5a5c2d41e3282772",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-5e1e9cf48b1e32b5",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-67af03b69ff0cf07",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-6874c3fd14cc7b1b",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-6a2968ced43534b9",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-6d2692b0a92ccab7",
+    "reason": "invalid_or_nonweb_listed_address",
+    "components": [
+      "access_http",
+      "robots_present",
+      "retrieval_allowed",
+      "content_signal",
+      "sitemap",
+      "link_header",
+      "markdown",
+      "llms_within_ceiling",
+      "ssr_ratio",
+      "healthcare_jsonld",
+      "semantic_controls",
+      "canonical",
+      "temporal",
+      "protocol",
+      "html_efficiency"
+    ]
+  },
+  {
+    "page_id": "p-73a2d55971e0b3b4",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-7b516ddffe4b1679",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-7eb3d34c5aeef7d3",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-823109302e36424c",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-857f8145132c33a4",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-8804ac97a4c9e397",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-8855b9367bb36efc",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-89288b9b9894d7c3",
+    "reason": "invalid_or_nonweb_listed_address",
+    "components": [
+      "access_http",
+      "robots_present",
+      "retrieval_allowed",
+      "content_signal",
+      "sitemap",
+      "link_header",
+      "markdown",
+      "llms_within_ceiling",
+      "ssr_ratio",
+      "healthcare_jsonld",
+      "semantic_controls",
+      "canonical",
+      "temporal",
+      "protocol",
+      "html_efficiency"
+    ]
+  },
+  {
+    "page_id": "p-8f9969d7bb3d5b09",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-946311dd0e8732fe",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-9c3a447f8b92b3ad",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-a0802f03d4aff47d",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-a1e041074491fab4",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-a1fdea0296acc1f4",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-af0945e92952fd33",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-b52ea36627a2cb0a",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-b68bfc07d78274af",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-bbbf0cfcf6ad38f9",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-be411306c912c732",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-c4ababb82f589c3d",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-cc47a183594cc60d",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-d0a12f85c4dd7d6c",
+    "reason": "invalid_or_nonweb_listed_address",
+    "components": [
+      "access_http",
+      "robots_present",
+      "retrieval_allowed",
+      "content_signal",
+      "sitemap",
+      "link_header",
+      "markdown",
+      "llms_within_ceiling",
+      "ssr_ratio",
+      "healthcare_jsonld",
+      "semantic_controls",
+      "canonical",
+      "temporal",
+      "protocol",
+      "html_efficiency"
+    ]
+  },
+  {
+    "page_id": "p-d2ea9bcfe845f6ae",
+    "reason": "invalid_or_nonweb_listed_address",
+    "components": [
+      "access_http",
+      "robots_present",
+      "retrieval_allowed",
+      "content_signal",
+      "sitemap",
+      "link_header",
+      "markdown",
+      "llms_within_ceiling",
+      "ssr_ratio",
+      "healthcare_jsonld",
+      "semantic_controls",
+      "canonical",
+      "temporal",
+      "protocol",
+      "html_efficiency"
+    ]
+  },
+  {
+    "page_id": "p-da136625ba89109e",
+    "reason": "invalid_or_nonweb_listed_address",
+    "components": [
+      "access_http",
+      "robots_present",
+      "retrieval_allowed",
+      "content_signal",
+      "sitemap",
+      "link_header",
+      "markdown",
+      "llms_within_ceiling",
+      "ssr_ratio",
+      "healthcare_jsonld",
+      "semantic_controls",
+      "canonical",
+      "temporal",
+      "protocol",
+      "html_efficiency"
+    ]
+  },
+  {
+    "page_id": "p-db6279e4e832c3ed",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-e36ca7029d8cb0e9",
+    "reason": "short_rendered_text_quality_screen",
+    "components": [
+      "ssr_ratio"
+    ]
+  },
+  {
+    "page_id": "p-ff14f9ba35ae08e8",
+    "reason": "different_baseline_documents_not_a_comparable_ratio",
+    "components": [
+      "ssr_ratio"
+    ]
+  }
+]

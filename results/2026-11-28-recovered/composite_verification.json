@@ -1,0 +1,35 @@
+{
+  "listed_url_scores_checked": 1204,
+  "program_links_checked": 1374,
+  "strict_scores": 636,
+  "coverage_qualified_scores": 693,
+  "unknowns_not_imputed_as_zero": true,
+  "all_score_bounds_verified": true,
+  "models_independently_verified": [
+    {
+      "model": "Clustered OLS",
+      "outcome": "strict_composite",
+      "n": 567,
+      "cluster_sandwich_verified": true
+    },
+    {
+      "model": "MixedLM",
+      "n": 552,
+      "conditional_GLS_coefficients_verified": true
+    },
+    {
+      "model": "Clustered OLS",
+      "outcome": "coverage_qualified_composite",
+      "n": 618,
+      "cluster_sandwich_verified": true
+    },
+    {
+      "model": "Binomial GLM",
+      "outcome": "functional_accessibility",
+      "n": 827,
+      "cluster_sandwich_verified": true
+    }
+  ],
+  "archived_evidence": "all 19229 archived input hashes verified",
+  "website_scans_repeated": 0
+}

@@ -1,6 +1,30 @@
 # Reproduction and code guide
 
-## Portable statistical rerun
+## Completed recovery supplement
+
+Run `python scripts/reproduce_recovered.py` for the latest analysis. It calls
+`analysis/run_recovered_analysis.py` using `data/inputs/`, `data/recovery/` and the
+preserved `results/2026-11-28/` baseline. It refuses an existing output directory,
+writes to `reproduced_recovery_results/` and compares 18 substantive tables at
+1e-10 tolerance. Use `--out /path/to/new/folder` to select another output.
+
+This statistical rerun uses no network or external raw paths. Recovery source
+extraction scripts (`recover_composite_archives`, `apply_composite_recovery`,
+`finalize_composite_recovery`, `extract_recovery_sensitivity_inputs`,
+`verify_recovery_measurements`) require the original workspace/archive tree.
+They are retained for audit, not invoked by the portable runner. Collection
+code is likewise excluded from both offline runners.
+
+`data/recovery/direct_observations.jsonl.gz` preserves redacted transport
+records, original record hashes and body/evidence references. Raw body files
+are local; those references are not portable dependencies. Per-resource parsed
+decisions are in `targeted_attempts.csv`. `component_provenance.csv` records all
+18,060 cells and `unresolved_components.csv` records every remaining gap.
+
+See [recovery methods](RECOVERY_METHODS.md) for selection, correction, retry and
+measurement rules. The old analysis below remains independently reproducible.
+
+## Original portable statistical rerun
 
 `python scripts/reproduce.py` runs the following offline sequence using the
 pinned Python dependencies, seed 20261128 and 2,000 cluster-bootstrap replicates:

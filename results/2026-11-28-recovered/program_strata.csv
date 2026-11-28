@@ -1,0 +1,274 @@
+covariate,level,metric,program_n,clusters,listed_urls,n,mean,median,q1,q3
+tier,academic,Lighthouse agentic category (0–100),261,199,256,208,63.76923076923077,50.0,48.0,100.0
+tier,academic,Lighthouse accessibility (0–100),261,199,256,208,93.52403846153847,95.0,91.0,99.0
+tier,academic,Cloudflare seven-check Content Site profile (0–100),261,199,256,145,41.19310344827586,43.0,43.0,43.0
+tier,academic,Same-navigation initial HTML token coverage (%),261,199,256,199,87.96201326868378,99.4011976047904,89.37546808041196,100.0
+tier,academic,Separate HTTP rendered-token coverage (%),261,199,256,178,85.76836734144038,99.13589015151516,86.25725689404936,100.0
+tier,academic,Browser measurement success,261,199,256,261,0.7969348659003831,1.0,1.0,1.0
+tier,academic,HTTP + text exposure proxy,261,199,256,202,0.7673267326732673,1.0,1.0,1.0
+tier,descriptive,Lighthouse agentic category (0–100),41,10,35,10,58.2,55.5,50.25,59.25
+tier,descriptive,Lighthouse accessibility (0–100),41,10,35,10,93.6,96.5,91.25,99.75
+tier,descriptive,Cloudflare seven-check Content Site profile (0–100),41,10,35,10,44.4,43.0,43.0,43.0
+tier,descriptive,Same-navigation initial HTML token coverage (%),41,10,35,9,76.7565698604603,99.6138996138996,86.62790697674419,100.0
+tier,descriptive,Separate HTTP rendered-token coverage (%),41,10,35,9,76.7565698604603,99.6138996138996,86.62790697674419,100.0
+tier,descriptive,Browser measurement success,41,10,35,41,0.21951219512195122,0.0,0.0,0.0
+tier,descriptive,HTTP + text exposure proxy,41,10,35,17,0.4117647058823529,0.0,0.0,1.0
+tier,large_community,Lighthouse agentic category (0–100),802,384,685,633,64.73459715639811,50.0,50.0,100.0
+tier,large_community,Lighthouse accessibility (0–100),802,384,685,633,93.46287519747236,96.0,90.0,99.0
+tier,large_community,Cloudflare seven-check Content Site profile (0–100),802,384,685,400,38.7675,43.0,43.0,43.0
+tier,large_community,Same-navigation initial HTML token coverage (%),802,384,685,622,88.77352068534961,98.87738269794721,85.5776766337111,100.0
+tier,large_community,Separate HTTP rendered-token coverage (%),802,384,685,553,86.77964287134704,98.37067209775968,85.0,100.0
+tier,large_community,Browser measurement success,802,384,685,802,0.7930174563591023,1.0,1.0,1.0
+tier,large_community,HTTP + text exposure proxy,802,384,685,642,0.7819314641744548,1.0,1.0,1.0
+tier,missing,Lighthouse agentic category (0–100),46,23,36,36,61.083333333333336,50.0,43.75,97.0
+tier,missing,Lighthouse accessibility (0–100),46,23,36,36,88.83333333333333,91.0,84.0,95.5
+tier,missing,Cloudflare seven-check Content Site profile (0–100),46,23,36,25,32.08,43.0,14.0,43.0
+tier,missing,Same-navigation initial HTML token coverage (%),46,23,36,35,76.94402783356087,96.96048632218844,80.6063956064165,97.78954102031025
+tier,missing,Separate HTTP rendered-token coverage (%),46,23,36,30,82.11817377518271,97.21795008205734,83.73575615354662,97.8677434831281
+tier,missing,Browser measurement success,46,23,36,46,0.8043478260869565,1.0,1.0,1.0
+tier,missing,HTTP + text exposure proxy,46,23,36,32,0.75,1.0,0.75,1.0
+tier,nci,Lighthouse agentic category (0–100),67,65,66,58,62.172413793103445,50.0,50.0,99.75
+tier,nci,Lighthouse accessibility (0–100),67,65,66,58,92.37931034482759,94.5,88.0,100.0
+tier,nci,Cloudflare seven-check Content Site profile (0–100),67,65,66,41,36.36585365853659,43.0,29.0,43.0
+tier,nci,Same-navigation initial HTML token coverage (%),67,65,66,56,89.57656096617825,100.0,92.07044519935634,100.0
+tier,nci,Separate HTTP rendered-token coverage (%),67,65,66,47,86.583011843351,100.0,93.8462798123823,100.0
+tier,nci,Browser measurement success,67,65,66,67,0.8805970149253731,1.0,1.0,1.0
+tier,nci,HTTP + text exposure proxy,67,65,66,55,0.7272727272727273,1.0,0.0,1.0
+tier,small_community,Lighthouse agentic category (0–100),157,138,156,121,63.413223140495866,50.0,50.0,100.0
+tier,small_community,Lighthouse accessibility (0–100),157,138,156,121,92.13223140495867,94.0,88.0,98.0
+tier,small_community,Cloudflare seven-check Content Site profile (0–100),157,138,156,91,39.032967032967036,43.0,43.0,43.0
+tier,small_community,Same-navigation initial HTML token coverage (%),157,138,156,114,89.10950762151865,99.09979878193951,87.1796026691982,100.0
+tier,small_community,Separate HTTP rendered-token coverage (%),157,138,156,98,88.18747514804576,98.60368818912801,85.6269712024077,100.0
+tier,small_community,Browser measurement success,157,138,156,157,0.7579617834394905,1.0,1.0,1.0
+tier,small_community,HTTP + text exposure proxy,157,138,156,125,0.712,1.0,0.0,1.0
+coc_category,missing,Lighthouse agentic category (0–100),67,38,56,55,64.2,50.0,48.0,100.0
+coc_category,missing,Lighthouse accessibility (0–100),67,38,56,55,90.74545454545455,93.0,84.0,97.5
+coc_category,missing,Cloudflare seven-check Content Site profile (0–100),67,38,56,39,36.717948717948715,43.0,43.0,43.0
+coc_category,missing,Same-navigation initial HTML token coverage (%),67,38,56,52,79.65654276824013,97.21795008205734,80.90266011521518,99.69008264462809
+coc_category,missing,Separate HTTP rendered-token coverage (%),67,38,56,47,83.24775453253909,97.51351351351352,84.84439366302544,99.79338842975207
+coc_category,missing,Browser measurement success,67,38,56,67,0.835820895522388,1.0,1.0,1.0
+coc_category,missing,HTTP + text exposure proxy,67,38,56,50,0.78,1.0,1.0,1.0
+coc_category,Academic Comprehensive Cancer Program,Lighthouse agentic category (0–100),136,119,136,117,63.97435897435897,61.0,48.0,100.0
+coc_category,Academic Comprehensive Cancer Program,Lighthouse accessibility (0–100),136,119,136,117,92.64102564102564,95.0,90.0,98.0
+coc_category,Academic Comprehensive Cancer Program,Cloudflare seven-check Content Site profile (0–100),136,119,136,82,40.707317073170735,43.0,43.0,43.0
+coc_category,Academic Comprehensive Cancer Program,Same-navigation initial HTML token coverage (%),136,119,136,115,90.47320186664632,99.48186528497408,92.63320291705215,100.0
+coc_category,Academic Comprehensive Cancer Program,Separate HTTP rendered-token coverage (%),136,119,136,99,87.31489275026044,99.25788497217069,87.94882876653125,100.0
+coc_category,Academic Comprehensive Cancer Program,Browser measurement success,136,119,136,136,0.8676470588235294,1.0,1.0,1.0
+coc_category,Academic Comprehensive Cancer Program,HTTP + text exposure proxy,136,119,136,116,0.7672413793103449,1.0,1.0,1.0
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,Lighthouse agentic category (0–100),3,3,3,3,49.666666666666664,50.0,41.5,58.0
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,Lighthouse accessibility (0–100),3,3,3,3,95.0,95.0,93.0,97.0
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,Cloudflare seven-check Content Site profile (0–100),3,3,3,1,57.0,57.0,57.0,57.0
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,Same-navigation initial HTML token coverage (%),3,3,3,3,68.27586206896552,100.0,52.41379310344828,100.0
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,Separate HTTP rendered-token coverage (%),3,3,3,3,68.27586206896552,100.0,52.41379310344828,100.0
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,Browser measurement success,3,3,3,3,1.0,1.0,1.0,1.0
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,HTTP + text exposure proxy,3,3,3,3,0.6666666666666666,1.0,0.5,1.0
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,Lighthouse agentic category (0–100),1,1,1,1,100.0,100.0,100.0,100.0
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,Lighthouse accessibility (0–100),1,1,1,1,98.0,98.0,98.0,98.0
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,Cloudflare seven-check Content Site profile (0–100),1,1,1,1,43.0,43.0,43.0,43.0
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,Same-navigation initial HTML token coverage (%),1,1,1,1,90.537084398977,90.537084398977,90.537084398977,90.537084398977
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,Separate HTTP rendered-token coverage (%),1,1,1,1,90.537084398977,90.537084398977,90.537084398977,90.537084398977
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,Browser measurement success,1,1,1,1,1.0,1.0,1.0,1.0
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,HTTP + text exposure proxy,1,1,1,1,1.0,1.0,1.0,1.0
+coc_category,Community Cancer Program,Lighthouse agentic category (0–100),168,147,166,126,64.67460317460318,50.0,50.0,100.0
+coc_category,Community Cancer Program,Lighthouse accessibility (0–100),168,147,166,126,92.4920634920635,94.0,89.0,98.0
+coc_category,Community Cancer Program,Cloudflare seven-check Content Site profile (0–100),168,147,166,96,38.802083333333336,43.0,43.0,43.0
+coc_category,Community Cancer Program,Same-navigation initial HTML token coverage (%),168,147,166,118,89.37105437353713,99.51376580408838,88.33233452274266,100.0
+coc_category,Community Cancer Program,Separate HTTP rendered-token coverage (%),168,147,166,103,87.87955126010871,98.8394584139265,85.6424316134485,100.0
+coc_category,Community Cancer Program,Browser measurement success,168,147,166,168,0.7380952380952381,1.0,0.0,1.0
+coc_category,Community Cancer Program,HTTP + text exposure proxy,168,147,166,131,0.7099236641221374,1.0,0.0,1.0
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,Lighthouse agentic category (0–100),5,5,5,4,63.0,51.0,50.0,64.0
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,Lighthouse accessibility (0–100),5,5,5,4,92.0,94.0,90.0,96.0
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,Cloudflare seven-check Content Site profile (0–100),5,5,5,4,43.0,43.0,39.5,46.5
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,Same-navigation initial HTML token coverage (%),5,5,5,4,90.78149433230166,98.02640329874967,89.25432620247992,99.55357142857143
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,Separate HTTP rendered-token coverage (%),5,5,5,4,90.40947052277785,97.28235567970205,89.25432620247992,98.4375
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,Browser measurement success,5,5,5,5,0.8,1.0,1.0,1.0
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,HTTP + text exposure proxy,5,5,5,5,0.8,1.0,1.0,1.0
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,Lighthouse agentic category (0–100),1,1,1,1,50.0,50.0,50.0,50.0
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,Lighthouse accessibility (0–100),1,1,1,1,94.0,94.0,94.0,94.0
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,Cloudflare seven-check Content Site profile (0–100),1,1,1,1,14.0,14.0,14.0,14.0
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,Same-navigation initial HTML token coverage (%),1,1,1,1,21.92066805845511,21.92066805845511,21.92066805845511,21.92066805845511
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,Separate HTTP rendered-token coverage (%),1,1,1,0,,,,
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,Browser measurement success,1,1,1,1,1.0,1.0,1.0,1.0
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,HTTP + text exposure proxy,1,1,1,0,,,,
+coc_category,Comprehensive Community Cancer Program,Lighthouse agentic category (0–100),377,284,367,310,62.67741935483871,50.0,48.0,99.75
+coc_category,Comprehensive Community Cancer Program,Lighthouse accessibility (0–100),377,284,367,310,92.82903225806452,95.0,89.0,99.0
+coc_category,Comprehensive Community Cancer Program,Cloudflare seven-check Content Site profile (0–100),377,284,367,203,38.20197044334975,43.0,43.0,43.0
+coc_category,Comprehensive Community Cancer Program,Same-navigation initial HTML token coverage (%),377,284,367,306,89.76470790969472,98.85820441508778,88.38979549679817,100.0
+coc_category,Comprehensive Community Cancer Program,Separate HTTP rendered-token coverage (%),377,284,367,258,87.10729401847172,98.3132138357111,86.56998837161012,100.0
+coc_category,Comprehensive Community Cancer Program,Browser measurement success,377,284,367,377,0.8328912466843501,1.0,1.0,1.0
+coc_category,Comprehensive Community Cancer Program,HTTP + text exposure proxy,377,284,367,311,0.7620578778135049,1.0,1.0,1.0
+coc_category,Freestanding Cancer Center Program,Lighthouse agentic category (0–100),2,2,2,2,48.5,48.5,47.75,49.25
+coc_category,Freestanding Cancer Center Program,Lighthouse accessibility (0–100),2,2,2,2,88.0,88.0,84.5,91.5
+coc_category,Freestanding Cancer Center Program,Cloudflare seven-check Content Site profile (0–100),2,2,2,2,50.0,50.0,46.5,53.5
+coc_category,Freestanding Cancer Center Program,Same-navigation initial HTML token coverage (%),2,2,2,1,36.47058823529411,36.47058823529411,36.47058823529411,36.47058823529411
+coc_category,Freestanding Cancer Center Program,Separate HTTP rendered-token coverage (%),2,2,2,1,36.47058823529411,36.47058823529411,36.47058823529411,36.47058823529411
+coc_category,Freestanding Cancer Center Program,Browser measurement success,2,2,2,2,1.0,1.0,1.0,1.0
+coc_category,Freestanding Cancer Center Program,HTTP + text exposure proxy,2,2,2,1,0.0,0.0,0.0,0.0
+coc_category,Hospital Associate Cancer Program,Lighthouse agentic category (0–100),5,5,5,4,31.5,29.5,15.25,45.75
+coc_category,Hospital Associate Cancer Program,Lighthouse accessibility (0–100),5,5,5,4,86.5,84.5,81.25,89.75
+coc_category,Hospital Associate Cancer Program,Cloudflare seven-check Content Site profile (0–100),5,5,5,2,50.0,50.0,46.5,53.5
+coc_category,Hospital Associate Cancer Program,Same-navigation initial HTML token coverage (%),5,5,5,4,97.81189921969792,98.759686941138,97.50037873049537,99.07120743034056
+coc_category,Hospital Associate Cancer Program,Separate HTTP rendered-token coverage (%),5,5,5,3,97.08253229293057,98.75776397515527,96.24299348583547,98.759686941138
+coc_category,Hospital Associate Cancer Program,Browser measurement success,5,5,5,5,0.8,1.0,1.0,1.0
+coc_category,Hospital Associate Cancer Program,HTTP + text exposure proxy,5,5,5,4,0.75,1.0,0.75,1.0
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,Lighthouse agentic category (0–100),1,1,1,1,76.0,76.0,76.0,76.0
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,Lighthouse accessibility (0–100),1,1,1,1,96.0,96.0,96.0,96.0
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,Cloudflare seven-check Content Site profile (0–100),1,1,1,0,,,,
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,Same-navigation initial HTML token coverage (%),1,1,1,1,96.93877551020408,96.93877551020408,96.93877551020408,96.93877551020408
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,Separate HTTP rendered-token coverage (%),1,1,1,1,96.93877551020408,96.93877551020408,96.93877551020408,96.93877551020408
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,Browser measurement success,1,1,1,1,1.0,1.0,1.0,1.0
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,HTTP + text exposure proxy,1,1,1,1,1.0,1.0,1.0,1.0
+coc_category,Integrated Network Cancer Program,Lighthouse agentic category (0–100),518,158,397,388,65.56701030927834,62.5,50.0,100.0
+coc_category,Integrated Network Cancer Program,Lighthouse accessibility (0–100),518,158,397,388,94.09020618556701,96.0,91.0,99.0
+coc_category,Integrated Network Cancer Program,Cloudflare seven-check Content Site profile (0–100),518,158,397,241,39.71369294605809,43.0,43.0,43.0
+coc_category,Integrated Network Cancer Program,Same-navigation initial HTML token coverage (%),518,158,397,376,87.43139287709454,99.03746921842908,83.09849397014698,100.0
+coc_category,Integrated Network Cancer Program,Separate HTTP rendered-token coverage (%),518,158,397,352,86.26305625253082,98.44559585492229,82.08722741433021,100.0
+coc_category,Integrated Network Cancer Program,Browser measurement success,518,158,397,518,0.7451737451737451,1.0,0.0,1.0
+coc_category,Integrated Network Cancer Program,HTTP + text exposure proxy,518,158,397,392,0.798469387755102,1.0,1.0,1.0
+coc_category,NCI Designated Comprehensive Cancer Program,Lighthouse agentic category (0–100),38,38,38,32,59.53125,50.0,50.0,96.5
+coc_category,NCI Designated Comprehensive Cancer Program,Lighthouse accessibility (0–100),38,38,38,32,91.65625,92.0,88.0,100.0
+coc_category,NCI Designated Comprehensive Cancer Program,Cloudflare seven-check Content Site profile (0–100),38,38,38,22,36.54545454545455,43.0,32.5,43.0
+coc_category,NCI Designated Comprehensive Cancer Program,Same-navigation initial HTML token coverage (%),38,38,38,32,86.94534486095759,98.7732707430589,89.63671089666265,100.0
+coc_category,NCI Designated Comprehensive Cancer Program,Separate HTTP rendered-token coverage (%),38,38,38,26,81.6492858830239,98.7732707430589,78.45785635185342,100.0
+coc_category,NCI Designated Comprehensive Cancer Program,Browser measurement success,38,38,38,38,0.868421052631579,1.0,1.0,1.0
+coc_category,NCI Designated Comprehensive Cancer Program,HTTP + text exposure proxy,38,38,38,31,0.6451612903225806,1.0,0.0,1.0
+coc_category,NCI Designated Network,Lighthouse agentic category (0–100),10,5,8,9,76.0,67.0,67.0,100.0
+coc_category,NCI Designated Network,Lighthouse accessibility (0–100),10,5,8,9,96.77777777777777,100.0,100.0,100.0
+coc_category,NCI Designated Network,Cloudflare seven-check Content Site profile (0–100),10,5,8,7,24.428571428571427,0.0,0.0,57.0
+coc_category,NCI Designated Network,Same-navigation initial HTML token coverage (%),10,5,8,9,98.61291720849587,100.0,100.0,100.0
+coc_category,NCI Designated Network,Separate HTTP rendered-token coverage (%),10,5,8,5,100.0,100.0,100.0,100.0
+coc_category,NCI Designated Network,Browser measurement success,10,5,8,10,0.9,1.0,1.0,1.0
+coc_category,NCI Designated Network,HTTP + text exposure proxy,10,5,8,8,0.625,1.0,0.0,1.0
+coc_category,Pediatric Cancer Program,Lighthouse agentic category (0–100),7,7,7,7,58.285714285714285,51.0,50.0,60.5
+coc_category,Pediatric Cancer Program,Lighthouse accessibility (0–100),7,7,7,7,90.85714285714286,95.0,89.5,96.5
+coc_category,Pediatric Cancer Program,Cloudflare seven-check Content Site profile (0–100),7,7,7,7,45.0,43.0,43.0,50.0
+coc_category,Pediatric Cancer Program,Same-navigation initial HTML token coverage (%),7,7,7,6,66.59669521647858,93.1209032953219,27.426207513416813,99.9034749034749
+coc_category,Pediatric Cancer Program,Separate HTTP rendered-token coverage (%),7,7,7,6,66.59669521647858,93.1209032953219,27.426207513416813,99.9034749034749
+coc_category,Pediatric Cancer Program,Browser measurement success,7,7,7,7,0.8571428571428571,1.0,1.0,1.0
+coc_category,Pediatric Cancer Program,HTTP + text exposure proxy,7,7,7,6,0.6666666666666666,1.0,0.25,1.0
+coc_category,Rural Cancer Program,Lighthouse agentic category (0–100),3,3,3,3,81.66666666666667,100.0,72.5,100.0
+coc_category,Rural Cancer Program,Lighthouse accessibility (0–100),3,3,3,3,94.66666666666667,96.0,92.0,98.0
+coc_category,Rural Cancer Program,Cloudflare seven-check Content Site profile (0–100),3,3,3,1,43.0,43.0,43.0,43.0
+coc_category,Rural Cancer Program,Same-navigation initial HTML token coverage (%),3,3,3,3,93.33333333333333,100.0,90.0,100.0
+coc_category,Rural Cancer Program,Separate HTTP rendered-token coverage (%),3,3,3,3,93.33333333333333,100.0,90.0,100.0
+coc_category,Rural Cancer Program,Browser measurement success,3,3,3,3,1.0,1.0,1.0,1.0
+coc_category,Rural Cancer Program,HTTP + text exposure proxy,3,3,3,3,1.0,1.0,1.0,1.0
+coc_category,Veterans Affairs Cancer Program,Lighthouse agentic category (0–100),32,1,27,3,58.0,56.99999999999999,56.99999999999999,58.5
+coc_category,Veterans Affairs Cancer Program,Lighthouse accessibility (0–100),32,1,27,3,100.0,100.0,100.0,100.0
+coc_category,Veterans Affairs Cancer Program,Cloudflare seven-check Content Site profile (0–100),32,1,27,3,43.0,43.0,43.0,43.0
+coc_category,Veterans Affairs Cancer Program,Same-navigation initial HTML token coverage (%),32,1,27,3,97.07631914842376,100.0,95.61447872263565,100.0
+coc_category,Veterans Affairs Cancer Program,Separate HTTP rendered-token coverage (%),32,1,27,3,97.07631914842376,100.0,95.61447872263565,100.0
+coc_category,Veterans Affairs Cancer Program,Browser measurement success,32,1,27,32,0.09375,0.0,0.0,0.0
+coc_category,Veterans Affairs Cancer Program,HTTP + text exposure proxy,32,1,27,10,0.3,0.0,0.0,0.75
+rural,missing,Lighthouse agentic category (0–100),9,9,8,7,56.857142857142854,50.0,48.0,73.0
+rural,missing,Lighthouse accessibility (0–100),9,9,8,7,93.28571428571429,93.0,90.5,96.0
+rural,missing,Cloudflare seven-check Content Site profile (0–100),9,9,8,5,43.0,43.0,43.0,43.0
+rural,missing,Same-navigation initial HTML token coverage (%),9,9,8,6,99.02836325787145,100.0,98.77049180327869,100.0
+rural,missing,Separate HTTP rendered-token coverage (%),9,9,8,6,99.02836325787145,100.0,98.77049180327869,100.0
+rural,missing,Browser measurement success,9,9,8,9,0.7777777777777778,1.0,1.0,1.0
+rural,missing,HTTP + text exposure proxy,9,9,8,7,0.8571428571428571,1.0,1.0,1.0
+rural,False,Lighthouse agentic category (0–100),1180,575,1033,912,64.48684210526316,50.0,50.0,100.0
+rural,False,Lighthouse accessibility (0–100),1180,575,1033,912,93.14912280701755,95.0,89.0,99.0
+rural,False,Cloudflare seven-check Content Site profile (0–100),1180,575,1033,602,39.320598006644516,43.0,43.0,43.0
+rural,False,Same-navigation initial HTML token coverage (%),1180,575,1033,887,88.2155839118125,98.93617021276596,86.1418983086617,100.0
+rural,False,Separate HTTP rendered-token coverage (%),1180,575,1033,781,86.19114066306877,98.44559585492229,85.0,100.0
+rural,False,Browser measurement success,1180,575,1033,1180,0.7745762711864407,1.0,1.0,1.0
+rural,False,HTTP + text exposure proxy,1180,575,1033,922,0.7537960954446855,1.0,1.0,1.0
+rural,True,Lighthouse agentic category (0–100),185,146,174,147,61.843537414965986,50.0,49.0,100.0
+rural,True,Lighthouse accessibility (0–100),185,146,174,147,92.85714285714286,94.0,90.0,98.0
+rural,True,Cloudflare seven-check Content Site profile (0–100),185,146,174,105,36.98095238095238,43.0,43.0,43.0
+rural,True,Same-navigation initial HTML token coverage (%),185,146,174,142,87.59717453034152,99.23351362596213,89.71306471306471,100.0
+rural,True,Separate HTTP rendered-token coverage (%),185,146,174,128,87.5983540654139,98.48388167130351,89.25709130580731,100.0
+rural,True,Browser measurement success,185,146,174,185,0.7945945945945946,1.0,1.0,1.0
+rural,True,HTTP + text exposure proxy,185,146,174,144,0.8055555555555556,1.0,1.0,1.0
+safety_net,missing,Lighthouse agentic category (0–100),303,201,281,218,61.71559633027523,50.0,50.0,98.0
+safety_net,missing,Lighthouse accessibility (0–100),303,201,281,218,93.23394495412845,95.0,89.0,99.0
+safety_net,missing,Cloudflare seven-check Content Site profile (0–100),303,201,281,137,39.21167883211679,43.0,43.0,43.0
+safety_net,missing,Same-navigation initial HTML token coverage (%),303,201,281,211,87.15253887344404,98.44559585492229,88.59948280717924,100.0
+safety_net,missing,Separate HTTP rendered-token coverage (%),303,201,281,188,85.77843855198952,98.36951705804165,88.90168907987683,100.0
+safety_net,missing,Browser measurement success,303,201,281,303,0.7260726072607261,1.0,0.0,1.0
+safety_net,missing,HTTP + text exposure proxy,303,201,281,226,0.7212389380530974,1.0,0.0,1.0
+safety_net,False,Lighthouse agentic category (0–100),785,431,716,619,64.92568659127625,50.0,50.0,100.0
+safety_net,False,Lighthouse accessibility (0–100),785,431,716,619,93.1453957996769,95.0,90.0,99.0
+safety_net,False,Cloudflare seven-check Content Site profile (0–100),785,431,716,421,38.87410926365796,43.0,43.0,43.0
+safety_net,False,Same-navigation initial HTML token coverage (%),785,431,716,602,88.6092827056203,98.83268482490271,85.43307086614173,100.0
+safety_net,False,Separate HTTP rendered-token coverage (%),785,431,716,534,87.19592338070002,98.12202433433256,84.57568901686548,100.0
+safety_net,False,Browser measurement success,785,431,716,785,0.7859872611464969,1.0,1.0,1.0
+safety_net,False,HTTP + text exposure proxy,785,431,716,620,0.785483870967742,1.0,1.0,1.0
+safety_net,True,Lighthouse agentic category (0–100),286,218,269,229,64.00873362445415,50.0,49.0,100.0
+safety_net,True,Lighthouse accessibility (0–100),286,218,269,229,92.89519650655022,95.0,89.0,99.0
+safety_net,True,Cloudflare seven-check Content Site profile (0–100),286,218,269,154,39.16233766233766,43.0,43.0,43.0
+safety_net,True,Same-navigation initial HTML token coverage (%),286,218,269,222,88.05503604303283,99.6418210504886,91.2076409442454,100.0
+safety_net,True,Separate HTTP rendered-token coverage (%),286,218,269,193,85.14544468761173,99.4011976047904,87.82608695652175,100.0
+safety_net,True,Browser measurement success,286,218,269,286,0.8076923076923077,1.0,1.0,1.0
+safety_net,True,HTTP + text exposure proxy,286,218,269,227,0.73568281938326,1.0,0.0,1.0
+listed_topology,missing,Lighthouse agentic category (0–100),7,7,0,0,,,,
+listed_topology,missing,Lighthouse accessibility (0–100),7,7,0,0,,,,
+listed_topology,missing,Cloudflare seven-check Content Site profile (0–100),7,7,0,0,,,,
+listed_topology,missing,Same-navigation initial HTML token coverage (%),7,7,0,0,,,,
+listed_topology,missing,Separate HTTP rendered-token coverage (%),7,7,0,0,,,,
+listed_topology,missing,Browser measurement success,7,7,0,7,0.0,0.0,0.0,0.0
+listed_topology,missing,HTTP + text exposure proxy,7,7,0,0,,,,
+listed_topology,path_or_query,Lighthouse agentic category (0–100),370,189,357,291,65.98625429553265,50.0,50.0,100.0
+listed_topology,path_or_query,Lighthouse accessibility (0–100),370,189,357,291,93.16494845360825,95.0,90.0,99.0
+listed_topology,path_or_query,Cloudflare seven-check Content Site profile (0–100),370,189,357,186,37.91935483870968,43.0,43.0,43.0
+listed_topology,path_or_query,Same-navigation initial HTML token coverage (%),370,189,357,279,90.03034727937715,99.88545246277204,90.47483794178692,100.0
+listed_topology,path_or_query,Separate HTTP rendered-token coverage (%),370,189,357,249,87.45645481889088,99.29824561403508,86.33004926108374,100.0
+listed_topology,path_or_query,Browser measurement success,370,189,357,370,0.7810810810810811,1.0,1.0,1.0
+listed_topology,path_or_query,HTTP + text exposure proxy,370,189,357,319,0.6959247648902821,1.0,0.0,1.0
+listed_topology,root_address,Lighthouse agentic category (0–100),997,587,847,775,63.35354838709677,50.0,49.0,100.0
+listed_topology,root_address,Lighthouse accessibility (0–100),997,587,847,775,93.08903225806452,95.0,89.0,99.0
+listed_topology,root_address,Cloudflare seven-check Content Site profile (0–100),997,587,847,526,39.38403041825095,43.0,43.0,43.0
+listed_topology,root_address,Same-navigation initial HTML token coverage (%),997,587,847,756,87.51550926149096,98.53372434017597,85.86661397095148,100.0
+listed_topology,root_address,Separate HTTP rendered-token coverage (%),997,587,847,666,86.10417884065026,98.37067209775968,85.10826771653544,100.0
+listed_topology,root_address,Browser measurement success,997,587,847,997,0.7813440320962889,1.0,1.0,1.0
+listed_topology,root_address,HTTP + text exposure proxy,997,587,847,754,0.7891246684350133,1.0,1.0,1.0
+census_region,Midwest,Lighthouse agentic category (0–100),376,175,320,298,69.52348993288591,67.0,50.0,100.0
+census_region,Midwest,Lighthouse accessibility (0–100),376,175,320,298,94.71140939597315,97.0,92.0,99.0
+census_region,Midwest,Cloudflare seven-check Content Site profile (0–100),376,175,320,181,37.85635359116022,43.0,43.0,43.0
+census_region,Midwest,Same-navigation initial HTML token coverage (%),376,175,320,292,85.853163394343,98.44760412901152,81.33171521035598,100.0
+census_region,Midwest,Separate HTTP rendered-token coverage (%),376,175,320,274,84.38802106088413,98.37067209775968,80.24733988131779,100.0
+census_region,Midwest,Browser measurement success,376,175,320,376,0.8031914893617021,1.0,1.0,1.0
+census_region,Midwest,HTTP + text exposure proxy,376,175,320,295,0.8135593220338984,1.0,1.0,1.0
+census_region,Northeast,Lighthouse agentic category (0–100),247,146,226,192,62.130208333333336,50.0,43.75,100.0
+census_region,Northeast,Lighthouse accessibility (0–100),247,146,226,192,92.88541666666667,95.0,90.0,98.0
+census_region,Northeast,Cloudflare seven-check Content Site profile (0–100),247,146,226,138,41.7463768115942,43.0,43.0,43.0
+census_region,Northeast,Same-navigation initial HTML token coverage (%),247,146,226,181,87.94210430955566,98.9547038327526,91.80977542932628,100.0
+census_region,Northeast,Separate HTTP rendered-token coverage (%),247,146,226,160,85.83312240992704,98.22787449181695,88.54748720179342,100.0
+census_region,Northeast,Browser measurement success,247,146,226,247,0.7935222672064778,1.0,1.0,1.0
+census_region,Northeast,HTTP + text exposure proxy,247,146,226,171,0.8128654970760234,1.0,1.0,1.0
+census_region,South,Lighthouse agentic category (0–100),510,267,451,392,62.85204081632653,50.0,48.75,100.0
+census_region,South,Lighthouse accessibility (0–100),510,267,451,392,92.63775510204081,95.0,88.75,99.0
+census_region,South,Cloudflare seven-check Content Site profile (0–100),510,267,451,257,38.91439688715953,43.0,43.0,43.0
+census_region,South,Same-navigation initial HTML token coverage (%),510,267,451,377,88.30333541902257,98.79032258064517,86.71641791044776,100.0
+census_region,South,Separate HTTP rendered-token coverage (%),510,267,451,331,87.1541934287842,98.47908745247148,85.43307086614173,100.0
+census_region,South,Browser measurement success,510,267,451,510,0.7529411764705882,1.0,1.0,1.0
+census_region,South,HTTP + text exposure proxy,510,267,451,418,0.7105263157894737,1.0,0.0,1.0
+census_region,Territory or unknown,Lighthouse agentic category (0–100),2,2,1,0,,,,
+census_region,Territory or unknown,Lighthouse accessibility (0–100),2,2,1,0,,,,
+census_region,Territory or unknown,Cloudflare seven-check Content Site profile (0–100),2,2,1,0,,,,
+census_region,Territory or unknown,Same-navigation initial HTML token coverage (%),2,2,1,0,,,,
+census_region,Territory or unknown,Separate HTTP rendered-token coverage (%),2,2,1,0,,,,
+census_region,Territory or unknown,Browser measurement success,2,2,1,2,0.0,0.0,0.0,0.0
+census_region,Territory or unknown,HTTP + text exposure proxy,2,2,1,0,,,,
+census_region,West,Lighthouse agentic category (0–100),239,116,212,184,59.869565217391305,50.0,50.0,67.0
+census_region,West,Lighthouse accessibility (0–100),239,116,212,184,91.7554347826087,95.0,86.0,98.0
+census_region,West,Cloudflare seven-check Content Site profile (0–100),239,116,212,136,37.904411764705884,43.0,29.0,43.0
+census_region,West,Same-navigation initial HTML token coverage (%),239,116,212,185,91.9091343161306,99.69040247678018,91.18541033434651,100.0
+census_region,West,Separate HTTP rendered-token coverage (%),239,116,212,150,89.45589984385836,98.93549570744815,90.04860706984795,100.0
+census_region,West,Browser measurement success,239,116,212,239,0.7782426778242678,1.0,1.0,1.0
+census_region,West,HTTP + text exposure proxy,239,116,212,189,0.746031746031746,1.0,0.0,1.0
+source,coc,Lighthouse agentic category (0–100),1366,676,1196,1059,64.11992445703494,50.0,50.0,100.0
+source,coc,Lighthouse accessibility (0–100),1366,676,1196,1059,93.10859301227573,95.0,89.5,99.0
+source,coc,Cloudflare seven-check Content Site profile (0–100),1366,676,1196,707,38.97312588401697,43.0,43.0,43.0
+source,coc,Same-navigation initial HTML token coverage (%),1366,676,1196,1029,88.13024461913136,98.9547038327526,86.4321608040201,100.0
+source,coc,Separate HTTP rendered-token coverage (%),1366,676,1196,909,86.3892961256652,98.44559585492229,85.43307086614173,100.0
+source,coc,Browser measurement success,1366,676,1196,1366,0.7767203513909224,1.0,1.0,1.0
+source,coc,HTTP + text exposure proxy,1366,676,1196,1066,0.7607879924953096,1.0,1.0,1.0
+source,nci_only,Lighthouse agentic category (0–100),8,8,8,7,56.857142857142854,50.0,48.0,73.0
+source,nci_only,Lighthouse accessibility (0–100),8,8,8,7,93.28571428571429,93.0,90.5,96.0
+source,nci_only,Cloudflare seven-check Content Site profile (0–100),8,8,8,5,43.0,43.0,43.0,43.0
+source,nci_only,Same-navigation initial HTML token coverage (%),8,8,8,6,99.02836325787145,100.0,98.77049180327869,100.0
+source,nci_only,Separate HTTP rendered-token coverage (%),8,8,8,6,99.02836325787145,100.0,98.77049180327869,100.0
+source,nci_only,Browser measurement success,8,8,8,8,0.875,1.0,1.0,1.0
+source,nci_only,HTTP + text exposure proxy,8,8,8,7,0.8571428571428571,1.0,1.0,1.0

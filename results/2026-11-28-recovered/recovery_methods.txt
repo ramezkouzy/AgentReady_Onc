@@ -1,0 +1,25 @@
+The original delivered baseline is retained separately. This update fills unresolved cells from deterministic archive selection and a later direct-check wave. It does not create new Lighthouse or Cloudflare scans or replace their vendor scores.
+
+The original 15 component weights and four 25-point domains are unchanged. Unknowns remain unknown. Confirmed absence of a tested convention can score zero; denial, transport failure, truncation or an incompatible document cannot.
+
+Two documented extraction corrections affect 54 original cells: 13 denied-Markdown results formerly coded as resolved negatives become unresolved unless independently resolved, and 41 temporal false negatives receive the valid Last-Modified header already retained from a measured browser response. The 41 temporal corrections affect no originally complete score. The amendment is post-collection and is not a preregistration.
+
+Latest matching production archive attempts were selected without filtering for success. Pilot and superseded engineering technical runs are excluded. Endpoint-level archived negatives can resolve a finite panel without a new request.
+
+Direct HTTP requests use the identifying study User-Agent. Browser visits are limited to missing browser-derived observations. Certificate validation stays enabled; no commercial-bot impersonation, authentication, CAPTCHA solving or patient-task interaction is used.
+
+The supplemented score is a best-available, mixed-wave evidence composite. Components can span November 18–28 and different observing clients. It is not a contemporaneous full-cohort rescan. Stage medians use different complete-case samples and cannot be interpreted as website improvement.
+
+Complete-case coverage remains selective. Source-scope/status-conflict exclusion and no-direct-component sensitivities are reported. Neither removes all client heterogeneity, destination uncertainty or missing-not-at-random bias; do not extrapolate the complete-subset median to all programs.
+
+A metadata endpoint is checked against a finite, versioned path panel. Direct protocol positives require minimal JSON structure, not full standards conformance or working authenticated operations. A negative panel does not prove that no API, MCP server or other protocol exists elsewhere. MCP discovery conventions are evolving.
+
+Link relations in the direct parser are explicit in the frozen protocol. The parser agrees with the provider flag in all 561 retained paired 2xx observations (84 positive, 477 negative). That is internal method agreement, not external validation. A narrower relation-set sensitivity shows the effect of additional direct relations.
+
+The primary plan-listed JSON-LD signal includes generic Organization and FAQPage types. It does not establish healthcare-specific markup or clinical information accuracy. A narrower five-medical-type sensitivity is reported on the same complete-score sample.
+
+The llms.txt ceiling uses approximate tokens, not a tokenizer: recorded original worker length or measured new response bytes divided by four and rounded up. The primary ceiling remains 32,768; the original ceiling sensitivities are retained.
+
+Invalid/non-web strings, non-HTML targets, very short rendered text and incompatible document comparisons have explicit residual reasons. No address was silently corrected, no program record was dropped to improve coverage, and no missing feature was imputed zero.
+
+Raw browser/session captures remain local with hashes. The repository includes the exported measured features, cell-level provenance, endpoint status/decision evidence, code, protocols, assumptions and portable statistical rerun inputs. This supports statistical reproduction; raw-archive extraction requires the original archive tree.

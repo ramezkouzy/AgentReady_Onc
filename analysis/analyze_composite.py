@@ -90,6 +90,12 @@ bundle=Path(os.environ['ARO_INPUT_BUNDLE']).resolve() if os.environ.get('ARO_INP
 page_metrics=pd.read_csv((bundle/'pages' if bundle else ROOT/'expanded_audit/runs/pages_full_v2')/'page_metrics.csv')
 data=data.merge(page_metrics[['page_id','page.http.status','page.http.state','page.rendered_schema_any_format_present']].rename(
                 columns={'page.http.status':'http_status','page.http.state':'http_state','page.rendered_schema_any_format_present':'any_schema_markup'}),on='page_id',validate='one_to_one')
+if 'recovered_any_schema_markup' in data:
+    data['any_schema_markup']=data.any_schema_markup.fillna(data.recovered_any_schema_markup)
+if 'recovery_http_status' in data:
+    recovered_status=data.http_status.isna() & data.recovery_http_status.notna()
+    data.loc[recovered_status,'http_status']=data.loc[recovered_status,'recovery_http_status']
+    data.loc[recovered_status,'http_state']=data.loc[recovered_status,'recovery_http_state']
 data['archetype']=data.apply(archetype,axis=1)
 data.to_csv(OUT/'composite_url_scores.csv',index=False)
 program=read('program_analysis_data.csv')

@@ -1,0 +1,12 @@
+{
+  "amendment": "01",
+  "documented_utc": "2026-11-28T22:44:48.316120+00:00",
+  "reason": "Quality review found valid measured-browser Last-Modified headers omitted by the original temporal extractor.",
+  "original_protocol_sha256": "672139d17f30f208c3757e63568c650b7e36a980d191dc442d3dcb0c8f860527",
+  "rule": "A parseable Last-Modified header from either a measured standalone HTTP response or a measured browser main-document response is sufficient for temporal presence. Other temporal criteria and weights are unchanged.",
+  "affected_original_cells": 41,
+  "affected_original_complete_scores": 0,
+  "source": "Existing production page archives; no new request required.",
+  "baseline_policy_exception": "Correct the 41 demonstrated temporal false negatives in addition to the 13 denied-Markdown results previously inappropriately coded as resolved negatives. Preserve all other determinate baseline cells.",
+  "classification": "Documented post-collection extraction correction; not a preregistered analysis."
+}

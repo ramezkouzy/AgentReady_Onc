@@ -1,0 +1,107 @@
+{
+  "models_independently_checked": 14,
+  "checks": [
+    {
+      "outcome": "lh_agentic",
+      "analysis": "Adjusted",
+      "n": 820,
+      "clusters": 481,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "lh_agentic",
+      "analysis": "Add beds and ownership",
+      "n": 820,
+      "clusters": 481,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "lh_agentic",
+      "analysis": "Current wave only",
+      "n": 481,
+      "clusters": 259,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "lh_agentic",
+      "analysis": "Exclude identity review flags",
+      "n": 764,
+      "clusters": 441,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "cf_content",
+      "analysis": "Adjusted",
+      "n": 555,
+      "clusters": 357,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "cf_content",
+      "analysis": "Add beds and ownership",
+      "n": 555,
+      "clusters": 357,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "cf_content",
+      "analysis": "Current wave only",
+      "n": 308,
+      "clusters": 186,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "cf_content",
+      "analysis": "Exclude identity review flags",
+      "n": 519,
+      "clusters": 330,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "browser_measured",
+      "analysis": "Adjusted",
+      "n": 1030,
+      "clusters": 559,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "browser_measured",
+      "analysis": "Add beds and ownership",
+      "n": 1030,
+      "clusters": 559,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "browser_measured",
+      "analysis": "Exclude identity review flags",
+      "n": 971,
+      "clusters": 516,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "http_content_proxy",
+      "analysis": "Adjusted",
+      "n": 823,
+      "clusters": 470,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "http_content_proxy",
+      "analysis": "Add beds and ownership",
+      "n": 823,
+      "clusters": 470,
+      "coefficient_and_cluster_se_check": true
+    },
+    {
+      "outcome": "http_content_proxy",
+      "analysis": "Exclude identity review flags",
+      "n": 780,
+      "clusters": 440,
+      "coefficient_and_cluster_se_check": true
+    }
+  ],
+  "main_correlations_rank_pearson_verified": 4,
+  "original_collection_source_hashes_match": true,
+  "all_analysis_input_hashes_unchanged": true,
+  "method": "NumPy least squares and independently assembled finite-sample cluster sandwich; GLM score equations and Hessian sandwich; Pearson of ranks"
+}

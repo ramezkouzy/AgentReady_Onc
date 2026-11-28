@@ -1,0 +1,34 @@
+{
+  "baseline_complete": 332,
+  "archive_complete": 384,
+  "recovered_complete": 636,
+  "recovered_cells": 1691,
+  "changes_by_stage": {
+    "archive": 356,
+    "targeted_resource": 1037,
+    "targeted_page": 246,
+    "archive_endpoint_union": 41,
+    "archive_after_origin_resolution": 11
+  },
+  "remaining_missing": {
+    "access_http": 197,
+    "robots_present": 246,
+    "retrieval_allowed": 246,
+    "content_signal": 238,
+    "sitemap": 396,
+    "link_header": 395,
+    "markdown": 338,
+    "llms_within_ceiling": 259,
+    "ssr_ratio": 414,
+    "healthcare_jsonld": 257,
+    "semantic_controls": 257,
+    "canonical": 257,
+    "temporal": 256,
+    "protocol": 390,
+    "html_efficiency": 358
+  },
+  "resource_jobs_not_yet_attempted": 0,
+  "access_conflict_urls": 1,
+  "destination_changed_urls": 30,
+  "completed_page_jobs": 590
+}

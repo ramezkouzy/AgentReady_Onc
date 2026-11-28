@@ -1,0 +1,207 @@
+[
+  {
+    "page_id": "p-b29da1f6a8b89b9e",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-f1ccd97711d7caf2",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-0076ecafa073ad76",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-d4e36d0a7d13dc2f",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-2d49c4b5e2217e3d",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-f92da2e05097405e",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-758e222a8c3b6ef1",
+    "baseline_temporal": 0.0,
+    "http_state": "network_error"
+  },
+  {
+    "page_id": "p-17ae8b4644ac0392",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-c68771b096e33fa0",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-0611c51e0e050df6",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-671ec600e31070c5",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-035e51f610521088",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-4f4ef19efb3c53f9",
+    "baseline_temporal": 0.0,
+    "http_state": "network_error"
+  },
+  {
+    "page_id": "p-79761ae5771a9280",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-1b7cabb99892deed",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-6fc674eb47bfd9b5",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-4dc712f7de604f66",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-74cc85af7c39859d",
+    "baseline_temporal": 0.0,
+    "http_state": "network_error"
+  },
+  {
+    "page_id": "p-bbcf295df499e164",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-38431ccab93fb38a",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-4de0a9c4dd4420c4",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-1c8f745044302db8",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-59fd5281d8e79fb9",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-7929c6992fd13a41",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-7406fb46f3826aad",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-f5e18409e7e6f178",
+    "baseline_temporal": 0.0,
+    "http_state": "network_error"
+  },
+  {
+    "page_id": "p-74b01244f2f7e317",
+    "baseline_temporal": 0.0,
+    "http_state": "network_error"
+  },
+  {
+    "page_id": "p-635692062946b3ba",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-4fd2b91a9ad870da",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-e379aa6a4aea001f",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-f0cfe08fe427f232",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-2e383aa6f964cd96",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-7d0f1bc50f8e5ba7",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-d2d6678af8c765f6",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-3d1d1eaef2ce6d9e",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-67df724f2e41db9d",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-45381366fc91eac9",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-911a3d4d85521da8",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-fba103bf7ea905bd",
+    "baseline_temporal": 0.0,
+    "http_state": "network_error"
+  },
+  {
+    "page_id": "p-5b029a33679a6d0f",
+    "baseline_temporal": 0.0,
+    "http_state": "http_error"
+  },
+  {
+    "page_id": "p-4f793ed37e8372c7",
+    "baseline_temporal": 0.0,
+    "http_state": "network_error"
+  }
+]

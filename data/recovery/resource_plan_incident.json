@@ -1,0 +1,598 @@
+{
+  "cause": "Invalid hostname in generated resource plan; no request issued to invalid URL.",
+  "completed_checks_preserved": 413,
+  "invalid_jobs_excluded": [
+    {
+      "job_id": "markdown-ce97fbcf6f8cc77a5013",
+      "kind": "markdown",
+      "url": "https://www. elcaminohealth.org",
+      "headers": {
+        "Accept": "text/markdown"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "llms-650bd364f43e155686bd",
+      "kind": "llms",
+      "url": "https://www. elcaminohealth.org/llms.txt",
+      "headers": {
+        "Accept": "text/plain, text/markdown;q=0.9"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "robots-e8a391369a74f29736aa",
+      "kind": "robots",
+      "url": "https://www. elcaminohealth.org/robots.txt",
+      "headers": {
+        "Accept": "text/plain"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "sitemap-b005a87e10d991ec7f0b",
+      "kind": "sitemap",
+      "url": "https://www. elcaminohealth.org/sitemap.xml",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "sitemap-3ccc22d6ee431c9a57cf",
+      "kind": "sitemap",
+      "url": "https://www. elcaminohealth.org/sitemap_index.xml",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "sitemap-6c4b6ce637cc7295c2be",
+      "kind": "sitemap",
+      "url": "https://www. elcaminohealth.org/sitemap-index.xml",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "sitemap-ca82b6264b685cb192c5",
+      "kind": "sitemap",
+      "url": "https://www. elcaminohealth.org/sitemap.xml.gz",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "mcp-cb92feae5e4b71b42ce4",
+      "kind": "mcp",
+      "url": "https://www. elcaminohealth.org/.well-known/mcp/server-card.json",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "mcp-5f54a7f90cd9e582329e",
+      "kind": "mcp",
+      "url": "https://www. elcaminohealth.org/.well-known/mcp/server-cards.json",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "mcp-b33b769067f57e3c4005",
+      "kind": "mcp",
+      "url": "https://www. elcaminohealth.org/.well-known/mcp.json",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "api_catalog-c6fe1dbf2c5fa25225e1",
+      "kind": "api_catalog",
+      "url": "https://www. elcaminohealth.org/.well-known/api-catalog",
+      "headers": {
+        "Accept": "application/linkset+json, application/json"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "oauth-5d557655fd019f88c13a",
+      "kind": "oauth",
+      "url": "https://www. elcaminohealth.org/.well-known/oauth-authorization-server",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "oauth-de2d27ca2b3b1c0a2077",
+      "kind": "oauth",
+      "url": "https://www. elcaminohealth.org/.well-known/openid-configuration",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "protected_resource-a14e3724408fa00e73c9",
+      "kind": "protected_resource",
+      "url": "https://www. elcaminohealth.org/.well-known/oauth-protected-resource",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-231084ea93b6b373"
+      ],
+      "rate_keys": [
+        "https://www. elcaminohealth.org"
+      ]
+    },
+    {
+      "job_id": "markdown-ee90a9170657bb6cc3c3",
+      "kind": "markdown",
+      "url": "https://www.nm.org(Southern Suburbs)",
+      "headers": {
+        "Accept": "text/markdown"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "llms-abbdc227620a3dc78541",
+      "kind": "llms",
+      "url": "https://www.nm.org(southern suburbs)/llms.txt",
+      "headers": {
+        "Accept": "text/plain, text/markdown;q=0.9"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "robots-0e0618b0411e09eba300",
+      "kind": "robots",
+      "url": "https://www.nm.org(southern suburbs)/robots.txt",
+      "headers": {
+        "Accept": "text/plain"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "sitemap-50f9050cee445fa9e41c",
+      "kind": "sitemap",
+      "url": "https://www.nm.org(southern suburbs)/sitemap.xml",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "sitemap-1b048d1842b700580c42",
+      "kind": "sitemap",
+      "url": "https://www.nm.org(southern suburbs)/sitemap_index.xml",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "sitemap-139f7b525c8e516c00fb",
+      "kind": "sitemap",
+      "url": "https://www.nm.org(southern suburbs)/sitemap-index.xml",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "sitemap-985672b1343813af04bc",
+      "kind": "sitemap",
+      "url": "https://www.nm.org(southern suburbs)/sitemap.xml.gz",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "mcp-02f57171c3656860046d",
+      "kind": "mcp",
+      "url": "https://www.nm.org(southern suburbs)/.well-known/mcp/server-card.json",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "mcp-a77d9aeb86cb37b8878c",
+      "kind": "mcp",
+      "url": "https://www.nm.org(southern suburbs)/.well-known/mcp/server-cards.json",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "mcp-c139f856258085c112e6",
+      "kind": "mcp",
+      "url": "https://www.nm.org(southern suburbs)/.well-known/mcp.json",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "api_catalog-ce3f8031fbc0bffef2e4",
+      "kind": "api_catalog",
+      "url": "https://www.nm.org(southern suburbs)/.well-known/api-catalog",
+      "headers": {
+        "Accept": "application/linkset+json, application/json"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "oauth-7e3065aaa6ee2b9b9b53",
+      "kind": "oauth",
+      "url": "https://www.nm.org(southern suburbs)/.well-known/oauth-authorization-server",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "oauth-afd5f907a281dcce6e25",
+      "kind": "oauth",
+      "url": "https://www.nm.org(southern suburbs)/.well-known/openid-configuration",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "protected_resource-663aec025902feabe9c8",
+      "kind": "protected_resource",
+      "url": "https://www.nm.org(southern suburbs)/.well-known/oauth-protected-resource",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d0a12f85c4dd7d6c"
+      ],
+      "rate_keys": [
+        "https://www.nm.org(southern suburbs)"
+      ]
+    },
+    {
+      "job_id": "markdown-c8082aacb2ec0b2f2a27",
+      "kind": "markdown",
+      "url": "https://www. northwell.edu",
+      "headers": {
+        "Accept": "text/markdown"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "llms-41ad03a1db84f0b05c47",
+      "kind": "llms",
+      "url": "https://www. northwell.edu/llms.txt",
+      "headers": {
+        "Accept": "text/plain, text/markdown;q=0.9"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "robots-d58629beda9229b5be8e",
+      "kind": "robots",
+      "url": "https://www. northwell.edu/robots.txt",
+      "headers": {
+        "Accept": "text/plain"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "sitemap-34a816b28d6ed90c8361",
+      "kind": "sitemap",
+      "url": "https://www. northwell.edu/sitemap.xml",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "sitemap-dedf5b65ee5584eeb072",
+      "kind": "sitemap",
+      "url": "https://www. northwell.edu/sitemap_index.xml",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "sitemap-9d5ed7ca6aec27bbe500",
+      "kind": "sitemap",
+      "url": "https://www. northwell.edu/sitemap-index.xml",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "sitemap-0e02be933344272e5825",
+      "kind": "sitemap",
+      "url": "https://www. northwell.edu/sitemap.xml.gz",
+      "headers": {
+        "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "mcp-bc9f7a7898af4f052988",
+      "kind": "mcp",
+      "url": "https://www. northwell.edu/.well-known/mcp/server-card.json",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "mcp-5d2ba903b04b105d8b70",
+      "kind": "mcp",
+      "url": "https://www. northwell.edu/.well-known/mcp/server-cards.json",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "mcp-f814eec2f52597f04668",
+      "kind": "mcp",
+      "url": "https://www. northwell.edu/.well-known/mcp.json",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "api_catalog-7f24e0718dbcf2dd4fc3",
+      "kind": "api_catalog",
+      "url": "https://www. northwell.edu/.well-known/api-catalog",
+      "headers": {
+        "Accept": "application/linkset+json, application/json"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "oauth-3ee9dc23763c4a01ec19",
+      "kind": "oauth",
+      "url": "https://www. northwell.edu/.well-known/oauth-authorization-server",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "oauth-a7fa016ba04df46b4695",
+      "kind": "oauth",
+      "url": "https://www. northwell.edu/.well-known/openid-configuration",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    },
+    {
+      "job_id": "protected_resource-c372b3b003737ea8aeb4",
+      "kind": "protected_resource",
+      "url": "https://www. northwell.edu/.well-known/oauth-protected-resource",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "page_ids": [
+        "p-d2ea9bcfe845f6ae"
+      ],
+      "rate_keys": [
+        "https://www. northwell.edu"
+      ]
+    }
+  ],
+  "continuation_jobs": 3881,
+  "known_checks_repeated": 0,
+  "fix": "Reject whitespace in URL authority and explicitly exclude ineligible frame targets. Added regression test.",
+  "original_jobs_sha256": "df4214eb6d3cba1706d2e09bfd973c837d2b999401333abfa82cbd67464be132"
+}

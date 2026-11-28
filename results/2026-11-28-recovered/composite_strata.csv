@@ -1,0 +1,260 @@
+covariate,level,metric,program_n,clusters,n,median,q1,q3,mean
+tier,academic,strict_composite,261,199,153,52.31628871792806,48.34115866612956,58.15200788417579,53.14731632245856
+tier,academic,coverage_qualified_composite,261,199,167,52.39916840029429,48.396880102370496,57.13660064036823,53.01386489353772
+tier,academic,access_governance_score,261,199,217,20.0,20.0,20.0,18.77880184331797
+tier,academic,machine_delivery_score,261,199,173,5.0,5.0,5.0,6.271676300578035
+tier,academic,semantic_js_score,261,199,182,19.666768022998674,16.81324418824419,23.364516226142452,19.451043270542883
+tier,academic,protocols_trust_score,261,199,177,5.379938690157377,5.086382543214745,10.102382599026347,7.536000086807715
+tier,academic,functional_accessibility,261,199,209,1.0,1.0,1.0,0.7511961722488039
+tier,descriptive,strict_composite,41,10,7,52.36488401839112,50.14359128269299,55.8333913047646,53.00613215131612
+tier,descriptive,coverage_qualified_composite,41,10,8,52.10653952682537,47.571896043366415,55.437129176172306,50.603731799995074
+tier,descriptive,access_governance_score,41,10,18,20.0,10.0,20.0,15.555555555555555
+tier,descriptive,machine_delivery_score,41,10,9,5.0,5.0,5.0,6.666666666666667
+tier,descriptive,semantic_js_score,41,10,9,16.149438296950066,13.5,17.0,16.918755665044046
+tier,descriptive,protocols_trust_score,41,10,9,5.098078439217255,5.040867047580004,10.057802108906886,6.30039925873974
+tier,descriptive,functional_accessibility,41,10,17,0.0,0.0,1.0,0.4117647058823529
+tier,large_community,strict_composite,802,384,435,51.569805852072506,46.81431084369041,55.09697821878064,51.570945137867135
+tier,large_community,coverage_qualified_composite,802,384,479,51.55203144838363,46.88510681265248,55.04597705260447,51.42270603897843
+tier,large_community,access_governance_score,802,384,639,20.0,20.0,20.0,18.708920187793428
+tier,large_community,machine_delivery_score,802,384,484,5.0,5.0,5.0,5.568181818181818
+tier,large_community,semantic_js_score,802,384,550,20.68897315582715,15.624921334172434,23.821468355029292,19.554436709171952
+tier,large_community,protocols_trust_score,802,384,512,5.1281282107185024,5.052917954766876,10.045537605405492,6.4892625300377595
+tier,large_community,functional_accessibility,802,384,650,1.0,1.0,1.0,0.7630769230769231
+tier,missing,strict_composite,46,23,32,51.42685322648529,45.95357769111136,58.447915908058604,51.09159075641829
+tier,missing,coverage_qualified_composite,46,23,32,51.4268532264853,45.95357769111136,58.447915908058604,51.09159075641829
+tier,missing,access_governance_score,46,23,39,20.0,17.5,20.0,18.333333333333332
+tier,missing,machine_delivery_score,46,23,38,5.0,5.0,5.0,5.921052631578948
+tier,missing,semantic_js_score,46,23,32,16.927083333333336,15.58092305451709,21.392021595680863,17.728415090641157
+tier,missing,protocols_trust_score,46,23,35,10.023981747507182,5.111852158440083,10.253255997890852,7.932152565905477
+tier,missing,functional_accessibility,46,23,37,1.0,0.0,1.0,0.6486486486486487
+tier,nci,strict_composite,67,65,38,50.284577909583604,46.09260504037713,54.500348230581864,49.49832999640698
+tier,nci,coverage_qualified_composite,67,65,38,50.284577909583604,46.09260504037713,54.500348230581864,49.49832999640698
+tier,nci,access_governance_score,67,65,56,20.0,20.0,20.0,18.660714285714285
+tier,nci,machine_delivery_score,67,65,47,5.0,5.0,5.0,5.425531914893617
+tier,nci,semantic_js_score,67,65,47,17.0,15.507352941176471,22.971200980392155,17.97774385444081
+tier,nci,protocols_trust_score,67,65,42,5.241129740952638,5.063873968503277,10.062542461771223,6.55288387067002
+tier,nci,functional_accessibility,67,65,56,1.0,0.0,1.0,0.7142857142857143
+tier,small_community,strict_composite,157,138,80,53.32227123881064,49.261388607158814,58.5726645710044,53.724852233822276
+tier,small_community,coverage_qualified_composite,157,138,86,53.279602504399364,48.94196861316679,58.371428550954505,53.567881388179494
+tier,small_community,access_governance_score,157,138,123,20.0,20.0,20.0,18.089430894308943
+tier,small_community,machine_delivery_score,157,138,89,5.0,5.0,5.0,5.955056179775281
+tier,small_community,semantic_js_score,157,138,98,20.70397533723292,15.25,23.25,19.402323660953538
+tier,small_community,protocols_trust_score,157,138,93,5.2710699118312325,5.077722562268953,10.093271995949058,7.925633652151204
+tier,small_community,functional_accessibility,157,138,124,1.0,0.0,1.0,0.7096774193548387
+coc_category,Academic Comprehensive Cancer Program,strict_composite,136,119,87,53.36167304585451,47.175370375676266,58.91260571302951,53.266909731022196
+coc_category,Academic Comprehensive Cancer Program,coverage_qualified_composite,136,119,91,53.34561173926986,47.175370375676266,58.48109991762863,53.175754287758984
+coc_category,Academic Comprehensive Cancer Program,access_governance_score,136,119,123,20.0,20.0,20.0,18.45528455284553
+coc_category,Academic Comprehensive Cancer Program,machine_delivery_score,136,119,97,5.0,5.0,10.0,6.546391752577319
+coc_category,Academic Comprehensive Cancer Program,semantic_js_score,136,119,101,17.0,16.447698744769873,23.25,19.108191363194557
+coc_category,Academic Comprehensive Cancer Program,protocols_trust_score,136,119,95,10.013513195441512,5.0987461761229405,10.0992238037508,7.738487200680598
+coc_category,Academic Comprehensive Cancer Program,functional_accessibility,136,119,120,1.0,0.0,1.0,0.7416666666666667
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,strict_composite,3,3,2,69.73417867179123,64.59887608515427,74.86948125842818,69.73417867179123
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,coverage_qualified_composite,3,3,2,69.73417867179123,64.59887608515427,74.86948125842818,69.73417867179123
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,access_governance_score,3,3,3,20.0,20.0,20.0,20.0
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,machine_delivery_score,3,3,3,15.0,10.0,15.0,11.666666666666666
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,semantic_js_score,3,3,3,15.25,14.853274192559907,20.086956521739133,18.21015380953269
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,protocols_trust_score,3,3,2,15.04394795749218,12.525486535444841,17.56240937953952,15.04394795749218
+coc_category,Academic Comprehensive Cancer Program; CoC Pediatric Specialty Accreditation,functional_accessibility,3,3,3,1.0,0.5,1.0,0.6666666666666666
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,strict_composite,1,1,1,56.59407431538497,56.59407431538497,56.59407431538497,56.59407431538497
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,coverage_qualified_composite,1,1,1,56.59407431538497,56.59407431538497,56.59407431538497,56.59407431538497
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,access_governance_score,1,1,1,20.0,20.0,20.0,20.0
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,machine_delivery_score,1,1,1,10.0,10.0,10.0,10.0
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,semantic_js_score,1,1,1,21.5,21.5,21.5,21.5
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,protocols_trust_score,1,1,1,5.094074315384973,5.094074315384973,5.094074315384973,5.094074315384973
+coc_category,CoC Pediatric Specialty Accreditation; NCI Designated Comprehensive Cancer Program,functional_accessibility,1,1,1,1.0,1.0,1.0,1.0
+coc_category,Community Cancer Program,strict_composite,168,147,84,52.90358229180151,49.4800720369249,58.32977693703235,53.261434273318706
+coc_category,Community Cancer Program,coverage_qualified_composite,168,147,91,52.72851932423418,49.10167861016281,58.25443298452718,53.09061226299355
+coc_category,Community Cancer Program,access_governance_score,168,147,129,20.0,20.0,20.0,18.023255813953487
+coc_category,Community Cancer Program,machine_delivery_score,168,147,94,5.0,5.0,5.0,5.585106382978723
+coc_category,Community Cancer Program,semantic_js_score,168,147,103,21.142175176421752,15.25,23.25,19.522026293372956
+coc_category,Community Cancer Program,protocols_trust_score,168,147,99,5.190563694213329,5.075339426429165,10.091220072220985,7.4545815186685385
+coc_category,Community Cancer Program,functional_accessibility,168,147,130,1.0,0.0,1.0,0.7
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,strict_composite,5,5,4,51.30201434062657,49.517426849267814,52.21687481293112,50.43228732157236
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,coverage_qualified_composite,5,5,4,51.30201434062657,49.517426849267814,52.21687481293112,50.43228732157236
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,access_governance_score,5,5,5,20.0,20.0,20.0,18.0
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,machine_delivery_score,5,5,4,5.0,3.75,5.0,3.75
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,semantic_js_score,5,5,4,17.0,16.907894736842106,19.0,18.907894736842106
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,protocols_trust_score,5,5,4,7.802014340626572,5.359532112425706,10.216874812931117,7.774392584730251
+coc_category,Community Cancer Program; Comprehensive Community Cancer Program,functional_accessibility,5,5,5,1.0,0.0,1.0,0.6
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,strict_composite,1,1,0,,,,
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,coverage_qualified_composite,1,1,0,,,,
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,access_governance_score,1,1,1,20.0,20.0,20.0,20.0
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,machine_delivery_score,1,1,0,,,,
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,semantic_js_score,1,1,0,,,,
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,protocols_trust_score,1,1,0,,,,
+coc_category,Community Cancer Program; Hospital Associate Cancer Program,functional_accessibility,1,1,0,,,,
+coc_category,Comprehensive Community Cancer Program,strict_composite,377,284,204,52.06543000697538,47.08627665132869,57.05918228305565,52.67825104326575
+coc_category,Comprehensive Community Cancer Program,coverage_qualified_composite,377,284,231,51.692953555785415,47.094115266839125,56.69369232758005,52.3313759390418
+coc_category,Comprehensive Community Cancer Program,access_governance_score,377,284,311,20.0,20.0,20.0,18.424437299035368
+coc_category,Comprehensive Community Cancer Program,machine_delivery_score,377,284,221,5.0,5.0,5.0,5.5656108597285066
+coc_category,Comprehensive Community Cancer Program,semantic_js_score,377,284,260,20.46878084813484,16.63157894736842,24.61111111111111,19.660321446183787
+coc_category,Comprehensive Community Cancer Program,protocols_trust_score,377,284,246,5.1765721382786145,5.061088418394806,10.102716972196593,7.194771372910688
+coc_category,Comprehensive Community Cancer Program,functional_accessibility,377,284,319,1.0,0.0,1.0,0.7398119122257053
+coc_category,Freestanding Cancer Center Program,strict_composite,2,2,1,66.85688380260085,66.85688380260085,66.85688380260085,66.85688380260085
+coc_category,Freestanding Cancer Center Program,coverage_qualified_composite,2,2,1,66.85688380260085,66.85688380260085,66.85688380260085,66.85688380260085
+coc_category,Freestanding Cancer Center Program,access_governance_score,2,2,2,20.0,20.0,20.0,20.0
+coc_category,Freestanding Cancer Center Program,machine_delivery_score,2,2,2,7.5,6.25,8.75,7.5
+coc_category,Freestanding Cancer Center Program,semantic_js_score,2,2,1,16.851462522851918,16.851462522851918,16.851462522851918,16.851462522851918
+coc_category,Freestanding Cancer Center Program,protocols_trust_score,2,2,2,15.004448076791364,12.503961475312579,17.50493467827015,15.004448076791364
+coc_category,Freestanding Cancer Center Program,functional_accessibility,2,2,1,0.0,0.0,0.0,0.0
+coc_category,Hospital Associate Cancer Program,strict_composite,5,5,2,57.298544752464174,55.87516493897904,58.72192456594931,57.298544752464174
+coc_category,Hospital Associate Cancer Program,coverage_qualified_composite,5,5,2,57.298544752464174,55.87516493897904,58.72192456594931,57.298544752464174
+coc_category,Hospital Associate Cancer Program,access_governance_score,5,5,4,20.0,17.5,20.0,17.5
+coc_category,Hospital Associate Cancer Program,machine_delivery_score,5,5,2,10.0,7.5,12.5,10.0
+coc_category,Hospital Associate Cancer Program,semantic_js_score,5,5,3,23.25,19.075,23.826570680628272,20.851047120418848
+coc_category,Hospital Associate Cancer Program,protocols_trust_score,5,5,2,7.6469740718359045,6.347808918036634,8.946139225635173,7.6469740718359045
+coc_category,Hospital Associate Cancer Program,functional_accessibility,5,5,4,1.0,0.75,1.0,0.75
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,strict_composite,1,1,1,63.274262216114366,63.274262216114366,63.274262216114366,63.274262216114366
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,coverage_qualified_composite,1,1,1,63.274262216114366,63.274262216114366,63.274262216114366,63.274262216114366
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,access_governance_score,1,1,1,20.0,20.0,20.0,20.0
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,machine_delivery_score,1,1,1,10.0,10.0,10.0,10.0
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,semantic_js_score,1,1,1,23.25,23.25,23.25,23.25
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,protocols_trust_score,1,1,1,10.024262216114362,10.024262216114362,10.024262216114362,10.024262216114362
+coc_category,Hospital Associate Cancer Program; Rural Cancer Program,functional_accessibility,1,1,1,1.0,1.0,1.0,1.0
+coc_category,Integrated Network Cancer Program,strict_composite,518,158,277,51.507904314365874,45.77993946466341,55.01715636997252,50.83469928199161
+coc_category,Integrated Network Cancer Program,coverage_qualified_composite,518,158,303,51.507904314365874,46.842535469870484,54.465614093452025,50.84392758983242
+coc_category,Integrated Network Cancer Program,access_governance_score,518,158,395,20.0,20.0,20.0,19.0126582278481
+coc_category,Integrated Network Cancer Program,machine_delivery_score,518,158,316,5.0,5.0,5.0,5.537974683544304
+coc_category,Integrated Network Cancer Program,semantic_js_score,518,158,349,20.7529463116543,15.25,23.25,19.554423564682025
+coc_category,Integrated Network Cancer Program,protocols_trust_score,518,158,325,5.107121916016418,5.045977052604472,5.637055837563452,6.0976036366753466
+coc_category,Integrated Network Cancer Program,functional_accessibility,518,158,395,1.0,1.0,1.0,0.7848101265822784
+coc_category,NCI Designated Comprehensive Cancer Program,strict_composite,38,38,22,48.217942505450836,43.67513752330166,52.12039149740614,47.66011458447943
+coc_category,NCI Designated Comprehensive Cancer Program,coverage_qualified_composite,38,38,22,48.217942505450836,43.67513752330166,52.12039149740614,47.66011458447943
+coc_category,NCI Designated Comprehensive Cancer Program,access_governance_score,38,38,29,20.0,20.0,20.0,18.79310344827586
+coc_category,NCI Designated Comprehensive Cancer Program,machine_delivery_score,38,38,27,5.0,5.0,5.0,5.185185185185185
+coc_category,NCI Designated Comprehensive Cancer Program,semantic_js_score,38,38,25,16.941666666666666,15.09090909090909,19.27309996846421,17.251430026463794
+coc_category,NCI Designated Comprehensive Cancer Program,protocols_trust_score,38,38,24,5.1724984170295105,5.027631897906657,10.036469129228212,5.978436795545515
+coc_category,NCI Designated Comprehensive Cancer Program,functional_accessibility,38,38,31,1.0,0.0,1.0,0.6774193548387096
+coc_category,NCI Designated Network,strict_composite,10,5,2,59.0411367127716,58.531225208349824,59.55104821719338,59.0411367127716
+coc_category,NCI Designated Network,coverage_qualified_composite,10,5,2,59.0411367127716,58.531225208349824,59.55104821719338,59.0411367127716
+coc_category,NCI Designated Network,access_governance_score,10,5,9,20.0,10.0,20.0,16.666666666666668
+coc_category,NCI Designated Network,machine_delivery_score,10,5,4,12.5,5.0,20.0,12.5
+coc_category,NCI Designated Network,semantic_js_score,10,5,6,16.865384615384617,16.865384615384617,21.34502262443439,19.21475930115636
+coc_category,NCI Designated Network,protocols_trust_score,10,5,2,10.12201906571278,10.091489393663975,10.152548737761585,10.12201906571278
+coc_category,NCI Designated Network,functional_accessibility,10,5,9,1.0,0.0,1.0,0.6666666666666666
+coc_category,Pediatric Cancer Program,strict_composite,7,7,4,52.53245154603777,47.571896043366415,57.90780024216688,52.947244739495524
+coc_category,Pediatric Cancer Program,coverage_qualified_composite,7,7,5,48.43898753012635,44.97062158308662,56.62591556194919,49.115181659745964
+coc_category,Pediatric Cancer Program,access_governance_score,7,7,7,20.0,20.0,20.0,20.714285714285715
+coc_category,Pediatric Cancer Program,machine_delivery_score,7,7,6,5.0,5.0,12.5,7.5
+coc_category,Pediatric Cancer Program,semantic_js_score,7,7,6,13.789814814814815,13.380681818181817,16.04164653784219,15.686560448074388
+coc_category,Pediatric Cancer Program,protocols_trust_score,7,7,6,5.080494361840575,1.4809245766767511,8.800952435770276,5.099847587396162
+coc_category,Pediatric Cancer Program,functional_accessibility,7,7,6,1.0,0.25,1.0,0.6666666666666666
+coc_category,Rural Cancer Program,strict_composite,3,3,3,55.302284029457326,50.42018531946741,64.46400516060956,58.15536564356554
+coc_category,Rural Cancer Program,coverage_qualified_composite,3,3,3,55.302284029457326,50.420185319467414,64.46400516060956,58.15536564356554
+coc_category,Rural Cancer Program,access_governance_score,3,3,3,20.0,20.0,22.5,21.666666666666668
+coc_category,Rural Cancer Program,machine_delivery_score,3,3,3,10.0,7.5,10.0,8.333333333333334
+coc_category,Rural Cancer Program,semantic_js_score,3,3,3,15.25,15.25,19.25,17.916666666666668
+coc_category,Rural Cancer Program,protocols_trust_score,3,3,3,5.2880866094774985,5.170185319467411,12.831906450619638,10.238698976898865
+coc_category,Rural Cancer Program,functional_accessibility,3,3,3,1.0,1.0,1.0,1.0
+coc_category,Veterans Affairs Cancer Program,strict_composite,32,1,3,52.36488401839112,52.10653952682537,53.702875532985566,53.08464870041026
+coc_category,Veterans Affairs Cancer Program,coverage_qualified_composite,32,1,3,52.36488401839112,52.10653952682537,53.702875532985566,53.08464870041026
+coc_category,Veterans Affairs Cancer Program,access_governance_score,32,1,10,10.0,10.0,17.5,13.0
+coc_category,Veterans Affairs Cancer Program,machine_delivery_score,32,1,3,5.0,5.0,5.0,5.0
+coc_category,Veterans Affairs Cancer Program,semantic_js_score,32,1,3,17.0,16.574719148475033,21.0,19.383146098983357
+coc_category,Veterans Affairs Cancer Program,protocols_trust_score,32,1,3,10.364884018391123,7.702875532985564,10.531820378350343,8.701502601426895
+coc_category,Veterans Affairs Cancer Program,functional_accessibility,32,1,10,0.0,0.0,0.75,0.3
+coc_category,nan,strict_composite,67,38,48,52.16528760336166,46.57743310921943,57.333725341724694,51.23768558132733
+coc_category,nan,coverage_qualified_composite,67,38,48,52.16528760336166,46.57743310921943,57.333725341724694,51.237685581327334
+coc_category,nan,access_governance_score,67,38,59,20.0,20.0,20.0,18.728813559322035
+coc_category,nan,machine_delivery_score,67,38,56,5.0,5.0,5.0,5.892857142857143
+coc_category,nan,semantic_js_score,67,38,49,16.9375,15.627750046219266,21.5,17.900135538889295
+coc_category,nan,protocols_trust_score,67,38,53,10.023981747507182,5.1124900633206325,10.253255997890852,7.650203084206796
+coc_category,nan,functional_accessibility,67,38,55,1.0,0.0,1.0,0.7090909090909091
+rural_indicator,0.0,strict_composite,1180,575,630,51.7291467549269,47.100031301309386,55.68594759872424,52.05325108545297
+rural_indicator,0.0,coverage_qualified_composite,1180,575,690,51.70557135472898,47.14204593144649,55.19427882544899,51.872221347200565
+rural_indicator,0.0,access_governance_score,1180,575,935,20.0,20.0,20.0,18.577540106951872
+rural_indicator,0.0,machine_delivery_score,1180,575,713,5.0,5.0,5.0,5.743338008415147
+rural_indicator,0.0,semantic_js_score,1180,575,784,19.786967418546364,16.16069088491713,23.39332095875551,19.481532656381493
+rural_indicator,0.0,protocols_trust_score,1180,575,741,5.149772594413741,5.05547651059275,10.065835047371394,6.8323534689011804
+rural_indicator,0.0,functional_accessibility,1180,575,941,1.0,0.0,1.0,0.7375132837407014
+rural_indicator,1.0,strict_composite,185,146,109,53.06260422583271,45.38716925277953,56.48934534961639,51.88724406202676
+rural_indicator,1.0,coverage_qualified_composite,185,146,114,52.862680924803456,45.57178030146457,56.435781556654106,51.9294096897317
+rural_indicator,1.0,access_governance_score,185,146,149,20.0,20.0,20.0,18.65771812080537
+rural_indicator,1.0,machine_delivery_score,185,146,120,5.0,5.0,5.0,6.0
+rural_indicator,1.0,semantic_js_score,185,146,128,17.0,15.002083333333333,23.106971153846153,18.574654113268487
+rural_indicator,1.0,protocols_trust_score,185,146,120,5.268910318928421,5.1028472475645215,10.086424160821071,7.4550074730407
+rural_indicator,1.0,functional_accessibility,185,146,145,1.0,1.0,1.0,0.7724137931034483
+rural_indicator,nan,strict_composite,9,9,6,52.09787881615805,48.359799178132135,54.37364302410065,50.09021559098577
+rural_indicator,nan,coverage_qualified_composite,9,9,6,52.09787881615805,48.359799178132135,54.37364302410065,50.09021559098577
+rural_indicator,nan,access_governance_score,9,9,8,20.0,18.75,20.0,18.125
+rural_indicator,nan,machine_delivery_score,9,9,7,5.0,5.0,5.0,5.0
+rural_indicator,nan,semantic_js_score,9,9,6,17.0,17.0,17.0,18.318749999999998
+rural_indicator,nan,protocols_trust_score,9,9,7,10.045521756816964,2.627593565737066,10.088924391062196,6.519085553884579
+rural_indicator,nan,functional_accessibility,9,9,7,1.0,1.0,1.0,0.8571428571428571
+safety_net_indicator,0.0,strict_composite,785,431,436,52.06543000697538,47.007315331313094,55.24478820426929,52.0014019154016
+safety_net_indicator,0.0,coverage_qualified_composite,785,431,481,51.768933533601015,47.14006399560275,55.1469784798874,51.83498776517735
+safety_net_indicator,0.0,access_governance_score,785,431,633,20.0,20.0,20.0,18.601895734597157
+safety_net_indicator,0.0,machine_delivery_score,785,431,484,5.0,5.0,5.0,5.588842975206612
+safety_net_indicator,0.0,semantic_js_score,785,431,539,21.142175176421752,16.55012140398328,24.373445680628272,19.787886208966334
+safety_net_indicator,0.0,protocols_trust_score,785,431,510,5.1493063367079115,5.061088418394806,10.06746637480823,6.818280040527582
+safety_net_indicator,0.0,functional_accessibility,785,431,634,1.0,1.0,1.0,0.7618296529968455
+safety_net_indicator,1.0,strict_composite,286,218,160,51.551350468598486,46.82059808472513,55.45165695668098,51.77919850708897
+safety_net_indicator,1.0,coverage_qualified_composite,286,218,168,51.551350468598486,46.84957468314312,55.272464392998856,51.72340234323427
+safety_net_indicator,1.0,access_governance_score,286,218,229,20.0,20.0,20.0,18.624454148471617
+safety_net_indicator,1.0,machine_delivery_score,286,218,182,5.0,5.0,5.0,5.961538461538462
+safety_net_indicator,1.0,semantic_js_score,286,218,192,17.0,15.25,22.992660116626247,18.49753615911907
+safety_net_indicator,1.0,protocols_trust_score,286,218,182,5.195952413599784,5.072844919447512,10.057191375576085,6.84173504439383
+safety_net_indicator,1.0,functional_accessibility,286,218,230,1.0,0.0,1.0,0.7130434782608696
+safety_net_indicator,nan,strict_composite,303,201,149,52.01321674908881,47.13122498523719,57.10466599993103,52.29876566371056
+safety_net_indicator,nan,coverage_qualified_composite,303,201,161,51.84819503525963,47.14149007666276,57.04402104409719,52.112832416335735
+safety_net_indicator,nan,access_governance_score,303,201,230,20.0,20.0,20.0,18.5
+safety_net_indicator,nan,machine_delivery_score,303,201,174,5.0,5.0,5.0,6.091954022988506
+safety_net_indicator,nan,semantic_js_score,303,201,187,18.092931937172775,15.25,23.25,18.950760534319475
+safety_net_indicator,nan,protocols_trust_score,303,201,176,5.238105931449082,5.051373963152333,10.085471486666691,7.275510325847196
+safety_net_indicator,nan,functional_accessibility,303,201,229,1.0,0.0,1.0,0.7205240174672489
+census_region,Midwest,strict_composite,376,175,224,50.41519402916856,45.10166596513624,54.480938253312,50.082749120235164
+census_region,Midwest,coverage_qualified_composite,376,175,237,50.610974937491385,45.18891315008217,54.451785125493906,50.149090586583625
+census_region,Midwest,access_governance_score,376,175,310,20.0,20.0,20.0,18.951612903225808
+census_region,Midwest,machine_delivery_score,376,175,242,5.0,5.0,5.0,5.433884297520661
+census_region,Midwest,semantic_js_score,376,175,272,17.0,15.241745283018869,23.205408653846153,18.539590437385993
+census_region,Midwest,protocols_trust_score,376,175,254,5.136565272496831,5.060906389112106,10.031750032113546,6.266522382550061
+census_region,Midwest,functional_accessibility,376,175,304,1.0,1.0,1.0,0.7763157894736842
+census_region,Northeast,strict_composite,247,146,126,52.502677823158024,46.942735533921685,58.35730767514596,52.51478952503103
+census_region,Northeast,coverage_qualified_composite,247,146,143,53.21922651933701,48.37183393128477,58.148849562802425,52.45850276763548
+census_region,Northeast,access_governance_score,247,146,192,20.0,20.0,20.0,19.036458333333332
+census_region,Northeast,machine_delivery_score,247,146,153,5.0,5.0,5.0,6.0130718954248366
+census_region,Northeast,semantic_js_score,247,146,160,17.87512331042108,16.66113660430639,24.820893437119423,19.54422975212169
+census_region,Northeast,protocols_trust_score,247,146,163,5.290595576147063,5.055310657874514,10.082482147541203,7.043343801095237
+census_region,Northeast,functional_accessibility,247,146,181,1.0,0.0,1.0,0.7403314917127072
+census_region,South,strict_composite,510,267,289,52.14163676465747,49.229820854008494,55.25520899484084,52.60734153837546
+census_region,South,coverage_qualified_composite,510,267,301,52.04552175681697,48.738727846929216,55.24209415892281,52.464870482151454
+census_region,South,access_governance_score,510,267,405,20.0,20.0,20.0,18.234567901234566
+census_region,South,machine_delivery_score,510,267,320,5.0,5.0,5.0,5.515625
+census_region,South,semantic_js_score,510,267,334,21.096153846153847,16.656481481481478,23.25,19.622045170912912
+census_region,South,protocols_trust_score,510,267,318,5.145291816973965,5.071553123684685,10.059949730012836,6.851300658828213
+census_region,South,functional_accessibility,510,267,417,1.0,0.0,1.0,0.709832134292566
+census_region,Territory or unknown,strict_composite,2,2,0,,,,
+census_region,Territory or unknown,coverage_qualified_composite,2,2,0,,,,
+census_region,Territory or unknown,access_governance_score,2,2,0,,,,
+census_region,Territory or unknown,machine_delivery_score,2,2,0,,,,
+census_region,Territory or unknown,semantic_js_score,2,2,0,,,,
+census_region,Territory or unknown,protocols_trust_score,2,2,0,,,,
+census_region,Territory or unknown,functional_accessibility,2,2,0,,,,
+census_region,West,strict_composite,239,116,106,52.4345318106787,47.19100385085004,58.2482530237246,53.876208419482225
+census_region,West,coverage_qualified_composite,239,116,129,51.57199481663596,48.084190006466436,57.168189128675195,52.97287091336383
+census_region,West,access_governance_score,239,116,185,20.0,20.0,20.0,18.27027027027027
+census_region,West,machine_delivery_score,239,116,125,5.0,5.0,10.0,6.8
+census_region,West,semantic_js_score,239,116,152,21.427457264957262,16.645394736842103,23.2796568627451,19.982772254658446
+census_region,West,protocols_trust_score,239,116,133,5.181667062455474,5.044021044097193,10.204838578844905,8.15438407401684
+census_region,West,functional_accessibility,239,116,191,1.0,1.0,1.0,0.7643979057591623
+edge_signal,cloudflare,strict_composite,346,193,206,55.04597705260447,51.68868671151823,58.61894798665618,55.12959163087048
+edge_signal,cloudflare,coverage_qualified_composite,346,193,218,54.88443903251435,51.83064194884435,58.5988435407458,55.0746801894547
+edge_signal,cloudflare,access_governance_score,346,193,312,20.0,15.0,20.0,17.756410256410255
+edge_signal,cloudflare,machine_delivery_score,346,193,228,5.0,5.0,10.0,7.171052631578948
+edge_signal,cloudflare,semantic_js_score,346,193,231,21.5,16.927083333333336,23.25,20.080492022797824
+edge_signal,cloudflare,protocols_trust_score,346,193,225,10.03296437428174,5.091958144105383,10.105993216434149,8.245724115429603
+edge_signal,cloudflare,functional_accessibility,346,193,339,1.0,0.0,1.0,0.6135693215339233
+edge_signal,not_detected,strict_composite,792,410,530,51.48483555766133,45.91318674446594,55.01715636997252,50.89668674718619
+edge_signal,not_detected,coverage_qualified_composite,792,410,581,51.17394352412391,46.23979956918232,54.948347629208776,50.737812420080935
+edge_signal,not_detected,access_governance_score,792,410,767,20.0,20.0,20.0,18.904823989569753
+edge_signal,not_detected,machine_delivery_score,792,410,600,5.0,5.0,5.0,5.266666666666667
+edge_signal,not_detected,semantic_js_score,792,410,675,17.353158925075636,15.25,23.25,19.117955175497187
+edge_signal,not_detected,protocols_trust_score,792,410,632,5.131646672795685,5.048643764237364,10.044477919226926,6.462526719364901
+edge_signal,not_detected,functional_accessibility,792,410,740,1.0,1.0,1.0,0.8081081081081081
+edge_signal,nan,strict_composite,236,140,9,47.0625565038844,38.71514396874605,54.24205808940322,46.42880313046768
+edge_signal,nan,coverage_qualified_composite,236,140,11,48.084190006466436,38.71514396874605,56.13168589666563,47.94340276141513
+edge_signal,nan,access_governance_score,236,140,13,20.0,20.0,20.0,19.615384615384617
+edge_signal,nan,machine_delivery_score,236,140,12,5.0,5.0,5.0,4.583333333333333
+edge_signal,nan,semantic_js_score,236,140,12,17.0,13.713641794286957,22.891048333437297,18.148035697879866
+edge_signal,nan,protocols_trust_score,236,140,11,5.060906389112106,0.30886398807187,10.122817456847397,5.763963953415623
+edge_signal,nan,functional_accessibility,236,140,14,0.0,0.0,1.0,0.42857142857142855

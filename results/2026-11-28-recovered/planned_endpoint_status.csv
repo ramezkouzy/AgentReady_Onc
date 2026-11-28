@@ -1,0 +1,12 @@
+endpoint,status,reason
+Proposed four-domain composite index,Added: exploratory strict and coverage-qualified scores,"Four domains x 25 points; strict n=636, qualified n=693. Scaling, estimated token ceiling and semantic weights are explicit post-collection assumptions."
+Functional Agent Accessibility,Added: operationalized archived-evidence endpoint,HTTP 200 without recorded challenge + path-specific archived policy for the three plan tokens + raw/rendered character ratio >=0.50. Missing prerequisites remain unknown; no live commercial-agent task test.
+Accidental versus intentional AI blocking,Declared policy categories added; intent not inferred,Path-specific named/wildcard refusal and training/retrieval policy categories are described. These do not establish institutional intent or actual commercial-agent access.
+Domain versus landing-page divergence,Partial descriptive analysis,Current listed-page content paired with historical origin policy. Listed pages are not manually verified cancer landing pages.
+Cross-sector readiness gap,Not estimable,No identical-pipeline 50-site external benchmark cohort was collected. Archived Radar component rates are contextual only.
+Accessibility–agent readiness alignment,Added: composite/vendor correlations,"Strict composite versus Lighthouse accessibility n=329; cluster-bootstrap correlation intervals. Lighthouse is an automated accessibility proxy, not a standalone axe severity count."
+Institutional and geographic associations,Added composite and functional-accessibility models,"Four study tiers, RUCA, safety-net, address topology and server-header signal. RUCC/SVI and verified WAF categories remain unavailable."
+Mutually exclusive four archetypes,Added: partial classification with explicit residuals,"Precedence resolves overlaps. Unknown prerequisites, uncovered criteria and other HTTP errors retain separate residual categories."
+RUCC and SVI gradient,Not estimable,No county/ZIP/FIPS linkage or SVI variables in supplied cohort. Available rural variable is tract RUCA 2020 codes 4–10.
+Random-intercept composite model,Added: converged REML random-intercept model,"306 complete programs across 174 mapped registrable domains, plus clustered OLS and functional-accessibility GLM. Mapping must match observed origin."
+Manual validation agreement,Not estimable,No independently labeled 30-program manual validation sample; no kappa or validation accuracy claimed.

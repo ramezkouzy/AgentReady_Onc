@@ -1,0 +1,16 @@
+component,weight,baseline_observed,archive_observed,final_observed,remaining_unknown,direct_observed_cells,coding_corrections
+access_http,10,987,999,1007,197,8,0
+robots_present,5,775,783,958,246,173,0
+retrieval_allowed,5,775,783,958,246,173,0
+content_signal,5,813,828,966,238,135,0
+sitemap,5,690,720,808,396,85,0
+link_header,5,547,636,809,395,173,0
+markdown,10,636,718,866,338,148,13
+llms_within_ceiling,5,725,733,945,259,210,0
+ssr_ratio,10,769,783,790,414,7,0
+healthcare_jsonld,8,928,934,947,257,13,0
+semantic_controls,7,928,934,947,257,13,0
+canonical,5,928,934,947,257,13,0
+temporal,5,928,935,948,256,13,41
+protocol,10,620,661,814,390,118,0
+html_efficiency,5,829,840,846,358,6,0

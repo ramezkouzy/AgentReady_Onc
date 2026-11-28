@@ -1,0 +1,26 @@
+{
+  "tables_compared": [
+    "score_summary.csv",
+    "correlations.csv",
+    "clustered_models.csv",
+    "composite_summary.csv",
+    "composite_models.csv",
+    "composite_correlations.csv",
+    "composite_component_coverage.csv",
+    "composite_url_scores.csv",
+    "composite_program_scores.csv",
+    "composite_functional_accessibility.csv",
+    "composite_archetypes.csv",
+    "composite_sensitivities.csv",
+    "recovery_score_sensitivities.csv",
+    "recovery_completeness_by_tier.csv",
+    "recovery_sensitivity_models.csv",
+    "recovery_paired_complete_scores.csv",
+    "recovery_measurement_sensitivities.csv",
+    "recovery_measurement_sensitivity_scores.csv"
+  ],
+  "matches_frozen_results": true,
+  "numerical_tolerance": 1e-10,
+  "website_requests": 0,
+  "raw_archive_extraction_repeated": false
+}

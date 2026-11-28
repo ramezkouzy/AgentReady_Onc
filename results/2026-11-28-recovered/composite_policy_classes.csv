@@ -1,0 +1,8 @@
+path_policy_class,listed_url_n
+plan_and_training_tokens_allowed_on_path,892
+unknown,246
+some_plan_tokens_blocked_on_path,26
+retrieval_allowed_training_blocked_on_path,16
+retrieval_allowed_training_mixed_on_path,14
+all_plan_tokens_blocked_on_path,6
+wildcard_blocks_plan_tokens_on_path,4

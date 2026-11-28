@@ -1,0 +1,42 @@
+{
+  "baseline_complete": 332,
+  "baseline_corrections": 54,
+  "recovered_cells": 356,
+  "recovered_by_component": {
+    "link_header": 89,
+    "markdown": 95,
+    "protocol": 41,
+    "sitemap": 30,
+    "content_signal": 15,
+    "robots_present": 8,
+    "retrieval_allowed": 8,
+    "llms_within_ceiling": 8,
+    "semantic_controls": 6,
+    "healthcare_jsonld": 6,
+    "canonical": 6,
+    "temporal": 7,
+    "access_http": 12,
+    "html_efficiency": 11,
+    "ssr_ratio": 14
+  },
+  "archive_complete": 384,
+  "remaining_missing": {
+    "access_http": 205,
+    "robots_present": 421,
+    "retrieval_allowed": 421,
+    "content_signal": 376,
+    "sitemap": 484,
+    "link_header": 568,
+    "markdown": 486,
+    "llms_within_ceiling": 471,
+    "ssr_ratio": 421,
+    "healthcare_jsonld": 270,
+    "semantic_controls": 270,
+    "canonical": 270,
+    "temporal": 269,
+    "protocol": 543,
+    "html_efficiency": 364
+  },
+  "archived_files_hashed": 7589,
+  "website_requests": 0
+}

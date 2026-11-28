@@ -1,0 +1,56 @@
+{
+  "version": "exploratory-composite-1.0-recovery-1.0",
+  "analysis_date": "2026-11-28",
+  "domains": {
+    "Access and bot governance": 25,
+    "Machine-readable delivery": 25,
+    "Semantic and JS interpretability": 25,
+    "Protocols and trust signals": 25
+  },
+  "component_weights": {
+    "access_http": 10,
+    "robots_present": 5,
+    "retrieval_allowed": 5,
+    "content_signal": 5,
+    "sitemap": 5,
+    "link_header": 5,
+    "markdown": 10,
+    "llms_within_ceiling": 5,
+    "ssr_ratio": 10,
+    "healthcare_jsonld": 8,
+    "semantic_controls": 7,
+    "canonical": 5,
+    "temporal": 5,
+    "protocol": 10,
+    "html_efficiency": 5
+  },
+  "primary": "Sum of all 15 observed weighted components; complete 100-point measurements only",
+  "secondary": "Sum of four separately prorated domain scores; each domain must have at least 20/25 observed possible points",
+  "unknowns": "Not zero. Export known-point lower and unknown-point upper bounds for every URL.",
+  "assumptions": {
+    "llms_token_ceiling": 32768,
+    "llms_token_estimator": "ceil(original recorded worker content_length / 4), or ceil(new measured body bytes / 4). Approximate, not tokenizer output.",
+    "ssr": "clip(raw HTTP clean-main-text Unicode character count / rendered count, 0, 1); require same final document and >=50 rendered tokens",
+    "semantics": "7 * mean(main landmark, nav landmark, exactly one visible H1, labeled-control proportion). No eligible controls => proportion 1.",
+    "controls": "DOM structural naming proxy from archived rendered HTML; external CSS, closed shadow DOM and full accessible-name computation unavailable",
+    "efficiency": "5 * clip(raw HTTP clean-main-text UTF-8 bytes / raw HTML bytes, 0, 1)",
+    "healthcare_types": [
+      "Hospital",
+      "MedicalOrganization",
+      "Physician",
+      "FAQPage",
+      "Organization",
+      "MedicalClinic",
+      "MedicalBusiness"
+    ],
+    "markdown": "Target-page Accept text/markdown negotiation only. /index.md fallback remains unmeasured.",
+    "temporal": "Presence of parseable Last-Modified from a measured raw HTTP or browser response, schema dateModified or a visible update date; not recency.",
+    "root_source": "Retain original determinate cells except 54 documented coding corrections; fill unresolved cells from latest matching production archive attempts and bounded later direct checks.",
+    "robots": "Evaluate full archived processor rules at the observed page path+query for the exact three plan tokens. 403/429/5xx are unknown, not inferred permission.",
+    "protocol": "Provider checked manifests or direct finite endpoint panel with minimal JSON structure, plus observed WebMCP toolname. No full standards conformance claim.",
+    "status": "Exploratory operationalization chosen after data collection; not preregistered or clinically validated",
+    "source_time": "Best available mixed-wave evidence from November 18\u201328, 2026; not a simultaneous rescan."
+  },
+  "recovery_protocol": "targeted_protocol.json",
+  "coding_corrections": "measurement_amendment_01.json"
+}

@@ -5,7 +5,7 @@ import {Workbook,SpreadsheetFile} from '@oai/artifact-tool';
 const out=path.resolve(process.env.ARO_ANALYSIS_OUT??'outputs/analysis_2026_11_28');
 const d=JSON.parse(await fs.readFile(path.join(out,'workbook_inputs.json'),'utf8'));
 const wb=Workbook.create();
-const names=[...(d.composite?['Composite results','Composite URL scores','Composite models','Composite rules']:[]),'Results','Institutional strata','Check results','Correlations','Models','Methods and endpoints','URL data'];
+const names=[...(d.recovery?['Recovery overview','Unresolved variables','Component provenance']:[]),...(d.composite?['Composite results','Composite URL scores','Composite models','Composite rules']:[]),'Results','Institutional strata','Check results','Correlations','Models','Methods and endpoints','URL data'];
 const sheets=Object.fromEntries(names.map(n=>[n,wb.worksheets.add(n)]));
 const col=i=>{let s='';for(i++;i;i=Math.floor((i-1)/26))s=String.fromCharCode(65+(i-1)%26)+s;return s;};
 const hdr={fill:'#263D53',font:{name:'Arial',size:10,bold:true,color:'#FFFFFF'},horizontalAlignment:'center',verticalAlignment:'center',wrapText:true,rowHeight:40};
@@ -25,7 +25,7 @@ function table(sh,rows,fields,labels,widths,id,row=5,height=32){
  return last;
 }
 const result=sheets.Results;result.tabColor='#263D53';
-title(result,'Updated CoC/NCI website analysis','November 28, 2026. Separate scores and measured components. No new website requests.','H',40);
+title(result,'Updated CoC/NCI website analysis',d.recovery?'Frozen baseline vendor/component measures. Supplemental composite collection is documented in Recovery overview.':'November 28, 2026. Separate scores and measured components. No new website requests.','H',40);
 const headline=d.scores.map(x=>({metric:x.metric,n:x.n,missing:x.missing_n,median:x.median,q1:x.q1,q3:x.q3,lo:x.median_ci_low,hi:x.median_ci_high}));
 table(result,headline,['metric','n','missing','median','q1','q3','lo','hi'],['Measure','Observed URLs','Missing URLs','Median','Q1','Q3','Median CI low','Median CI high'],[66,18,18,16,16,16,20,20],'ScoreSummary');
 result.getRange('B6:C10').setNumberFormat('#,##0');result.getRange('D6:H10').setNumberFormat('0.0');result.getRange('A6:H10').format.rowHeight=44;
@@ -107,10 +107,31 @@ if(d.composite){
  rules.freezePanes.freezeRows(5);
 }
 
+if(d.recovery){
+ const r=d.recovery,overview=sheets['Recovery overview'];overview.tabColor='#3776A1';
+ title(overview,'Composite recovery: coverage, provenance and assumptions','Frozen baseline + deterministic saved archives + targeted missing-variable study-client wave. No Lighthouse/Cloudflare rescan.','I',105);
+ table(overview,r.stages,['analysis','observed_urls','missing_urls','median','q1','q3','median_ci_low','median_ci_high'],['Evidence / sensitivity sample','Complete URLs','Unavailable URLs','Median','Q1','Q3','Median CI low','Median CI high'],[65,20,22,18,18,18,22,22],'RecoveryStages',5,48);
+ overview.getRange(`D6:H${r.stages.length+5}`).setNumberFormat('0.00');
+ table(overview,r.coverage,['component','weight','baseline_observed','archive_observed','final_observed','remaining_unknown','direct_observed_cells','coding_corrections'],['Component','Weight','Baseline observed','Archive observed','Final observed','Still unknown','Direct-client cells','Coding corrections'],[65,20,22,18,18,18,22,22],'RecoveryCoverage',16,36);
+ table(overview,r.measurement_sensitivities,['analysis','paired_urls','median','q1','q3','changed_scores','max_absolute_change','spearman_with_primary'],['Measurement sensitivity','Same paired URLs','Median','Q1','Q3','Changed scores','Max point change','Rank correlation'],[65,20,22,18,18,18,22,22],'RecoveryMeasurement',35,44);
+ overview.getRange(`C36:E${r.measurement_sensitivities.length+35}`).setNumberFormat('0.00');
+ r.rules.forEach((text,i)=>{overview.getRange(`A${43+i*3}:H${45+i*3}`).merge();overview.getRange(`A${43+i*3}`).values=[[text]];overview.getRange(`A${43+i*3}:H${45+i*3}`).format.wrapText=true;});
+ overview.freezePanes.freezeRows(5);
+ const missing=sheets['Unresolved variables'];missing.tabColor='#C0783B';
+ title(missing,'Unresolved component cells','Every remaining unknown has a retained reason and evidence path. Denial or transport failure is not absence.','G',r.unresolved.length+6);
+ table(missing,r.unresolved,['page_id','listed_url','component','state','reason','source_files_json','details_json'],['Page ID','Listed address','Component','Residual state','Reason','Evidence paths','Status / error details'],[28,78,30,38,76,110,95],'UnresolvedCells',5,46);
+ missing.freezePanes.freezeRows(5);missing.freezePanes.freezeColumns(2);
+ const provenance=sheets['Component provenance'];
+ title(provenance,'Component-level evidence ledger','18,060 cells: baseline value, retained/recovered value, evidence source mode, timestamp and SHA-256.','L',r.provenance.length+6);
+ table(provenance,r.provenance,['page_id','component','weight','baseline_value','value','state','stage','source_mode','validation_reason','last_observed_utc','source_files_json','source_sha256_json'],['Page ID','Component','Weight','Baseline value','Final value','Cell state','Evidence stage','Source mode','Decision / validation','Last evidence UTC','Evidence files','SHA-256 values'],[28,30,14,20,20,27,35,39,70,35,120,100],'CellProvenance',5,40);
+ provenance.getRange(`D6:E${r.provenance.length+5}`).setNumberFormat('0.000');
+ provenance.freezePanes.freezeRows(5);provenance.freezePanes.freezeColumns(2);
+}
+
 wb.recalculate();
 console.log((await wb.inspect({kind:'table',range:'Results!A5:H10',include:'values',tableMaxRows:6,tableMaxCols:8,maxChars:2500})).ndjson);
 console.log((await wb.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?|#NUM!|#SPILL!|#CALC!',options:{useRegex:true,maxResults:20},maxChars:1000})).ndjson);
-const previews=[...(d.composite?[['Composite results','A1:H11','composite_results'],['Composite results','A15:F19','composite_functional'],['Composite URL scores','A2:H10','composite_urls'],['Composite models','A2:K10','composite_models'],['Composite rules','A2:F9','composite_rules']]:[]),['Results','A1:H21','results'],['Institutional strata','A2:J10','strata'],['Check results','A2:H10','checks'],['Correlations','A2:H9','correlations'],['Models','A2:L10','models'],['Models','N5:T12','model_samples'],['Methods and endpoints','A2:C9','methods'],['Methods and endpoints','A20:C24','methods_detail'],['URL data','A2:G10','url_data']];
+const previews=[...(d.recovery?[['Recovery overview','A1:H13','recovery'],['Unresolved variables','A2:G9','unresolved']]:[]),...(d.composite?[['Composite results','A1:H11','composite_results'],['Composite results','A15:F19','composite_functional'],['Composite URL scores','A2:H10','composite_urls'],['Composite models','A2:K10','composite_models'],['Composite rules','A2:F9','composite_rules']]:[]),['Results','A1:H21','results'],['Institutional strata','A2:J10','strata'],['Check results','A2:H10','checks'],['Correlations','A2:H9','correlations'],['Models','A2:L10','models'],['Models','N5:T12','model_samples'],['Methods and endpoints','A2:C9','methods'],['Methods and endpoints','A20:C24','methods_detail'],['URL data','A2:G10','url_data']];
 for(const [sheetName,range,label] of previews){if(process.argv.includes('--render-only')&&!process.argv[process.argv.indexOf('--render-only')+1].split(',').includes(label))continue;const im=await wb.render({sheetName,range,format:'png',scale:1});await fs.writeFile(path.join(out,label+'_preview.png'),new Uint8Array(await im.arrayBuffer()));}
 await (await SpreadsheetFile.exportXlsx(wb)).save(path.join(out,'updated_analysis.xlsx'));
 console.log('Saved updated_analysis.xlsx');

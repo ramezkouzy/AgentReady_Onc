@@ -1,0 +1,73 @@
+{
+  "version": "composite-recovery-1.0",
+  "frozen_utc": "2026-11-28T22:17:00.433852+00:00",
+  "baseline_git_commit": "af4bee64a2ba4dfbe0e54e908bdc11fe42265994",
+  "baseline_policy": "Preserve baseline vendor results and determinate composite cells, except documented denied-Markdown coding correction. Fill only unresolved cells.",
+  "archive_policy": "Latest matching production archive attempt, including unsuccessful attempts. Match requested or established final document; root checks match actual resource origin. No success-based selection.",
+  "new_wave": "Direct study-User-Agent HTTP GET and targeted passive Chromium on missing technical observations. No Lighthouse or Cloudflare scan endpoint called.",
+  "concurrency": 8,
+  "per_host_gap_ms": 2000,
+  "http_timeout_ms": 20000,
+  "navigation_timeout_ms": 25000,
+  "render_wait_ms": 4000,
+  "max_body_bytes": 10485760,
+  "max_redirects": 10,
+  "attempts_per_job": 1,
+  "retry_policy": "One subsequent request allowed only for transient network timeout, 5xx or 429 with manageable Retry-After; retain every attempt. DNS/TLS failures are not absences.",
+  "http_identification": "Same Chrome study UA as baseline plus AgentReadyOncologyResearch/1.1.1; never impersonate named commercial bots.",
+  "missing_policy": "403/401/429/5xx, DNS/TLS/timeouts, unparseable policy, truncation, and scope mismatches remain unknown. 404/410 establishes only tested-resource absence, not target-page feature absence.",
+  "robots": "Full UTF-8 text, merged repeated agent groups, archived and direct rules evaluated at exact observed path/query. Retain conservative 403/429 unknown despite RFC9309 crawler MAY-access semantics.",
+  "sitemap_candidates": [
+    "/sitemap.xml",
+    "/sitemap_index.xml",
+    "/sitemap-index.xml",
+    "/sitemap.xml.gz"
+  ],
+  "sitemap_discovery": "Also test up to four explicit same-origin Sitemap directives from complete robots evidence; finite panel, not a site-wide absence claim.",
+  "protocol_candidates": {
+    "mcp": [
+      "/.well-known/mcp/server-card.json",
+      "/.well-known/mcp/server-cards.json",
+      "/.well-known/mcp.json"
+    ],
+    "api_catalog": [
+      "/.well-known/api-catalog"
+    ],
+    "oauth": [
+      "/.well-known/oauth-authorization-server",
+      "/.well-known/openid-configuration"
+    ],
+    "protected_resource": [
+      "/.well-known/oauth-protected-resource"
+    ]
+  },
+  "protocol_scope": "Finite legacy path panel matching retained Cloudflare checks. Emerging MCP conventions may differ. Zero requires all tested alternatives negative plus observed no WebMCP toolname. No universal no-API/MCP inference.",
+  "protocol_validation": "Direct positives require parseable JSON with minimum protocol-specific structure; not full conformance or endpoint functionality. Provider-reported archival positives retain their own validation mode.",
+  "protected_resource_scope": "Origin-level well-known resource, plus path-qualified metadata when target path is non-root. No authentication or token exchange.",
+  "link_relations": [
+    "alternate",
+    "api-catalog",
+    "describedby",
+    "https://api.w.org/",
+    "mcp",
+    "oauth-protected-resource",
+    "service-desc",
+    "service-doc"
+  ],
+  "link_validation": "RFC8288-style header parsing; retained compatible relation set. Presence is not functional endpoint testing.",
+  "markdown": "GET exact target with Accept: text/markdown; 2xx text/markdown positive; 2xx other representation or 406 negative; denial unknown.",
+  "llms": "Full non-HTML text at /llms.txt; estimated tokens ceil(actual body bytes/4), ceiling32768. This remains an approximate token-cost proxy.",
+  "unchanged_scoring": "15 original weights; four domains x25. Do not lower the 50-rendered-token SSR screen or impute unknowns.",
+  "structural_exclusions": "Invalid/non-web addresses, non-HTML targets, baseline very-short rendered text and unresolved different-document comparisons remain explicit. No automatic URL correction.",
+  "time_and_client": "Best-available mixed-wave evidence score, not a contemporaneous rescan. Export per-cell observation times, source/client flags and archive-only versus supplemented sensitivities.",
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc9309.html",
+    "https://www.rfc-editor.org/rfc/rfc8288.html",
+    "https://www.sitemaps.org/protocol.html",
+    "https://www.rfc-editor.org/rfc/rfc9727.html",
+    "https://www.rfc-editor.org/rfc/rfc8414.html",
+    "https://www.rfc-editor.org/rfc/rfc9728.html",
+    "https://developers.cloudflare.com/fundamentals/reference/markdown-for-agents/",
+    "https://github.com/modelcontextprotocol/ext-server-card/blob/main/docs/discovery.md"
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "summary": [
+    {
+      "unit": "Listed URL",
+      "metric": "strict_composite",
+      "frame_n": 1204,
+      "missing_n": 568,
+      "n": 636,
+      "median": 52.04913977529098,
+      "q1": 47.06039432520079,
+      "q3": 56.642283068821534,
+      "mean": 52.17786449584909,
+      "median_ci_low": 51.560593430052094,
+      "median_ci_high": 53.06260422583271
+    },
+    {
+      "unit": "Listed URL",
+      "metric": "coverage_qualified_composite",
+      "frame_n": 1204,
+      "missing_n": 511,
+      "n": 693,
+      "median": 52.028107005608966,
+      "q1": 47.10381990278157,
+      "q3": 56.017593611557885,
+      "mean": 52.03888637990472,
+      "median_ci_low": 51.53968203980139,
+      "median_ci_high": 53.00774165678527
+    },
+    {
+      "unit": "Listed URL",
+      "metric": "access_governance_score",
+      "frame_n": 1204,
+      "missing_n": 251,
+      "n": 953,
+      "median": 20.0,
+      "q1": 20.0,
+      "q3": 20.0,
+      "mean": 18.478488982161593,
+      "median_ci_low": 20.0,
+      "median_ci_high": 20.0
+    },
+    {
+      "unit": "Listed URL",
+      "metric": "machine_delivery_score",
+      "frame_n": 1204,
+      "missing_n": 479,
+      "n": 725,
+      "median": 5.0,
+      "q1": 5.0,
+      "q3": 5.0,
+      "mean": 5.820689655172414,
+      "median_ci_low": 5.0,
+      "median_ci_high": 5.0
+    },
+    {
+      "unit": "Listed URL",
+      "metric": "semantic_js_score",
+      "frame_n": 1204,
+      "missing_n": 414,
+      "n": 790,
+      "median": 19.396743069337226,
+      "q1": 15.833333333333334,
+      "q3": 23.399565853934014,
+      "mean": 19.38965342455348,
+      "median_ci_low": 17.0,
+      "median_ci_high": 21.414728997289973
+    },
+    {
+      "unit": "Listed URL",
+      "metric": "protocols_trust_score",
+      "frame_n": 1204,
+      "missing_n": 458,
+      "n": 746,
+      "median": 5.188361761263971,
+      "q1": 5.063594855577915,
+      "q3": 10.07691676709271,
+      "mean": 6.985335433814569,
+      "median_ci_low": 5.139872661593164,
+      "median_ci_high": 5.302089596949069
+    },
+    {
+      "unit": "Program record",
+      "metric": "strict_composite",
+      "frame_n": 1374,
+      "missing_n": 629,
+      "n": 745,
+      "median": 52.01321674908881,
+      "q1": 47.046969806089194,
+      "q3": 56.06041760308333,
+      "mean": 52.01315312770767,
+      "median_ci_low": null,
+      "median_ci_high": null
+    },
+    {
+      "unit": "Program record",
+      "metric": "coverage_qualified_composite",
+      "frame_n": 1374,
+      "missing_n": 564,
+      "n": 810,
+      "median": 51.73108659424863,
+      "q1": 47.07990575493356,
+      "q3": 55.254624331207815,
+      "mean": 51.867070034251505,
+      "median_ci_low": null,
+      "median_ci_high": null
+    },
+    {
+      "unit": "Program record",
+      "metric": "access_governance_score",
+      "frame_n": 1374,
+      "missing_n": 282,
+      "n": 1092,
+      "median": 20.0,
+      "q1": 20.0,
+      "q3": 20.0,
+      "mean": 18.585164835164836,
+      "median_ci_low": null,
+      "median_ci_high": null
+    },
+    {
+      "unit": "Program record",
+      "metric": "machine_delivery_score",
+      "frame_n": 1374,
+      "missing_n": 534,
+      "n": 840,
+      "median": 5.0,
+      "q1": 5.0,
+      "q3": 5.0,
+      "mean": 5.773809523809524,
+      "median_ci_low": null,
+      "median_ci_high": null
+    },
+    {
+      "unit": "Program record",
+      "metric": "semantic_js_score",
+      "frame_n": 1374,
+      "missing_n": 456,
+      "n": 918,
+      "median": 19.396743069337226,
+      "q1": 15.624921334172434,
+      "q3": 23.25,
+      "mean": 19.347483473966726,
+      "median_ci_low": null,
+      "median_ci_high": null
+    },
+    {
+      "unit": "Program record",
+      "metric": "protocols_trust_score",
+      "frame_n": 1374,
+      "missing_n": 506,
+      "n": 868,
+      "median": 5.166351767763669,
+      "q1": 5.062347790476313,
+      "q3": 10.068010150620509,
+      "mean": 6.915908313476786,
+      "median_ci_low": null,
+      "median_ci_high": null
+    }
+  ],
+  "component_coverage": [
+    {
+      "component": "access_http",
+      "domain": "Access and bot governance",
+      "max_points": 10,
+      "observed_n": 1007,
+      "unavailable_n": 197,
+      "mean_fraction": 0.8401191658391262,
+      "fully_met_n": 846,
+      "zero_n": 161
+    },
+    {
+      "component": "robots_present",
+      "domain": "Access and bot governance",
+      "max_points": 5,
+      "observed_n": 958,
+      "unavailable_n": 246,
+      "mean_fraction": 0.9572025052192067,
+      "fully_met_n": 917,
+      "zero_n": 41
+    },
+    {
+      "component": "retrieval_allowed",
+      "domain": "Access and bot governance",
+      "max_points": 5,
+      "observed_n": 958,
+      "unavailable_n": 246,
+      "mean_fraction": 0.9624217118997912,
+      "fully_met_n": 922,
+      "zero_n": 36
+    },
+    {
+      "component": "content_signal",
+      "domain": "Access and bot governance",
+      "max_points": 5,
+      "observed_n": 966,
+      "unavailable_n": 238,
+      "mean_fraction": 0.020703933747412008,
+      "fully_met_n": 20,
+      "zero_n": 946
+    },
+    {
+      "component": "sitemap",
+      "domain": "Machine-readable delivery",
+      "max_points": 5,
+      "observed_n": 808,
+      "unavailable_n": 396,
+      "mean_fraction": 0.9084158415841584,
+      "fully_met_n": 734,
+      "zero_n": 74
+    },
+    {
+      "component": "link_header",
+      "domain": "Machine-readable delivery",
+      "max_points": 5,
+      "observed_n": 809,
+      "unavailable_n": 395,
+      "mean_fraction": 0.11124845488257108,
+      "fully_met_n": 90,
+      "zero_n": 719
+    },
+    {
+      "component": "markdown",
+      "domain": "Machine-readable delivery",
+      "max_points": 10,
+      "observed_n": 866,
+      "unavailable_n": 338,
+      "mean_fraction": 0.04734411085450346,
+      "fully_met_n": 41,
+      "zero_n": 825
+    },
+    {
+      "component": "llms_within_ceiling",
+      "domain": "Machine-readable delivery",
+      "max_points": 5,
+      "observed_n": 945,
+      "unavailable_n": 259,
+      "mean_fraction": 0.08677248677248678,
+      "fully_met_n": 82,
+      "zero_n": 863
+    },
+    {
+      "component": "ssr_ratio",
+      "domain": "Semantic and JS interpretability",
+      "max_points": 10,
+      "observed_n": 790,
+      "unavailable_n": 414,
+      "mean_fraction": 0.9100247970399523,
+      "fully_met_n": 553,
+      "zero_n": 7
+    },
+    {
+      "component": "healthcare_jsonld",
+      "domain": "Semantic and JS interpretability",
+      "max_points": 8,
+      "observed_n": 947,
+      "unavailable_n": 257,
+      "mean_fraction": 0.5374868004223865,
+      "fully_met_n": 509,
+      "zero_n": 438
+    },
+    {
+      "component": "semantic_controls",
+      "domain": "Semantic and JS interpretability",
+      "max_points": 7,
+      "observed_n": 947,
+      "unavailable_n": 257,
+      "mean_fraction": 0.8286873806468205,
+      "fully_met_n": 350,
+      "zero_n": 3
+    },
+    {
+      "component": "canonical",
+      "domain": "Protocols and trust signals",
+      "max_points": 5,
+      "observed_n": 947,
+      "unavailable_n": 257,
+      "mean_fraction": 0.877507919746568,
+      "fully_met_n": 831,
+      "zero_n": 116
+    },
+    {
+      "component": "temporal",
+      "domain": "Protocols and trust signals",
+      "max_points": 5,
+      "observed_n": 948,
+      "unavailable_n": 256,
+      "mean_fraction": 0.3924050632911392,
+      "fully_met_n": 372,
+      "zero_n": 576
+    },
+    {
+      "component": "protocol",
+      "domain": "Protocols and trust signals",
+      "max_points": 10,
+      "observed_n": 814,
+      "unavailable_n": 390,
+      "mean_fraction": 0.052825552825552825,
+      "fully_met_n": 43,
+      "zero_n": 771
+    },
+    {
+      "component": "html_efficiency",
+      "domain": "Protocols and trust signals",
+      "max_points": 5,
+      "observed_n": 846,
+      "unavailable_n": 358,
+      "mean_fraction": 0.03173741576053858,
+      "fully_met_n": 0,
+      "zero_n": 31
+    }
+  ],
+  "functional": [
+    {
+      "unit": "Listed URL",
+      "endpoint": "functional_accessibility",
+      "frame_n": 1204,
+      "observed_n": 953,
+      "pass_n": 695,
+      "unknown_n": 251,
+      "pass_rate": 0.7292759706190975
+    },
+    {
+      "unit": "Listed URL",
+      "endpoint": "functional_user_fetcher_sensitivity",
+      "frame_n": 1204,
+      "observed_n": 953,
+      "pass_n": 706,
+      "unknown_n": 251,
+      "pass_rate": 0.7408184679958028
+    },
+    {
+      "unit": "Program record",
+      "endpoint": "functional_accessibility",
+      "frame_n": 1374,
+      "observed_n": 1093,
+      "pass_n": 812,
+      "unknown_n": 281,
+      "pass_rate": 0.7429094236047575
+    },
+    {
+      "unit": "Program record",
+      "endpoint": "functional_user_fetcher_sensitivity",
+      "frame_n": 1374,
+      "observed_n": 1093,
+      "pass_n": 823,
+      "unknown_n": 281,
+      "pass_rate": 0.7529734675205856
+    }
+  ],
+  "correlations": [
+    {
+      "x": "strict_composite",
+      "y": "lh_accessibility",
+      "n": 615,
+      "clusters": 379,
+      "rho": 0.10139750384587846,
+      "ci_low": 0.007585186612428207,
+      "ci_high": 0.19350736130959253
+    },
+    {
+      "x": "strict_composite",
+      "y": "lh_agentic",
+      "n": 615,
+      "clusters": 379,
+      "rho": 0.03267538442446772,
+      "ci_low": -0.064094414443449,
+      "ci_high": 0.12580359502147387
+    },
+    {
+      "x": "strict_composite",
+      "y": "cf_content",
+      "n": 420,
+      "clusters": 283,
+      "rho": 0.5320197214406382,
+      "ci_low": 0.430340758633892,
+      "ci_high": 0.6173527392951508
+    },
+    {
+      "x": "coverage_qualified_composite",
+      "y": "lh_accessibility",
+      "n": 671,
+      "clusters": 405,
+      "rho": 0.11330542690008101,
+      "ci_low": 0.01441530687684766,
+      "ci_high": 0.20401010327078647
+    },
+    {
+      "x": "strict_composite",
+      "y": "no_protocol_manifest_composite",
+      "n": 623,
+      "clusters": 382,
+      "rho": 0.9466929564793791,
+      "ci_low": 0.9229275688418674,
+      "ci_high": 0.9655331707407838
+    },
+    {
+      "x": "strict_composite",
+      "y": "all_semantics_required_composite",
+      "n": 623,
+      "clusters": 382,
+      "rho": 0.9309395614340132,
+      "ci_low": 0.9034881370055413,
+      "ci_high": 0.9507453375819863
+    },
+    {
+      "x": "strict_composite",
+      "y": "same_navigation_composite",
+      "n": 623,
+      "clusters": 382,
+      "rho": 0.9977844459010561,
+      "ci_low": 0.9927097551247653,
+      "ci_high": 0.9999997330381121
+    }
+  ],
+  "sensitivities": [
+    {
+      "analysis": "strict_composite",
+      "n": 636,
+      "median": 52.04913977529098,
+      "q1": 47.06039432520079,
+      "q3": 56.642283068821534,
+      "mean": 52.17786449584909,
+      "mean_change_vs_strict": 0.0,
+      "max_absolute_change": 0.0
+    },
+    {
+      "analysis": "no_protocol_manifest_composite",
+      "n": 636,
+      "median": 56.797267465302134,
+      "q1": 50.486154294830065,
+      "q3": 60.40670174016199,
+      "mean": 55.87926751326629,
+      "mean_change_vs_strict": 3.7014030174172077,
+      "max_absolute_change": 9.929617299463274
+    },
+    {
+      "analysis": "all_semantics_required_composite",
+      "n": 636,
+      "median": 48.13483062860925,
+      "q1": 43.50471260540152,
+      "q3": 54.4189597385948,
+      "mean": 48.936705074794425,
+      "mean_change_vs_strict": -3.2411594210546535,
+      "max_absolute_change": 6.987499999999997
+    },
+    {
+      "analysis": "same_navigation_composite",
+      "n": 636,
+      "median": 52.06543000697538,
+      "q1": 47.06039432520079,
+      "q3": 56.70287304433569,
+      "mean": 52.19418013222636,
+      "mean_change_vs_strict": 0.01631563637727971,
+      "max_absolute_change": 9.274785801713584
+    },
+    {
+      "analysis": "llms_estimated_token_ceiling_8192",
+      "n": 636,
+      "median": 52.02081010052524,
+      "q1": 47.06039432520079,
+      "q3": 56.642283068821534,
+      "mean": 52.130694684528336,
+      "mean_change_vs_strict": -0.04716981132075472,
+      "max_absolute_change": 5.0
+    },
+    {
+      "analysis": "llms_estimated_token_ceiling_32768",
+      "n": 636,
+      "median": 52.04913977529098,
+      "q1": 47.06039432520079,
+      "q3": 56.642283068821534,
+      "mean": 52.17786449584909,
+      "mean_change_vs_strict": 0.0,
+      "max_absolute_change": 0.0
+    },
+    {
+      "analysis": "llms_estimated_token_ceiling_131072",
+      "n": 636,
+      "median": 52.04913977529098,
+      "q1": 47.0731793560231,
+      "q3": 56.642283068821534,
+      "mean": 52.22503430716984,
+      "mean_change_vs_strict": 0.04716981132075472,
+      "max_absolute_change": 5.0
+    }
+  ],
+  "model_inventory": [
+    {
+      "outcome": "strict_composite",
+      "model": "Clustered OLS",
+      "program_n": 567,
+      "clusters": 316,
+      "formula": "strict_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+      "status": "estimated",
+      "warnings": []
+    },
+    {
+      "outcome": "strict_composite",
+      "model": "MixedLM",
+      "program_n": 552,
+      "clusters": 306,
+      "formula": "strict_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+      "random_intercept_variance": 76.00252245083067,
+      "residual_variance": 6.853227018656418,
+      "converged": true,
+      "status": "estimated",
+      "warnings": []
+    },
+    {
+      "outcome": "coverage_qualified_composite",
+      "model": "Clustered OLS",
+      "program_n": 618,
+      "clusters": 338,
+      "formula": "coverage_qualified_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+      "status": "estimated",
+      "warnings": []
+    },
+    {
+      "outcome": "functional_accessibility",
+      "model": "Binomial GLM",
+      "program_n": 827,
+      "clusters": 471,
+      "formula": "functional_accessibility ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+      "status": "estimated",
+      "warnings": []
+    }
+  ],
+  "equal_domain_summary": [
+    {
+      "metric": "strict_composite",
+      "n": 382,
+      "median": 52.013364972265165,
+      "q1": 46.81552286170649,
+      "q3": 58.15042872348911,
+      "mean": 52.03139151733384
+    },
+    {
+      "metric": "coverage_qualified_composite",
+      "n": 409,
+      "median": 51.97768262223644,
+      "q1": 46.81596441415524,
+      "q3": 57.10501215206126,
+      "mean": 51.93275658071152
+    },
+    {
+      "metric": "functional_accessibility",
+      "n": 570,
+      "median": 1.0,
+      "q1": 0.0,
+      "q3": 1.0,
+      "mean": 0.7180335411816592
+    }
+  ],
+  "archetypes": [
+    {
+      "archetype": "Unclassified: incomplete or uncovered criteria",
+      "listed_url_n": 538
+    },
+    {
+      "archetype": "SEO-Solid, Agent-Passive",
+      "listed_url_n": 317
+    },
+    {
+      "archetype": "Access/policy-blocked (plan WAF-Walled)",
+      "listed_url_n": 113
+    },
+    {
+      "archetype": "Agent-Ready",
+      "listed_url_n": 99
+    },
+    {
+      "archetype": "JS-Opaque",
+      "listed_url_n": 78
+    },
+    {
+      "archetype": "Other observed HTTP failure",
+      "listed_url_n": 57
+    },
+    {
+      "archetype": "Unclassified: preceding criteria unknown",
+      "listed_url_n": 2
+    }
+  ],
+  "bounds": {
+    "mean_observed_points": 74.66777408637874,
+    "median_observed_points": 100.0,
+    "median_lower": 46.325,
+    "median_upper": 57.0
+  },
+  "bootstrap_repetitions": 2000,
+  "seed": 20261128,
+  "status": "Exploratory post-collection operationalization",
+  "measurement_sha256": "dac9a86bc071f06756f3f218a1e119753662000da1255b1fe20ce3429a9512fb",
+  "analysis_sha256": "b08c968f6c7db6ed1aa013fad9c728b1fd98b080dc015e731911afa2965e22cd"
+}

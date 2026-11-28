@@ -1,0 +1,41 @@
+[
+  {
+    "outcome": "strict_composite",
+    "model": "Clustered OLS",
+    "program_n": 567,
+    "clusters": 316,
+    "formula": "strict_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+    "status": "estimated",
+    "warnings": []
+  },
+  {
+    "outcome": "strict_composite",
+    "model": "MixedLM",
+    "program_n": 552,
+    "clusters": 306,
+    "formula": "strict_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+    "random_intercept_variance": 76.00252245083067,
+    "residual_variance": 6.853227018656418,
+    "converged": true,
+    "status": "estimated",
+    "warnings": []
+  },
+  {
+    "outcome": "coverage_qualified_composite",
+    "model": "Clustered OLS",
+    "program_n": 618,
+    "clusters": 338,
+    "formula": "coverage_qualified_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+    "status": "estimated",
+    "warnings": []
+  },
+  {
+    "outcome": "functional_accessibility",
+    "model": "Binomial GLM",
+    "program_n": 827,
+    "clusters": 471,
+    "formula": "functional_accessibility ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+    "status": "estimated",
+    "warnings": []
+  }
+]

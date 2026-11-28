@@ -45,3 +45,20 @@ summary results and review code are retained under `legacy/`.
 No patient-level clinical data were collected in this website audit. Listed
 addresses and institutional attributes remain source data, including malformed
 entries; failed/invalid targets remain in the denominator.
+
+
+## Completed recovery supplement
+
+The latest snapshot is in `results/2026-11-28-recovered/`; original results are
+preserved in `results/2026-11-28/`. `data/recovery/` contains measured features,
+all cell decisions, source hashes/timestamps, unresolved reasons, finite job
+schedules, protocols, post-collection amendments and collection manifests.
+Direct transport records are redacted to first-line errors and safe headers;
+raw HTML/DOM, cookies/session material and full vendor/worker reports remain
+local. Original-record SHA-256 hashes describe original bytes, not the
+redacted exported serialization. The repository manifest hashes exported bytes.
+
+No new Lighthouse/Cloudflare scans were submitted. Vendor scores remain frozen;
+only missing composite components received archive recovery or targeted direct
+checks. Statistical reproduction uses measured exports; reconstructing original
+measurements from raw responses requires the original archive tree.

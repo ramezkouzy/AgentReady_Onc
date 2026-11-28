@@ -1,0 +1,17 @@
+{
+  "retained_baseline_cells_verified": 11824,
+  "documented_corrections": 54,
+  "cell_ledger_rows": 18060,
+  "raw_input_hashes_verified": 19229,
+  "unchanged_core_extraction_values": 6256,
+  "intentional_temporal_extraction_corrections": 41,
+  "link_header_internal_agreement": {
+    "unique_paired_observations": 561,
+    "positive": 84,
+    "negative": 477,
+    "disagreements": 0,
+    "external_validation": false
+  },
+  "collection_complete": true,
+  "completed_lighthouse_or_cloudflare_scans_repeated": 0
+}

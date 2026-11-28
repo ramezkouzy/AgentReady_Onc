@@ -1,0 +1,117 @@
+[
+  {
+    "job_id": "sitemap-fb327aef0f64b1f0a3f7",
+    "kind": "sitemap",
+    "url": "https://www.mayoclinichealthsystem.org/sitemapmchs.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "p-220f9ede99355fd9",
+      "p-5d10acd7671aea0a",
+      "p-d4008b9c3f559635"
+    ],
+    "rate_keys": [
+      "https://www.mayoclinichealthsystem.org",
+      "mayoclinichealthsystem.org"
+    ]
+  },
+  {
+    "job_id": "sitemap-25ba94c14b8b761454ab",
+    "kind": "sitemap",
+    "url": "https://www.mayoclinic.org/care/sitemap.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "p-38dd5f148f449690",
+      "p-4b4e4e285fad0db3",
+      "p-f3ea0ebb136161b1"
+    ],
+    "rate_keys": [
+      "https://www.mayoclinic.org",
+      "mayoclinic.org"
+    ]
+  },
+  {
+    "job_id": "sitemap-775e93e1d33489b1b54a",
+    "kind": "sitemap",
+    "url": "https://www.mayoclinic.org/arabic_condition_consolidated_concepts.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "p-38dd5f148f449690",
+      "p-4b4e4e285fad0db3",
+      "p-f3ea0ebb136161b1"
+    ],
+    "rate_keys": [
+      "https://www.mayoclinic.org",
+      "mayoclinic.org"
+    ]
+  },
+  {
+    "job_id": "sitemap-a887cd3315a16dc4f00b",
+    "kind": "sitemap",
+    "url": "https://www.mayoclinic.org/arabic_organization_concepts.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "p-38dd5f148f449690",
+      "p-4b4e4e285fad0db3",
+      "p-f3ea0ebb136161b1"
+    ],
+    "rate_keys": [
+      "https://www.mayoclinic.org",
+      "mayoclinic.org"
+    ]
+  },
+  {
+    "job_id": "sitemap-599d0a83b7ff2e624689",
+    "kind": "sitemap",
+    "url": "https://www.mayoclinic.org/arabic_patient_consumer_faq.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "p-38dd5f148f449690",
+      "p-4b4e4e285fad0db3",
+      "p-f3ea0ebb136161b1"
+    ],
+    "rate_keys": [
+      "https://www.mayoclinic.org",
+      "mayoclinic.org"
+    ]
+  },
+  {
+    "job_id": "sitemap-45fd6d9bdca3ccb064e7",
+    "kind": "sitemap",
+    "url": "https://www.hopkinsmedicine.org/health-sitemap.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "p-4de0a9c4dd4420c4"
+    ],
+    "rate_keys": [
+      "hopkinsmedicine.org",
+      "https://www.hopkinsmedicine.org"
+    ]
+  },
+  {
+    "job_id": "sitemap-f5c3a16ababaadc925d5",
+    "kind": "sitemap",
+    "url": "https://www.dhgate.com/sitemapseo/newproduct_index.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "p-665c17b0393084e9"
+    ],
+    "rate_keys": [
+      "cujo.io",
+      "https://www.dhgate.com"
+    ]
+  }
+]
