@@ -1,0 +1,8 @@
+{
+  "name": "expanded-oncology-website-audit",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test tests/extract.test.mjs", "collect": "node collect.mjs --frame config/frame.json --protocol config/protocol.json --out runs/current"},
+  "dependencies": {"playwright-core": "1.62.1"}
+}

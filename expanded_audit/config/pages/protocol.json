@@ -1,0 +1,44 @@
+{
+  "version": "1.1.1",
+  "study_role": "Exploratory technical extension; no task discovery or agent task completion",
+  "unit": "One directed retrieval per exact distinct listed URL and client; paths, queries and fragments retained",
+  "chrome_executable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "concurrency": 8,
+  "http_timeout_ms": 18000,
+  "navigation_timeout_ms": 22000,
+  "operation_timeout_ms": 10000,
+  "render_wait_ms": 4000,
+  "between_client_delay_ms": 2000,
+  "max_html_bytes": 10485760,
+  "viewport": {
+    "width": 1350,
+    "height": 940
+  },
+  "clients": [
+    "isolated Playwright API HTTP GET",
+    "fresh Chromium JavaScript enabled"
+  ],
+  "identification": "Both clients append AgentReadyOncologyResearch/1.1.1 to the same Chromium User-Agent; no vendor bot impersonation",
+  "resource_policy": "No clicks, typing, form interactions or collector-issued POST. Allow automatic website-initiated requests, including normal browser challenge handling and read APIs using POST. Block streaming media and nonpublic/unsupported URLs. No accounts or saved browser state.",
+  "extraction": "Longest main/role=main/article region with >=25 tokens, otherwise body; exclude navigation/header/footer/aside/script/style/template/svg/canvas and hidden/aria-hidden text; DOM-only payload parsing also excludes inline display:none and visibility:hidden",
+  "coverage": "Multiset overlap of lowercase Unicode alphanumeric tokens in source versus rendered main text divided by rendered token count; unavailable below 50 rendered tokens; no ready/not-ready cutoff",
+  "link_names": "DOM name proxy: aria-labelledby, aria-label, textContent, descendant image alt, then title; not a full accessibility conformance test",
+  "structured_data": "JSON parseability and explicit schema.org contexts/types; not full schema.org validation or a factual-accuracy assessment",
+  "provenance": "Canonical and date presence/syntax only; no inference of content freshness or trustworthiness",
+  "failure_policy": "Archive status, exceptions and challenge signatures; suppress site-feature negatives on HTTP errors/challenge pages; unresolved results remain missing",
+  "comparability": "Raw HTTP versus browser comparisons differ in transport/cookies/timing; initial browser HTML versus rendered DOM compares the same browser navigation. No causal claim about all AI agents.",
+  "scope_exclusions": [
+    "appointment discovery",
+    "navigation depth to patient tasks",
+    "form submission",
+    "login",
+    "CAPTCHA bypass",
+    "clinical content accuracy",
+    "new composite index",
+    "link-following crawl beyond supplied URLs",
+    "automated replacement of stale listed URLs",
+    "assumption that each listed URL is a verified cancer-program landing page"
+  ],
+  "between_target_gap_ms": 2000,
+  "rate_policy": "Eight targets globally; serialize requested hostname and corrected mapped registrable domain; minimum two-second gap between targets and two seconds between clients"
+}

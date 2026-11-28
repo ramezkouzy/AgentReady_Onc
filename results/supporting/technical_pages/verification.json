@@ -1,0 +1,15 @@
+{
+  "verified_listed_targets": 1204,
+  "full_run_complete": true,
+  "verified_program_links": 1374,
+  "verified_origin_policy_rows": 690,
+  "verified_homepage_reference_rows": 690,
+  "path_and_query_preservation_checked": 1198,
+  "invalid_targets_retained_without_requests": 6,
+  "verified_compressed_archives": 6262,
+  "independently_recomputed_coverage_values": 2609,
+  "original_source_files_unchanged": true,
+  "homepage_reference_unchanged": true,
+  "measurement_levels_separated": true,
+  "verification_code_sha256": "d88d9dfafacf74d9e3940936463e14241fb2fc68fd9b56ecd579120b5e3a334b"
+}

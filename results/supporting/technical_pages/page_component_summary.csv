@@ -1,0 +1,25 @@
+stratum,measure,variable,n,denominator,percent
+All listed targets,Any schema.org markup,page.rendered_schema_any_format_present,652,928,70.25862068965517
+Listed path or query,Any schema.org markup,page.rendered_schema_any_format_present,215,282,76.24113475177305
+Listed root URL,Any schema.org markup,page.rendered_schema_any_format_present,437,646,67.6470588235294
+All listed targets,Medical entity in JSON-LD,page.rendered_medical_schema_object_count,331,928,35.668103448275865
+Listed path or query,Medical entity in JSON-LD,page.rendered_medical_schema_object_count,129,282,45.744680851063826
+Listed root URL,Medical entity in JSON-LD,page.rendered_medical_schema_object_count,202,646,31.269349845201237
+All listed targets,"Medical JSON-LD with name, telephone and address",page.rendered_medical_schema_name_telephone_address_count,172,928,18.53448275862069
+Listed path or query,"Medical JSON-LD with name, telephone and address",page.rendered_medical_schema_name_telephone_address_count,71,282,25.177304964539008
+Listed root URL,"Medical JSON-LD with name, telephone and address",page.rendered_medical_schema_name_telephone_address_count,101,646,15.634674922600619
+All listed targets,Invalid JSON-LD block,page.rendered_jsonld_invalid_count,18,928,1.9396551724137931
+Listed path or query,Invalid JSON-LD block,page.rendered_jsonld_invalid_count,6,282,2.127659574468085
+Listed root URL,Invalid JSON-LD block,page.rendered_jsonld_invalid_count,12,646,1.8575851393188854
+All listed targets,Syntactically valid canonical URL,page.rendered_canonical_valid_http_count,813,928,87.60775862068965
+Listed path or query,Syntactically valid canonical URL,page.rendered_canonical_valid_http_count,253,282,89.71631205673759
+Listed root URL,Syntactically valid canonical URL,page.rendered_canonical_valid_http_count,560,646,86.687306501548
+All listed targets,Parseable machine-readable date,page.rendered_machine_date_iso_count,166,928,17.887931034482758
+Listed path or query,Parseable machine-readable date,page.rendered_machine_date_iso_count,36,282,12.76595744680851
+Listed root URL,Parseable machine-readable date,page.rendered_machine_date_iso_count,130,646,20.123839009287927
+All listed targets,Unnamed visible HTTP link (DOM proxy),page.rendered_unnamed_http_anchor_count,162,928,17.45689655172414
+Listed path or query,Unnamed visible HTTP link (DOM proxy),page.rendered_unnamed_http_anchor_count,33,282,11.702127659574469
+Listed root URL,Unnamed visible HTTP link (DOM proxy),page.rendered_unnamed_http_anchor_count,129,646,19.96904024767802
+All listed targets,Generic visible HTTP link name,page.rendered_generic_named_http_anchor_count,421,928,45.366379310344826
+Listed path or query,Generic visible HTTP link name,page.rendered_generic_named_http_anchor_count,101,282,35.815602836879435
+Listed root URL,Generic visible HTTP link name,page.rendered_generic_named_http_anchor_count,320,646,49.53560371517028

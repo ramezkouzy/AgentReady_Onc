@@ -1,0 +1,15 @@
+outcome,model,analysis,candidate_program_n,complete_case_n,excluded_n,clusters,status,joint_tier_p
+lh_agentic,OLS,Adjusted,1287,820,467,481,estimated,0.92533952888009
+lh_agentic,OLS,Add beds and ownership,1287,820,467,481,estimated,0.9164213837235741
+lh_agentic,OLS,Current wave only,723,481,242,259,estimated,0.16025166964739004
+lh_agentic,OLS,Exclude identity review flags,1206,764,442,441,estimated,0.9101428779092938
+cf_content,OLS,Adjusted,1287,555,732,357,estimated,0.11729128137769282
+cf_content,OLS,Add beds and ownership,1287,555,732,357,estimated,0.10643566996492504
+cf_content,OLS,Current wave only,723,308,415,186,estimated,0.4560393601714584
+cf_content,OLS,Exclude identity review flags,1206,519,687,330,estimated,0.01782019390299418
+browser_measured,Binomial GLM,Adjusted,1287,1030,257,559,estimated,0.43993344159538317
+browser_measured,Binomial GLM,Add beds and ownership,1287,1030,257,559,estimated,0.5763597527486723
+browser_measured,Binomial GLM,Exclude identity review flags,1206,971,235,516,estimated,0.43397546662649
+http_content_proxy,Binomial GLM,Adjusted,1287,823,464,470,estimated,0.07240253158647925
+http_content_proxy,Binomial GLM,Add beds and ownership,1287,823,464,470,estimated,0.09453666596807037
+http_content_proxy,Binomial GLM,Exclude identity review flags,1206,780,426,440,estimated,0.14831097014307737

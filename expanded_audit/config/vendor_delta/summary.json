@@ -1,0 +1,27 @@
+{
+  "targets": 1204,
+  "match_rule": "Exact submitted URL after scheme/host case, default port and empty root-slash normalization; fragment removed; paths/queries retained; failures are reused, not automatically retried",
+  "tools": {
+    "cloudflare": {
+      "reuse_existing": 474,
+      "new_scan_required": 720,
+      "invalid_url": 6,
+      "reuse_original_project": 473,
+      "reuse_current_session": 1,
+      "new_nonroot_or_query_urls": 356,
+      "new_root_urls": 364,
+      "reuse_scheduled_url": 4
+    },
+    "lighthouse": {
+      "reuse_existing": 509,
+      "new_scan_required": 685,
+      "invalid_url": 6,
+      "reuse_original_project": 473,
+      "reuse_current_session": 36,
+      "new_nonroot_or_query_urls": 341,
+      "new_root_urls": 344,
+      "reuse_scheduled_url": 4
+    }
+  },
+  "within_cohort_reuse": "Four URL spellings share their equivalent normalized submitted URL in each delta run."
+}

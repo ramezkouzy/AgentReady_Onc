@@ -1,0 +1,126 @@
+{
+  "total_urls": 1204,
+  "complete_urls": 332,
+  "incomplete_urls": 872,
+  "missing_component_count_distribution": {
+    "0": 332,
+    "1": 157,
+    "2": 125,
+    "3": 61,
+    "4": 34,
+    "5": 56,
+    "6": 17,
+    "7": 29,
+    "8": 68,
+    "9": 37,
+    "10": 52,
+    "11": 5,
+    "12": 2,
+    "13": 6,
+    "14": 28,
+    "15": 195
+  },
+  "single_missing_component": {
+    "sitemap": 31,
+    "link_header": 9,
+    "llms_within_ceiling": 64,
+    "ssr_ratio": 12,
+    "protocol": 41
+  },
+  "incomplete_but_all_core_page_measurements_present": 437,
+  "missingness_reasons": {
+    "robots_present": {
+      "retained origin robots response/rules unavailable or unaligned": 429
+    },
+    "retrieval_allowed": {
+      "retained origin robots response/rules unavailable or unaligned": 429
+    },
+    "content_signal": {
+      "retained origin resource check incomplete, denied, timed out or unaligned": 391
+    },
+    "sitemap": {
+      "retained origin resource check incomplete, denied, timed out or unaligned": 514
+    },
+    "link_header": {
+      "parent Cloudflare report unusable; individual saved check may still be informative": 492,
+      "check fetch inconclusive or requests a different document": 117,
+      "Cloudflare and technical final documents do not align": 48
+    },
+    "markdown": {
+      "parent Cloudflare report unusable; individual saved check may still be informative": 492,
+      "Cloudflare and technical final documents do not align": 48,
+      "check fetch inconclusive or requests a different document": 28
+    },
+    "llms_within_ceiling": {
+      "status_403": 157,
+      "no_status_resolved_archive": 65,
+      "status_None": 42,
+      "no matching origin evidence": 211,
+      "status_200": 4
+    },
+    "protocol": {
+      "at least one protocol option unresolved; no positively detected option": 584
+    },
+    "ssr_ratio": {
+      "standalone HTTP HTML not measurable: http_error": 157,
+      "standalone HTTP HTML not measurable: network_error": 211,
+      "standalone HTTP HTML not measurable: non_html": 1,
+      "standalone HTTP and browser final documents differ": 18,
+      "suppressed by >=50 rendered-token quality screen": 31,
+      "browser not measurable: browser_error": 8,
+      "standalone HTTP HTML not measurable: invalid_url": 6,
+      "browser not measurable: extraction_error": 2,
+      "browser not measurable: http_error": 1
+    },
+    "html_efficiency": {
+      "standalone HTTP HTML not measurable: http_error": 157,
+      "standalone HTTP HTML not measurable: network_error": 211,
+      "standalone HTTP HTML not measurable: non_html": 1,
+      "standalone HTTP HTML not measurable: invalid_url": 6
+    },
+    "healthcare_jsonld": {
+      "browser-derived feature not measurable: http_error": 56,
+      "browser-derived feature not measurable: browser_error": 212,
+      "browser-derived feature not measurable: invalid_url": 6,
+      "browser-derived feature not measurable: extraction_error": 2
+    },
+    "semantic_controls": {
+      "browser-derived feature not measurable: http_error": 56,
+      "browser-derived feature not measurable: browser_error": 212,
+      "browser-derived feature not measurable: invalid_url": 6,
+      "browser-derived feature not measurable: extraction_error": 2
+    },
+    "canonical": {
+      "browser-derived feature not measurable: http_error": 56,
+      "browser-derived feature not measurable: browser_error": 212,
+      "browser-derived feature not measurable: invalid_url": 6,
+      "browser-derived feature not measurable: extraction_error": 2
+    },
+    "temporal": {
+      "browser-derived feature not measurable: http_error": 56,
+      "browser-derived feature not measurable: browser_error": 212,
+      "browser-derived feature not measurable: invalid_url": 6,
+      "browser-derived feature not measurable: extraction_error": 2
+    },
+    "access_http": {
+      "no usable standalone HTTP response": 211,
+      "invalid target": 6
+    }
+  },
+  "latest_archived_resource_candidate_counts": {
+    "link_header": 87,
+    "markdown": 95,
+    "protocol": 35,
+    "sitemap": 29,
+    "robots_present": 8,
+    "retrieval_allowed": 8,
+    "content_signal": 14,
+    "llms_within_ceiling": 7
+  },
+  "potentially_complete_after_archived_supplements": 380,
+  "newly_complete_archive_candidates": 48,
+  "cloudflare_archives_inspected": 1821,
+  "qualification": "Diagnostic candidates, not applied to published results. Supplemental source/time selection needs explicit documentation; endpoint definitions and current known results are not changed.",
+  "website_requests": 0,
+  "published_analysis_changed": false
+}

@@ -1,0 +1,439 @@
+{
+  "primary_technical_unit": {
+    "requested_homepage_origins": 752,
+    "nonroot_requested": 0,
+    "unique_requested_hosts": 752,
+    "unique_final_hosts_measured": 590,
+    "distinct_final_urls_measured": 604
+  },
+  "primary_first_attempt_outcomes": {
+    "measured": 613,
+    "error": 131,
+    "edge_blocked": 8
+  },
+  "lighthouse_errors": {
+    "CHROME_INTERSTITIAL_ERROR": 47,
+    "NO_FCP": 55,
+    "ERRORED_DOCUMENT_REQUEST": 8,
+    "INSECURE_DOCUMENT_REQUEST": 21
+  },
+  "robots_status": {
+    "ok": 500,
+    "notFound": 110,
+    "None": 50,
+    "serverError": 41,
+    "networkError": 51
+  },
+  "policy_groups": {
+    "user_fetchers": {
+      "bots": [
+        "chatgpt-user",
+        "claude-user",
+        "perplexity-user"
+      ],
+      "all_tool_disallowed": 103,
+      "parsed_rule_disallowed": 11,
+      "bot_specific_rule_disallowed": 7,
+      "failure_based_disallowed": 92,
+      "parsed_rules_or_not_found_denominator": 610,
+      "parsed_rules_denominator": 500
+    },
+    "ai_search": {
+      "bots": [
+        "oai-searchbot",
+        "claude-searchbot",
+        "perplexitybot"
+      ],
+      "all_tool_disallowed": 110,
+      "parsed_rule_disallowed": 18,
+      "bot_specific_rule_disallowed": 14,
+      "failure_based_disallowed": 92,
+      "parsed_rules_or_not_found_denominator": 610,
+      "parsed_rules_denominator": 500
+    },
+    "training_subset": {
+      "bots": [
+        "gptbot",
+        "claudebot",
+        "google-extended",
+        "ccbot"
+      ],
+      "all_tool_disallowed": 134,
+      "parsed_rule_disallowed": 42,
+      "bot_specific_rule_disallowed": 39,
+      "failure_based_disallowed": 92,
+      "parsed_rules_or_not_found_denominator": 610,
+      "parsed_rules_denominator": 500
+    }
+  },
+  "per_bot_parsed_rule_disallow": {
+    "gptbot": 37,
+    "claudebot": 34,
+    "google-extended": 30,
+    "ccbot": 23,
+    "chatgpt-user": 9,
+    "claude-user": 7,
+    "perplexity-user": 7,
+    "oai-searchbot": 5,
+    "claude-searchbot": 4,
+    "perplexitybot": 15
+  },
+  "tree_fail": {
+    "n": 352,
+    "denominator": 613,
+    "percent": 57.42251223491028
+  },
+  "tree_fail_among_a11y_90plus": {
+    "n": 181,
+    "denominator": 435,
+    "percent": 41.60919540229885
+  },
+  "two_component_score_only": {
+    "n": 500,
+    "denominator": 613,
+    "percent": 81.56606851549755
+  },
+  "agentic_perfect": {
+    "n": 164,
+    "denominator": 613,
+    "percent": 26.753670473083197
+  },
+  "perfect_scores_on_worker_flagged_pages": [
+    {
+      "id": "f-38431ccab93f",
+      "agentic": 1,
+      "status": 200,
+      "reason": [
+        "cf-mitigated=challenge"
+      ],
+      "interpretation": "Raw report shows hospital page content following transient challenge; worker flag does not establish persistent blocking."
+    },
+    {
+      "id": "f-4dc712f7de60",
+      "agentic": 1,
+      "status": 200,
+      "reason": [
+        "cf-mitigated=challenge"
+      ],
+      "interpretation": "Raw report shows hospital page content following transient challenge; worker flag does not establish persistent blocking."
+    },
+    {
+      "id": "f-79761ae5771a",
+      "agentic": 1,
+      "status": 200,
+      "reason": [
+        "cf-mitigated=challenge"
+      ],
+      "interpretation": "Raw report shows hospital page content following transient challenge; worker flag does not establish persistent blocking."
+    },
+    {
+      "id": "f-f0cfe08fe427",
+      "agentic": 1,
+      "status": 200,
+      "reason": [
+        "cf-mitigated=challenge"
+      ],
+      "interpretation": "Raw report shows hospital page content following transient challenge; worker flag does not establish persistent blocking."
+    }
+  ],
+  "cross_tool_rank_association": {
+    "n": 610,
+    "rho": 0.10768534874846752
+  },
+  "cross_tool_rank_association_cf_http200": {
+    "n": 549,
+    "rho": 0.10572378324383748
+  },
+  "cf_levels_http200": {
+    "1": 373,
+    "0": 180,
+    "2": 7
+  },
+  "final_host_dedup_sensitivity": {
+    "final_url": {
+      "n": 347,
+      "denominator": 604,
+      "percent": 57.450331125827816
+    },
+    "host": {
+      "n": 338,
+      "denominator": 590,
+      "percent": 57.28813559322034
+    }
+  },
+  "including_four_hospital_pages_after_transient_challenges": {
+    "measured_n": 617,
+    "tree_fail_n": 352,
+    "note": "Sensitivity only; requires formal adjudication of transient and persistent challenge definitions."
+  },
+  "tree_failure_descriptions": {
+    "Buttons must have discernible text": 42,
+    "Certain ARIA roles must be contained by particular parents": 31,
+    "Certain ARIA roles must contain particular children": 61,
+    "ARIA role should be appropriate for the element": 116,
+    "Documents must have <title> element to aid in navigation": 4,
+    "<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements": 1,
+    "Select element must have an accessible name": 18,
+    "Form elements must have labels": 14,
+    "Links must have discernible text": 151,
+    "Image buttons must have alternative text": 3,
+    "Elements must only use supported ARIA attributes": 54,
+    "Input buttons must have discernible text": 9,
+    "ARIA hidden element must not be focusable or contain focusable elements": 36,
+    "Elements must only use permitted ARIA attributes": 17,
+    "Elements marked as presentational should be consistently ignored": 13,
+    "ARIA attributes must conform to valid values": 21,
+    "Required ARIA attributes must be provided": 8,
+    "Elements should not have tabindex greater than zero": 14,
+    "ARIA attributes must be used as specified for the element's role": 1,
+    "ARIA attributes must conform to valid names": 3,
+    "ARIA dialog and alertdialog nodes should have an accessible name": 3,
+    "ARIA commands must have an accessible name": 10,
+    "<svg> elements with an img or image role must have alternative text": 2,
+    "ARIA input fields must have an accessible name": 13,
+    "ARIA roles used must conform to valid values": 2,
+    "ARIA toggle fields must have an accessible name": 2,
+    "autocomplete attribute must be used correctly": 1
+  },
+  "benchmark_2026_11_16": {
+    "robotsTxt": {
+      "oncology_all_752": {
+        "n": 489,
+        "denominator": 752,
+        "percent": 65.02659574468085
+      },
+      "oncology_output_present": {
+        "n": 489,
+        "denominator": 702,
+        "percent": 69.65811965811966
+      },
+      "oncology_http200": {
+        "n": 471,
+        "denominator": 560,
+        "percent": 84.10714285714286
+      },
+      "oncology_check_pass_or_fail": {
+        "n": 489,
+        "denominator": 651,
+        "percent": 75.11520737327189
+      },
+      "radar_health_fitness": {
+        "n": 3528,
+        "denominator": 3926,
+        "percent": 89.86245542536933
+      },
+      "radar_all": {
+        "n": 102165,
+        "denominator": 117800,
+        "percent": 86.72750424448218
+      }
+    },
+    "sitemap": {
+      "oncology_all_752": {
+        "n": 409,
+        "denominator": 752,
+        "percent": 54.388297872340424
+      },
+      "oncology_output_present": {
+        "n": 409,
+        "denominator": 702,
+        "percent": 58.26210826210826
+      },
+      "oncology_http200": {
+        "n": 397,
+        "denominator": 560,
+        "percent": 70.89285714285714
+      },
+      "oncology_check_pass_or_fail": {
+        "n": 409,
+        "denominator": 641,
+        "percent": 63.806552262090484
+      },
+      "radar_health_fitness": {
+        "n": 3134,
+        "denominator": 3926,
+        "percent": 79.82679572083545
+      },
+      "radar_all": {
+        "n": 85550,
+        "denominator": 117800,
+        "percent": 72.62308998302207
+      }
+    },
+    "markdownNegotiation": {
+      "oncology_all_752": {
+        "n": 32,
+        "denominator": 752,
+        "percent": 4.25531914893617
+      },
+      "oncology_output_present": {
+        "n": 32,
+        "denominator": 702,
+        "percent": 4.5584045584045585
+      },
+      "oncology_http200": {
+        "n": 32,
+        "denominator": 560,
+        "percent": 5.714285714285714
+      },
+      "oncology_check_pass_or_fail": {
+        "n": 32,
+        "denominator": 638,
+        "percent": 5.015673981191223
+      },
+      "radar_health_fitness": {
+        "n": 182,
+        "denominator": 3926,
+        "percent": 4.635761589403973
+      },
+      "radar_all": {
+        "n": 5408,
+        "denominator": 117800,
+        "percent": 4.590831918505942
+      }
+    },
+    "contentSignals": {
+      "oncology_all_752": {
+        "n": 15,
+        "denominator": 752,
+        "percent": 1.9946808510638299
+      },
+      "oncology_output_present": {
+        "n": 15,
+        "denominator": 702,
+        "percent": 2.1367521367521367
+      },
+      "oncology_http200": {
+        "n": 12,
+        "denominator": 560,
+        "percent": 2.142857142857143
+      },
+      "oncology_check_pass_or_fail": {
+        "n": 15,
+        "denominator": 702,
+        "percent": 2.1367521367521367
+      },
+      "radar_health_fitness": {
+        "n": 320,
+        "denominator": 3926,
+        "percent": 8.150789607743251
+      },
+      "radar_all": {
+        "n": 11021,
+        "denominator": 117800,
+        "percent": 9.355687606112054
+      }
+    },
+    "webMcp": {
+      "oncology_all_752": {
+        "n": 0,
+        "denominator": 752,
+        "percent": 0.0
+      },
+      "oncology_output_present": {
+        "n": 0,
+        "denominator": 702,
+        "percent": 0.0
+      },
+      "oncology_http200": {
+        "n": 0,
+        "denominator": 560,
+        "percent": 0.0
+      },
+      "oncology_check_pass_or_fail": {
+        "n": 0,
+        "denominator": 641,
+        "percent": 0.0
+      },
+      "radar_health_fitness": {
+        "n": 66,
+        "denominator": 3926,
+        "percent": 1.6811003565970453
+      },
+      "radar_all": {
+        "n": 1903,
+        "denominator": 117800,
+        "percent": 1.6154499151103565
+      }
+    },
+    "mcpServerCard": {
+      "oncology_all_752": {
+        "n": 0,
+        "denominator": 752,
+        "percent": 0.0
+      },
+      "oncology_output_present": {
+        "n": 0,
+        "denominator": 702,
+        "percent": 0.0
+      },
+      "oncology_http200": {
+        "n": 0,
+        "denominator": 560,
+        "percent": 0.0
+      },
+      "oncology_check_pass_or_fail": {
+        "n": 0,
+        "denominator": 641,
+        "percent": 0.0
+      },
+      "radar_health_fitness": {
+        "n": 16,
+        "denominator": 3926,
+        "percent": 0.40753948038716253
+      },
+      "radar_all": {
+        "n": 832,
+        "denominator": 117800,
+        "percent": 0.7062818336162988
+      }
+    },
+    "apiCatalog": {
+      "oncology_all_752": {
+        "n": 0,
+        "denominator": 752,
+        "percent": 0.0
+      },
+      "oncology_output_present": {
+        "n": 0,
+        "denominator": 702,
+        "percent": 0.0
+      },
+      "oncology_http200": {
+        "n": 0,
+        "denominator": 560,
+        "percent": 0.0
+      },
+      "oncology_check_pass_or_fail": {
+        "n": 0,
+        "denominator": 602,
+        "percent": 0.0
+      },
+      "radar_health_fitness": {
+        "n": 17,
+        "denominator": 3926,
+        "percent": 0.43301069791136015
+      },
+      "radar_all": {
+        "n": 1006,
+        "denominator": 117800,
+        "percent": 0.8539898132427843
+      }
+    }
+  },
+  "repeat_sample_primary_outcomes": {
+    "measured": 100
+  },
+  "cf_rechecked_robots_transitions": {
+    "notFound -> notFound": 76,
+    "ok -> ok": 14,
+    "None -> None": 49,
+    "serverError -> serverError": 34,
+    "networkError -> networkError": 40,
+    "networkError -> ok": 2,
+    "networkError -> notFound": 1,
+    "None -> ok": 1,
+    "notFound -> None": 1,
+    "networkError -> serverError": 1
+  }
+}

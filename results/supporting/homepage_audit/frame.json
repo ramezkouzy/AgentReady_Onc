@@ -1,0 +1,7725 @@
+[
+  {
+    "origin_id": "f-002ca2ac92f0",
+    "website": "https://www.upmc.com",
+    "site_id": "upmc.com",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic",
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-003feccba3fa",
+    "website": "https://www.capecodhealth.org",
+    "site_id": "capecodhealth.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-00568d0fe45c",
+    "website": "https://www.beaumont.org",
+    "site_id": "beaumont.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0071dff54a96",
+    "website": "https://healthcare.utah.edu",
+    "site_id": "utah.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0076ecafa073",
+    "website": "https://www.bellin.org",
+    "site_id": "bellin.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-007bb4a67d9b",
+    "website": "https://www.rochesterregional.org",
+    "site_id": "rochesterregional.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-02973f0d3550",
+    "website": "https://www.bayhealth.org",
+    "site_id": "bayhealth.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-02efd763e229",
+    "website": "https://signature-healthcare.org",
+    "site_id": "signature-healthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-033ea3cfc562",
+    "website": "https://www.opelousasgeneral.com",
+    "site_id": "opelousasgeneral.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-03c386373f73",
+    "website": "https://www.premierhealth.com",
+    "site_id": "premierhealth.com",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-03ce0eeb12c0",
+    "website": "https://www.milfordregional.com",
+    "site_id": "milfordregional.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-04149165d945",
+    "website": "https://www.ecommunity.com",
+    "site_id": "ecommunity.com",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-04b6e3cb9c75",
+    "website": "https://cmc-union.org",
+    "site_id": "cmc-union.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-04b8caf0e888",
+    "website": "https://www.nychealthandhospitals.org",
+    "site_id": "nychealthandhospitals.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-04ef3d544f7c",
+    "website": "https://www.bmchealthsystem.org",
+    "site_id": "bmchealthsystem.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-05670b663ebc",
+    "website": "https://www.mercyhealthsystem.org",
+    "site_id": "mercyhealthsystem.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-05aceac68ed2",
+    "website": "https://www.backushospital.org",
+    "site_id": "backushospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-05b939fcb5d8",
+    "website": "https://www.losrobleshospital.com",
+    "site_id": "losrobleshospital.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-05da6eeeb033",
+    "website": "https://www.novanthealth.org",
+    "site_id": "novanthealth.org",
+    "n_hospitals": 10,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0744c7d2c122",
+    "website": "https://www.communitymedical.org",
+    "site_id": "communitymedical.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-07b39ce511ac",
+    "website": "https://www.cchosp.com",
+    "site_id": "cchosp.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0849189dae81",
+    "website": "https://www.riversidecommunityhospital.com",
+    "site_id": "riversidecommunityhospital.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-096ecee0ddf0",
+    "website": "https://www.st-marys.org",
+    "site_id": "st-marys.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0983621f5aa3",
+    "website": "https://mainehealth.org",
+    "site_id": "mainehealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-09fdff2b3a53",
+    "website": "https://www.thefutureofhealthcare.org",
+    "site_id": "thefutureofhealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-0a27f0085a97",
+    "website": "https://memorialhermann.org",
+    "site_id": "memorialhermann.org",
+    "n_hospitals": 10,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0af5d4a51178",
+    "website": "https://kutopeka.com",
+    "site_id": "kutopeka.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0af636233d8e",
+    "website": "http://si.org",
+    "site_id": "si.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0b311de7129f",
+    "website": "https://www.mariaparham.com",
+    "site_id": "mariaparham.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0b6a937da211",
+    "website": "https://www.altru.org",
+    "site_id": "altru.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0b939d529db6",
+    "website": "https://www.tristarhealth.com",
+    "site_id": "tristarhealth.com",
+    "n_hospitals": 9,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0ba052c4c87f",
+    "website": "https://emhealth.org",
+    "site_id": "emhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0c46b473d2ad",
+    "website": "https://stcharleshealthcare.org",
+    "site_id": "stcharleshealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0d9ee3dcdfba",
+    "website": "https://www.moffitt.org",
+    "site_id": "moffitt.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0e7a9772cabf",
+    "website": "https://www.rwjbh.org",
+    "site_id": "rwjbh.org",
+    "n_hospitals": 9,
+    "tiers": [
+      "academic",
+      "large_community",
+      "nci",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0ed854ac21fb",
+    "website": "https://www.saintfrancis.com",
+    "site_id": "saintfrancis.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0f3535f57e0e",
+    "website": "https://www.rmhonline.com",
+    "site_id": "rmhonline.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-0f6b9b4985bc",
+    "website": "https://www.mayoclinic.org",
+    "site_id": "mayoclinic.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-0f965e9e9053",
+    "website": "https://bariatricsurgeryga.com",
+    "site_id": "bariatricsurgeryga.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-107073b5bede",
+    "website": "https://www.christushealth.org",
+    "site_id": "christushealth.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-10be21cbb1b1",
+    "website": "https://www.ucsf.edu",
+    "site_id": "ucsf.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-11283b16ae2b",
+    "website": "https://medcenterhealth.org",
+    "site_id": "medcenterhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-112a7a3070c1",
+    "website": "https://www.valleyhealthlink.com",
+    "site_id": "valleyhealthlink.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-11506eb0657c",
+    "website": "https://www.trinityhealthmichigan.org",
+    "site_id": "trinityhealthmichigan.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-119024ff6d07",
+    "website": "https://www.mercygeneral.org",
+    "site_id": "mercygeneral.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-11a065a9b18c",
+    "website": "https://www.uchealth.org",
+    "site_id": "uchealth.org",
+    "n_hospitals": 9,
+    "tiers": [
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1274b12d86fa",
+    "website": "https://uabstvincents.org",
+    "site_id": "uabstvincents.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-12a21a629007",
+    "website": "https://www.saintlukeskc.org",
+    "site_id": "saintlukeskc.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-12ca9864f011",
+    "website": "https://www.pchosp.org",
+    "site_id": "pchosp.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-134a3117ada3",
+    "website": "https://cancer.stonybrookmedicine.edu",
+    "site_id": "stonybrookmedicine.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-13d384740f8a",
+    "website": "https://www.hendricks.org",
+    "site_id": "hendricks.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1444357c82bf",
+    "website": "https://www.clevelandregional.org",
+    "site_id": "clevelandregional.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1482a8f3914c",
+    "website": "https://northernlighthealth.org",
+    "site_id": "northernlighthealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-14e1f48f668c",
+    "website": "https://www.mercycare.org",
+    "site_id": "mercycare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-14f9a69ab53d",
+    "website": "https://chesapeakeregional.com",
+    "site_id": "chesapeakeregional.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-14fc8cf83670",
+    "website": "https://www.zuckerbergsanfranciscogeneral.org",
+    "site_id": "zuckerbergsanfranciscogeneral.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-155851966ad5",
+    "website": "https://wwwhcafloridahealthcare.com",
+    "site_id": "wwwhcafloridahealthcare.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-169ed30c0a6f",
+    "website": "https://www.cuyunamed.org",
+    "site_id": "cuyunamed.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-16d177185441",
+    "website": "https://www.carenewengland.org",
+    "site_id": "carenewengland.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1755e7547408",
+    "website": "https://www.lakecumberlandhospital.com",
+    "site_id": "lakecumberlandhospital.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-17771a3566af",
+    "website": "https://www.centegra.org",
+    "site_id": "centegra.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-17da832a1c65",
+    "website": "https://health.utoledo.edu",
+    "site_id": "utoledo.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-17e31e1a51a4",
+    "website": "https://www.avera.org",
+    "site_id": "avera.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-18dd087b119c",
+    "website": "https://www.bronsonbattlecreek.com",
+    "site_id": "bronsonbattlecreek.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-18f86c845060",
+    "website": "https://www.womans.org",
+    "site_id": "womans.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-19addc6acbea",
+    "website": "https://health.ucsd.edu",
+    "site_id": "ucsd.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-19be131291d4",
+    "website": "https://www.murrayhospital.org",
+    "site_id": "murrayhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1a0c3244f1aa",
+    "website": "https://www.froedtertsouth.com",
+    "site_id": "froedtertsouth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1a10f53ac5db",
+    "website": "https://www.karmanos.org",
+    "site_id": "karmanos.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1b5245541e9b",
+    "website": "https://www.stclair.org",
+    "site_id": "stclair.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1b8bb2d9015d",
+    "website": "https://www.ecuhealth.org",
+    "site_id": "ecuhealth.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community",
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1ba3004fbe0b",
+    "website": "https://beverlyhospital.org",
+    "site_id": "beverlyhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1bd666974c92",
+    "website": "https://www.rapidesregional.com",
+    "site_id": "rapidesregional.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1bdfe06fd8b1",
+    "website": "https://www.baptistonline.org",
+    "site_id": "baptistonline.org",
+    "n_hospitals": 10,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1be92babeb9a",
+    "website": "https://bozemanhealth.org",
+    "site_id": "bozemanhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1d0763c33052",
+    "website": "https://www.goodsamsanjose.com",
+    "site_id": "goodsamsanjose.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1d7a4decba29",
+    "website": "https://www.atriumhealthfloydharbin.org",
+    "site_id": "atriumhealthfloydharbin.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1d8a134e6e60",
+    "website": "https://www.missionhealth.org",
+    "site_id": "missionhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1d9b6da45649",
+    "website": "https://www.hcavirginia.com",
+    "site_id": "hcavirginia.com",
+    "n_hospitals": 6,
+    "tiers": [
+      "academic",
+      "large_community",
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1e339e504df2",
+    "website": "https://www.bmc.org",
+    "site_id": "bmc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1e35b5573319",
+    "website": "https://www.frederickhealth.org",
+    "site_id": "frederickhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-1eff63a72897",
+    "website": "https://www.saintelizabethonline.com",
+    "site_id": "saintelizabethonline.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-20572d85f51d",
+    "website": "https://www.regionalonehealth.org",
+    "site_id": "regionalonehealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-20b1eee0c719",
+    "website": "https://www.healthonecares.com",
+    "site_id": "healthonecares.com",
+    "n_hospitals": 7,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-20be1f943519",
+    "website": "https://www.unionmemorial.org",
+    "site_id": "unionmemorial.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-20be8991bbaa",
+    "website": "https://www.mskcc.org",
+    "site_id": "mskcc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-20dd28aa4905",
+    "website": "https://www.nmhs.net",
+    "site_id": "nmhs.net",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2127d921c523",
+    "website": "https://www.logan.org",
+    "site_id": "logan.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-231082a2a63f",
+    "website": "https://www.berkshirehealthsystems.org",
+    "site_id": "berkshirehealthsystems.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-231210a50730",
+    "website": "https://www.hshs.org",
+    "site_id": "hshs.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2335862367d8",
+    "website": "https://www.ebaptisthealthcare.org",
+    "site_id": "ebaptisthealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2361d8d9d260",
+    "website": "https://hca.venturacounty.gov",
+    "site_id": "venturacounty.gov",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-23b2d94da8ed",
+    "website": "https://midstatemedical.org",
+    "site_id": "midstatemedical.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-23c2bffb012b",
+    "website": "https://www.utmedicalcenter.org",
+    "site_id": "utmedicalcenter.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-23eebda63f67",
+    "website": "https://www.nkchealth.org",
+    "site_id": "nkchealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-25ff03d6ffdd",
+    "website": "https://www.southcoast.org",
+    "site_id": "southcoast.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2614b2502a30",
+    "website": "https://hartfordhospital.org",
+    "site_id": "hartfordhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2639865eea08",
+    "website": "https://www.templehealth.org",
+    "site_id": "templehealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-26b49fc0a69b",
+    "website": "https://www.carle.org",
+    "site_id": "carle.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2713fa193226",
+    "website": "https://www.wakehealth.edu",
+    "site_id": "wakehealth.edu",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-275c3159b3ea",
+    "website": "https://www.kansashealthsystem.com",
+    "site_id": "kansashealthsystem.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-276b386d39e3",
+    "website": "https://www.arh.org",
+    "site_id": "arh.org",
+    "n_hospitals": 7,
+    "tiers": [
+      "large_community",
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-276d1ccda0c2",
+    "website": "https://www.vhchealth.org",
+    "site_id": "vhchealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-27ac5b8565f7",
+    "website": "https://www.bchdwv.org",
+    "site_id": "bchdwv.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-27baf98cd19c",
+    "website": "https://www.silvercross.org",
+    "site_id": "silvercross.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-28228e3be1a1",
+    "website": "https://www.med.navy.mil",
+    "site_id": "navy.mil",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-28a43e43f5cc",
+    "website": "https://www.wth.org",
+    "site_id": "wth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-28b34d9326d1",
+    "website": "https://www.bryanhealth.com",
+    "site_id": "bryanhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-28d2f2f98e60",
+    "website": "https://www.gradyhealth.org",
+    "site_id": "gradyhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-29143c7d1381",
+    "website": "https://www.multicare.org",
+    "site_id": "multicare.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-291633be0561",
+    "website": "https://www.aspirus.org",
+    "site_id": "aspirus.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2946816fa81e",
+    "website": "https://www.svmh.com",
+    "site_id": "svmh.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2a00efa261ab",
+    "website": "https://www.summahealth.org",
+    "site_id": "summahealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2a4179449e41",
+    "website": "https://baptisthealth.net",
+    "site_id": "baptisthealth.net",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2b57b1cedebc",
+    "website": "https://www.camc.org",
+    "site_id": "camc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2ba22e4ee935",
+    "website": "https://www.unchealthjohnston.org",
+    "site_id": "unchealthjohnston.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-2c5ff49e647e",
+    "website": "https://www.torrancememorial.org",
+    "site_id": "torrancememorial.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-2cba913f8443",
+    "website": "https://reidhealth.org",
+    "site_id": "reidhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2cce907c6a91",
+    "website": "https://www.nghs.com",
+    "site_id": "nghs.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2d07c063fa39",
+    "website": "https://www.onslow.org",
+    "site_id": "onslow.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2d6d948333cf",
+    "website": "https://www.ucihealth.org",
+    "site_id": "ucihealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2d833bcd6403",
+    "website": "https://www.nashunchealthcare.org",
+    "site_id": "nashunchealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-2df918cf76c5",
+    "website": "https://www.fredhutch.org",
+    "site_id": "fredhutch.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2e68ec93dd4b",
+    "website": "https://www.phs.org",
+    "site_id": "phs.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2ead9d532aca",
+    "website": "https://www.mountcarmelhealth.com",
+    "site_id": "mountcarmelhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2eb1bca70dc4",
+    "website": "https://www.goodsamaritanmc.com",
+    "site_id": "goodsamaritanmc.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-2efe69461c90",
+    "website": "https://locations.geisinger.org",
+    "site_id": "geisinger.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2f2cc9560d1d",
+    "website": "https://www.hcamidwest.com",
+    "site_id": "hcamidwest.com",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2f51c4ab82c1",
+    "website": "https://www.baptistjax.com",
+    "site_id": "baptistjax.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2f5ab63e0b9f",
+    "website": "https://www.cayugamed.org",
+    "site_id": "cayugamed.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2faf2a4232eb",
+    "website": "https://www.montgomerygeneral.com",
+    "site_id": "montgomerygeneral.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2fb3e9debbb1",
+    "website": "https://www.stormontvail.org",
+    "site_id": "stormontvail.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-2fba4ce04991",
+    "website": "https://www.meritushealth.com",
+    "site_id": "meritushealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-30992bd618d7",
+    "website": "https://www.msmc.com",
+    "site_id": "msmc.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-30c4ca9b19df",
+    "website": "https://www.thechristhospital.com",
+    "site_id": "thechristhospital.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-32b12bc6f597",
+    "website": "https://whidbeyhealth.org",
+    "site_id": "whidbeyhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-32cb6632b71e",
+    "website": "https://william-beaumont.tricare.mil",
+    "site_id": "tricare.mil",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-33c1c63b3026",
+    "website": "https://www.inspirahealthnetwork.org",
+    "site_id": "inspirahealthnetwork.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-33fa243c2f9a",
+    "website": "https://www.pennstatehealth.org",
+    "site_id": "pennstatehealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-3450ed368b99",
+    "website": "https://www.kernmedical.com",
+    "site_id": "kernmedical.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-345c80c953d3",
+    "website": "https://block.charter-prod.hosted.cujo.io",
+    "site_id": "cujo.io",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-34b1d162eb2a",
+    "website": "https://www.jupitermed.com",
+    "site_id": "jupitermed.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-352c2e1e57b1",
+    "website": "https://nortonhealthcare.com",
+    "site_id": "nortonhealthcare.com",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community",
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-36a2a1849893",
+    "website": "https://www.stlukes-stl.com",
+    "site_id": "stlukes-stl.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-36d7f8e73bad",
+    "website": "https://www.genesishcs.org",
+    "site_id": "genesishcs.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-3755757ddd61",
+    "website": "https://www.lifebridgehealth.org",
+    "site_id": "lifebridgehealth.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-380cf0d2d749",
+    "website": "https://nyulangone.org",
+    "site_id": "nyulangone.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-38431ccab93f",
+    "website": "https://www.lmhospital.org",
+    "site_id": "lmhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "edge_blocked",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-3861f2006f38",
+    "website": "https://marybird.org",
+    "site_id": "marybird.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-38b17d8cc967",
+    "website": "https://www.mercy.net",
+    "site_id": "mercy.net",
+    "n_hospitals": 7,
+    "tiers": [
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-391170242dbd",
+    "website": "https://www.highpointhealthsystem.com",
+    "site_id": "highpointhealthsystem.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-39ab5a980d03",
+    "website": "https://www.upstate.edu",
+    "site_id": "upstate.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-39b01d239357",
+    "website": "https://www.mymichigan.org",
+    "site_id": "mymichigan.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-39dfe92de7b0",
+    "website": "https://baycare.org",
+    "site_id": "baycare.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community",
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-3a52397de57e",
+    "website": "https://www.pihhealth.org",
+    "site_id": "pihhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-3a7802094081",
+    "website": "https://alomerehealth.com",
+    "site_id": "alomerehealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-3c4ca5712cb2",
+    "website": "https://www.slidellmemorial.org",
+    "site_id": "slidellmemorial.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-3ca50ff70c07",
+    "website": "https://www.salemregional.com",
+    "site_id": "salemregional.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-3dc651605c3d",
+    "website": "https://www.wellstar.org",
+    "site_id": "wellstar.org",
+    "n_hospitals": 7,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-3e5ebb7ec809",
+    "website": "https://www.baptistcancercenter.com",
+    "site_id": "baptistcancercenter.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-3ebf4d5f630d",
+    "website": "https://www.sttammany.health",
+    "site_id": "sttammany.health",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-3f0d313e0979",
+    "website": "https://www.sfmc.net",
+    "site_id": "sfmc.net",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-3f7897c8f424",
+    "website": "https://www.huntingtonhospital.com",
+    "site_id": "huntingtonhospital.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-3f8e2f939557",
+    "website": "https://www.mainegeneral.org",
+    "site_id": "mainegeneral.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-3fb480c27799",
+    "website": "https://www.houstonmethodist.org",
+    "site_id": "houstonmethodist.org",
+    "n_hospitals": 7,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-403fbbd04f69",
+    "website": "http://www.macneal.com",
+    "site_id": "macneal.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-40cb116b2bc8",
+    "website": "https://anmed.org",
+    "site_id": "anmed.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-40dda205c842",
+    "website": "https://lakeregional.com",
+    "site_id": "lakeregional.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4196e1c6c2c3",
+    "website": "https://www.methodisthealth.org",
+    "site_id": "methodisthealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-419a1f2e5be4",
+    "website": "https://www.cancercenter.com",
+    "site_id": "cancercenter.com",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4203788a7570",
+    "website": "https://www.pennmedicine.org",
+    "site_id": "pennmedicine.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-444ce839df7d",
+    "website": "https://www.gbmc.org",
+    "site_id": "gbmc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4483ab19a166",
+    "website": "https://www.northwell.edu",
+    "site_id": "northwell.edu",
+    "n_hospitals": 7,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-45f99a0e03cf",
+    "website": "https://www.barnesjewish.org",
+    "site_id": "barnesjewish.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4672fca0a272",
+    "website": "https://www.holy-cross.com",
+    "site_id": "holy-cross.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-46846fbfe719",
+    "website": "https://rmccares.org",
+    "site_id": "rmccares.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-470d3ff67920",
+    "website": "https://www.memorialcare.org",
+    "site_id": "memorialcare.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4716d9c19bc1",
+    "website": "https://www.atlanticare.org",
+    "site_id": "atlanticare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-477374ffb4ca",
+    "website": "https://carle.org",
+    "site_id": "carle.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4792fc25b210",
+    "website": "https://www.ssmhealth.com",
+    "site_id": "ssmhealth.com",
+    "n_hospitals": 8,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-485f304be62b",
+    "website": "https://www.wkhs.com",
+    "site_id": "wkhs.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-48e3595b0c54",
+    "website": "https://www.lsuhospitals.org",
+    "site_id": "lsuhospitals.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-48f3e1de355d",
+    "website": "https://www.mercycares.com",
+    "site_id": "mercycares.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-49309eb519d1",
+    "website": "https://www.doylestownhealth.org",
+    "site_id": "doylestownhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-49870797c2f9",
+    "website": "https://iuhealth.org",
+    "site_id": "iuhealth.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community",
+      "nci",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4abceca04a7b",
+    "website": "https://www.medicalcityhealthcare.com",
+    "site_id": "medicalcityhealthcare.com",
+    "n_hospitals": 4,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4ad3d25301b7",
+    "website": "https://www.northbay.org",
+    "site_id": "northbay.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4aeefdee5eb6",
+    "website": "https://www.sjchs.org",
+    "site_id": "sjchs.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4b6bc06cffbd",
+    "website": "https://www.northwesternmedicalcenter.org",
+    "site_id": "northwesternmedicalcenter.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4b6c03760e69",
+    "website": "https://lluh.org",
+    "site_id": "lluh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4c2a11c3b485",
+    "website": "https://www.uhnj.org",
+    "site_id": "uhnj.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4c4e49dddf6f",
+    "website": "https://www.essentiahealth.org",
+    "site_id": "essentiahealth.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4c886d507395",
+    "website": "https://www.nebraskamed.com",
+    "site_id": "nebraskamed.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4c8d1d4852d8",
+    "website": "https://www.chartercare.org",
+    "site_id": "chartercare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4d3a6ef740b6",
+    "website": "https://www.vumc.org",
+    "site_id": "vumc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4dc03a58c91f",
+    "website": "https://vitruvianhealth.com",
+    "site_id": "vitruvianhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4dc712f7de60",
+    "website": "https://greenwichhospital.org",
+    "site_id": "greenwichhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "edge_blocked",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-4dec2b5b786c",
+    "website": "https://www.allinahealth.org",
+    "site_id": "allinahealth.org",
+    "n_hospitals": 9,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4e65386ad562",
+    "website": "https://www.unitypoint.org",
+    "site_id": "unitypoint.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4e6c7093e9d4",
+    "website": "https://www.uofmhealthsparrow.org",
+    "site_id": "uofmhealthsparrow.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4ec9098b3088",
+    "website": "https://dhrhealth.com",
+    "site_id": "dhrhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4f112ba1bb13",
+    "website": "https://www.bergerhealth.com",
+    "site_id": "bergerhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4f65d61abe74",
+    "website": "https://www.manchestermemorialhospital.org",
+    "site_id": "manchestermemorialhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4f793ed37e83",
+    "website": "https://www.ufhealthjax.org",
+    "site_id": "ufhealthjax.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4f9909046249",
+    "website": "https://www.ohsu.edu",
+    "site_id": "ohsu.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-4fd2b91a9ad8",
+    "website": "https://www.gundersenhealth.org",
+    "site_id": "gundersenhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-501e7be93190",
+    "website": "https://www.skagitvalleyhospital.org",
+    "site_id": "skagitvalleyhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-5168f81c3c99",
+    "website": "https://wvumedicine.org",
+    "site_id": "wvumedicine.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-51907e2b63b1",
+    "website": "https://www.uwhealth.org",
+    "site_id": "uwhealth.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-51ce7d4a2ffa",
+    "website": "https://bidneedham.org",
+    "site_id": "bidneedham.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-51deb2630ab3",
+    "website": "https://www.bch.org",
+    "site_id": "bch.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-51fc7a01df75",
+    "website": "https://www.concordhospital.org",
+    "site_id": "concordhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-5202d2a287c8",
+    "website": "https://healthcare.ascension.org",
+    "site_id": "ascension.org",
+    "n_hospitals": 22,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-524a0fff5bd0",
+    "website": "https://lancastergeneralhealth.org",
+    "site_id": "lancastergeneralhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-529ea159946a",
+    "website": "https://pbmc.northwell.edu",
+    "site_id": "northwell.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-52cb02ae93b3",
+    "website": "https://www.union.health",
+    "site_id": "union.health",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-52e3ce0896c8",
+    "website": "https://www.nemours.org",
+    "site_id": "nemours.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "descriptive"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-531bb05947ac",
+    "website": "https://www.wmchealth.org",
+    "site_id": "wmchealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-53b768bab3c7",
+    "website": "https://www.lvhn.org",
+    "site_id": "lvhn.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-548a5aab8155",
+    "website": "https://uoflhealth.org",
+    "site_id": "uoflhealth.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-54af89c9b94e",
+    "website": "https://www.aurorahealthcare.org",
+    "site_id": "aurorahealthcare.org",
+    "n_hospitals": 17,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-54fdab7eda5d",
+    "website": "https://www.sih.net",
+    "site_id": "sih.net",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5512913f0501",
+    "website": "https://www.umcelpaso.org",
+    "site_id": "umcelpaso.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5526e90db90a",
+    "website": "https://www.firelands.com",
+    "site_id": "firelands.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-55f2f5e8c8ff",
+    "website": "https://www.waynehealthcare.org",
+    "site_id": "waynehealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-56944d310747",
+    "website": "https://www.cancer.northwestern.edu",
+    "site_id": "northwestern.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-56a1aa098811",
+    "website": "https://www.saintalphonsus.org",
+    "site_id": "saintalphonsus.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-56aff747d684",
+    "website": "https://www.ouhealth.com",
+    "site_id": "ouhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-580dc522c8c7",
+    "website": "https://stlukesonline.org",
+    "site_id": "stlukesonline.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5824a0fcf118",
+    "website": "https://www.fmchealth.org",
+    "site_id": "fmchealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-58ef1df99198",
+    "website": "https://www.unchealthappalachian.org",
+    "site_id": "unchealthappalachian.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-5915517e7c10",
+    "website": "https://www.stdavids.com",
+    "site_id": "stdavids.com",
+    "n_hospitals": 5,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5943aaad3708",
+    "website": "https://www.ruhealth.org",
+    "site_id": "ruhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-59498fd5f692",
+    "website": "https://www.dchsystem.com",
+    "site_id": "dchsystem.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-596a242c7e19",
+    "website": "https://www.centerpointhealth.com",
+    "site_id": "centerpointhealth.com",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-59f178bea29c",
+    "website": "https://www.bannerhealth.com",
+    "site_id": "bannerhealth.com",
+    "n_hospitals": 5,
+    "tiers": [
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-59f8bf8d90cd",
+    "website": "https://wvuniversityhealthcare.com",
+    "site_id": "wvuniversityhealthcare.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5a23d291e4da",
+    "website": "https://www.metrohealth.org",
+    "site_id": "metrohealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5a5b1e04e985",
+    "website": "https://cancer.northwell.edu",
+    "site_id": "northwell.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5b0161f5256f",
+    "website": "https://wexnermedical.osu.edu",
+    "site_id": "osu.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5b029a33679a",
+    "website": "https://www.cityofhope.org",
+    "site_id": "cityofhope.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-5b1e61dbaed7",
+    "website": "https://www.albanymed.org",
+    "site_id": "albanymed.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5b60fa459c00",
+    "website": "https://www.meadowviewregional.com",
+    "site_id": "meadowviewregional.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5b8edc3fccf7",
+    "website": "https://www.amc.edu",
+    "site_id": "amc.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5b9c362e1a8c",
+    "website": "https://www.nyackhospital.org",
+    "site_id": "nyackhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5c79c82e3c62",
+    "website": "https://lexhealth.com",
+    "site_id": "lexhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5d10acd7671a",
+    "website": "https://www.mayoclinichealthsystem.org",
+    "site_id": "mayoclinichealthsystem.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-5d21efcb29db",
+    "website": "https://www.shannonhealth.com",
+    "site_id": "shannonhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5d7bd95e9c27",
+    "website": "https://www.englewoodhealth.org",
+    "site_id": "englewoodhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5daf74fef568",
+    "website": "https://hcahealthcare.com",
+    "site_id": "hcahealthcare.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5db5cc20e479",
+    "website": "https://stvincents.org",
+    "site_id": "stvincents.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5dba4f8db77e",
+    "website": "https://www.nycbariatrics.com",
+    "site_id": "nycbariatrics.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5e1e9cf48b1e",
+    "website": "https://www.crmcny.org",
+    "site_id": "crmcny.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5e591427c580",
+    "website": "https://www.baptistfirst.org",
+    "site_id": "baptistfirst.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5ee5a560797e",
+    "website": "https://www.limamemorial.org",
+    "site_id": "limamemorial.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-5fe6245d8b2e",
+    "website": "https://www.inova.org",
+    "site_id": "inova.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6051bec168de",
+    "website": "https://samhealth.org",
+    "site_id": "samhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-60680e3be72c",
+    "website": "https://www.marywashingtonhealthcare.com",
+    "site_id": "marywashingtonhealthcare.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-60e2b39a7a0f",
+    "website": "https://www.osfhealthcare.org",
+    "site_id": "osfhealthcare.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6102f4730771",
+    "website": "https://www.sinaichicago.org",
+    "site_id": "sinaichicago.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-619f30c27474",
+    "website": "https://sandiego.tricare.mil",
+    "site_id": "tricare.mil",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-62234a980d58",
+    "website": "https://www.range.fairview.org",
+    "site_id": "fairview.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-622e79caec80",
+    "website": "https://www.marshallmedical.org",
+    "site_id": "marshallmedical.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6324e18db4c7",
+    "website": "https://www.hcahoustonhealthcare.com",
+    "site_id": "hcahoustonhealthcare.com",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-63326318dc6d",
+    "website": "https://www.mercy.com",
+    "site_id": "mercy.com",
+    "n_hospitals": 12,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-635b182343fc",
+    "website": "https://www.thibodaux.com",
+    "site_id": "thibodaux.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6366ee67a276",
+    "website": "https://ukhealthcare.uky.edu",
+    "site_id": "uky.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-638b85e832d4",
+    "website": "https://www.medstarhealth.org",
+    "site_id": "medstarhealth.org",
+    "n_hospitals": 8,
+    "tiers": [
+      "academic",
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-63c77992c006",
+    "website": "https://www.garnethealth.org",
+    "site_id": "garnethealth.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-64634a1e225a",
+    "website": "https://christianacare.org",
+    "site_id": "christianacare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-65c3a342894c",
+    "website": "https://walterreed.tricare.mil",
+    "site_id": "tricare.mil",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-664177af1420",
+    "website": "https://tridenthealthsystem.com",
+    "site_id": "tridenthealthsystem.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-66a06bf6e677",
+    "website": "https://www.umms.org",
+    "site_id": "umms.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-66b17b873e6b",
+    "website": "https://bidmc.org",
+    "site_id": "bidmc.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-677b2ee7d7bf",
+    "website": "https://www.sbbca.org",
+    "site_id": "sbbca.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-683293010bbb",
+    "website": "https://www.carilionclinic.org",
+    "site_id": "carilionclinic.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-695efa5b724e",
+    "website": "https://www.thocc.org",
+    "site_id": "thocc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6a0fc4c2188b",
+    "website": "https://hopkinsmedicine.org",
+    "site_id": "hopkinsmedicine.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6a2968ced435",
+    "website": "https://www.cantonmercy.com",
+    "site_id": "cantonmercy.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6a5eddfa4402",
+    "website": "https://www.intermountainhealth.org",
+    "site_id": "intermountainhealth.org",
+    "n_hospitals": 11,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6a85d0e7d0da",
+    "website": "https://www.tuftsmedicine.org",
+    "site_id": "tuftsmedicine.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6aaac98452f8",
+    "website": "https://reading.towerhealth.org",
+    "site_id": "towerhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-6b0822993f1b",
+    "website": "https://oconomowocmemorial.org",
+    "site_id": "oconomowocmemorial.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6bce79771bca",
+    "website": "https://www.utmbhealth.com",
+    "site_id": "utmbhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6bd0f0a31f58",
+    "website": "https://www.centracare.com",
+    "site_id": "centracare.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-6c18dc1ddc89",
+    "website": "https://www.overlakehospital.org",
+    "site_id": "overlakehospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6c32a1abe6b4",
+    "website": "https://www.azkrmc.com",
+    "site_id": "azkrmc.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6c8515352518",
+    "website": "https://www.chistalexiushealth.org",
+    "site_id": "chistalexiushealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6d0c370076f5",
+    "website": "http://stjosephscares.org",
+    "site_id": "stjosephscares.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-6d2ef40b7f35",
+    "website": "https://www.bcm.edu",
+    "site_id": "bcm.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-6fc674eb47bf",
+    "website": "https://www.spartanburgregional.com",
+    "site_id": "spartanburgregional.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7019f207d03e",
+    "website": "https://validate.perfdrive.com",
+    "site_id": "perfdrive.com",
+    "n_hospitals": 4,
+    "tiers": [
+      "academic",
+      "large_community",
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-70362db4e065",
+    "website": "https://www.harrishealth.org",
+    "site_id": "harrishealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-704fd8961eee",
+    "website": "https://www.flaglerhospital.org",
+    "site_id": "flaglerhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-706984d8c6f8",
+    "website": "https://www.uchicagomedicineadventhealth.org",
+    "site_id": "uchicagomedicineadventhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-71b4d6bd1f49",
+    "website": "https://www.tmh.org",
+    "site_id": "tmh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-71c25358eb47",
+    "website": "https://www.marymount.com",
+    "site_id": "marymount.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-723ab3ca19ae",
+    "website": "https://www.baptisthealthdeaconess.com",
+    "site_id": "baptisthealthdeaconess.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7282fcc1a1b4",
+    "website": "https://www.firsthealth.org",
+    "site_id": "firsthealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-7287f1b54ab1",
+    "website": "https://ketteringhealth.org",
+    "site_id": "ketteringhealth.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-731dfe5f5865",
+    "website": "https://www.vvh.org",
+    "site_id": "vvh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-736e96616dc2",
+    "website": "https://www.mgmc.org",
+    "site_id": "mgmc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-73a2d55971e0",
+    "website": "https://www.comhs.org",
+    "site_id": "comhs.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7446372d289d",
+    "website": "https://www.floridahospital.com",
+    "site_id": "floridahospital.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "edge_blocked",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7459136b303d",
+    "website": "https://www.faxtonstlukes.com",
+    "site_id": "faxtonstlukes.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-747ec2659505",
+    "website": "https://www.chisaintjosephhealthpartners.org",
+    "site_id": "chisaintjosephhealthpartners.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-748de8312a3c",
+    "website": "https://chihealthstfrancis.org",
+    "site_id": "chihealthstfrancis.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-74bd125e7bab",
+    "website": "https://mdmercy.com",
+    "site_id": "mdmercy.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-75068a2af1ea",
+    "website": "https://www.eastalabamahealth.org",
+    "site_id": "eastalabamahealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-75b028998642",
+    "website": "https://www.wellspan.org",
+    "site_id": "wellspan.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "missing",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-75e1901d21da",
+    "website": "https://www.sarh.org",
+    "site_id": "sarh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-76d2a71801c3",
+    "website": "https://findadoctor.spectrumhealth.org",
+    "site_id": "spectrumhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-76f902be2d48",
+    "website": "https://neabaptistclinic.org",
+    "site_id": "neabaptistclinic.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-77da49e3bd60",
+    "website": "https://usahealthsystem.com",
+    "site_id": "usahealthsystem.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-77dfb43db92d",
+    "website": "https://my.clevelandclinic.org",
+    "site_id": "clevelandclinic.org",
+    "n_hospitals": 10,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-77ebb0e07a09",
+    "website": "https://www.rsfh.com",
+    "site_id": "rsfh.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7852763f8155",
+    "website": "https://phelps.northwell.edu",
+    "site_id": "northwell.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-790eda317906",
+    "website": "https://hartfordhealthcare.org",
+    "site_id": "hartfordhealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-79761ae5771a",
+    "website": "https://www.bridgeporthospital.org",
+    "site_id": "bridgeporthospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "edge_blocked",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-79abdac1e43e",
+    "website": "https://www.hunterdonhealth.org",
+    "site_id": "hunterdonhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-79d6fda9e26e",
+    "website": "https://www.alaskaregional.com",
+    "site_id": "alaskaregional.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7a402dde7a49",
+    "website": "https://www.bassett.org",
+    "site_id": "bassett.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7c437133bffe",
+    "website": "https://www.mylrh.org",
+    "site_id": "mylrh.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7c49c12f2933",
+    "website": "https://www.faith.health",
+    "site_id": "faith.health",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-7c63cf86cd16",
+    "website": "https://www.arrowheadregional.org",
+    "site_id": "arrowheadregional.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7c999753de38",
+    "website": "https://www.iredellhealth.org",
+    "site_id": "iredellhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7cd588c703e8",
+    "website": "https://resurrectionmedicalcenter.com",
+    "site_id": "resurrectionmedicalcenter.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7d430ed7ae36",
+    "website": "https://www.queens.org",
+    "site_id": "queens.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7dcebcb28b16",
+    "website": "https://www.prohealthcare.org",
+    "site_id": "prohealthcare.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-7e7a41e683c5",
+    "website": "https://www.unm.edu",
+    "site_id": "unm.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7eaf6d86f117",
+    "website": "https://www.parkview.com",
+    "site_id": "parkview.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7ebffb919e9d",
+    "website": "https://winchesterhospital.org",
+    "site_id": "winchesterhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7f66a28d2bef",
+    "website": "https://www.sghs.org",
+    "site_id": "sghs.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7fb4e6935e76",
+    "website": "https://www.keepingyouwell.com",
+    "site_id": "keepingyouwell.com",
+    "n_hospitals": 2,
+    "tiers": [
+      "missing"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-7fe7796fe2a7",
+    "website": "https://www.slhn.org",
+    "site_id": "slhn.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-80159f75ef62",
+    "website": "https://www.wphospital.org",
+    "site_id": "wphospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-81f4d9583cc5",
+    "website": "https://www.jeffersonhealth.org",
+    "site_id": "jeffersonhealth.org",
+    "n_hospitals": 6,
+    "tiers": [
+      "academic",
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-823539ea5af0",
+    "website": "https://www.holycrosshealth.org",
+    "site_id": "holycrosshealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-82bf578b5a6e",
+    "website": "https://bsahs.org",
+    "site_id": "bsahs.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-82df7fbdc09d",
+    "website": "https://www.montefioreslc.org",
+    "site_id": "montefioreslc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-82e86c3d47d5",
+    "website": "https://www.baptisthealthsystem.com",
+    "site_id": "baptisthealthsystem.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-83047d417199",
+    "website": "https://www.rwhs.org",
+    "site_id": "rwhs.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-8390c9391548",
+    "website": "https://www.uofmhealth.org",
+    "site_id": "uofmhealth.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-841bec55e0d4",
+    "website": "https://www.uhs.net",
+    "site_id": "uhs.net",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-8493527d4522",
+    "website": "https://www.mountainstar.com",
+    "site_id": "mountainstar.com",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-84a83b87230a",
+    "website": "https://www.outerbankshealth.org",
+    "site_id": "outerbankshealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-84b90dbe9333",
+    "website": "https://www.kuakini.org",
+    "site_id": "kuakini.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-85949fb61095",
+    "website": "https://www.urmc.rochester.edu",
+    "site_id": "rochester.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-864853d723a0",
+    "website": "https://www.integrisok.com",
+    "site_id": "integrisok.com",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-865333f58f34",
+    "website": "https://www.blessinghealth.org",
+    "site_id": "blessinghealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-8655bf9af699",
+    "website": "https://www.ecmc.edu",
+    "site_id": "ecmc.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-86e3267375e0",
+    "website": "https://www.lmh.org",
+    "site_id": "lmh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-870f48bbc8c9",
+    "website": "https://uthealtheasttexas.com",
+    "site_id": "uthealtheasttexas.com",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-874e2662e6c3",
+    "website": "https://ufhealth.org",
+    "site_id": "ufhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-875bbeac448b",
+    "website": "https://www.stbernards.info",
+    "site_id": "stbernards.info",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-87f5bff38011",
+    "website": "https://www.hackensackmeridianhealth.org",
+    "site_id": "hackensackmeridianhealth.org",
+    "n_hospitals": 8,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-8823a7e94bac",
+    "website": "https://caromonthealth.org",
+    "site_id": "caromonthealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-8832388b3cb4",
+    "website": "https://www.baptisthealthpaducah.com",
+    "site_id": "baptisthealthpaducah.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-8849543a8b26",
+    "website": "https://www.adventisthealth.org",
+    "site_id": "adventisthealth.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-893a42625dbf",
+    "website": "https://www.cincinnatichildrens.org",
+    "site_id": "cincinnatichildrens.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "descriptive"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-89774283b84f",
+    "website": "https://www.emoryhealthcare.org",
+    "site_id": "emoryhealthcare.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "missing",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-89aaade004ca",
+    "website": "https://www.nyc.gov",
+    "site_id": "nyc.gov",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-8b373883c81e",
+    "website": "https://www.tanner.org",
+    "site_id": "tanner.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-8b83bfb5ab55",
+    "website": "https://www.calverthealthmedicine.org",
+    "site_id": "calverthealthmedicine.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-8bd828c4e84e",
+    "website": "https://www.centrahealth.com",
+    "site_id": "centrahealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-8c46b31cc483",
+    "website": "https://www.tgh.org",
+    "site_id": "tgh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-8d05f664452c",
+    "website": "https://fmolhs.org",
+    "site_id": "fmolhs.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-8e32c23bbc09",
+    "website": "https://www.olympicmedical.org",
+    "site_id": "olympicmedical.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-8f9969d7bb3d",
+    "website": "https://www.ochsner.org",
+    "site_id": "ochsner.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-8fed36273d48",
+    "website": "https://www.redlandshospital.org",
+    "site_id": "redlandshospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-90687eec6705",
+    "website": "https://www.cooperhealth.org",
+    "site_id": "cooperhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-90c3bdcd0c27",
+    "website": "https://www.fishertitus.org",
+    "site_id": "fishertitus.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-90c55eff8cbc",
+    "website": "https://goodsamaritanmc.com",
+    "site_id": "goodsamaritanmc.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-91147925c044",
+    "website": "https://www.pvhmc.org",
+    "site_id": "pvhmc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-915793b168ae",
+    "website": "https://health.ucdavis.edu",
+    "site_id": "ucdavis.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-916b6f227d08",
+    "website": "https://goshenhealth.com",
+    "site_id": "goshenhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-91a81327f183",
+    "website": "https://www.shawcancercenter.com",
+    "site_id": "shawcancercenter.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-91d250b7bfe7",
+    "website": "https://www.roswellpark.org",
+    "site_id": "roswellpark.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9252b36d5ecd",
+    "website": "https://www.confluencehealth.org",
+    "site_id": "confluencehealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9290c556184c",
+    "website": "https://www.beaconhealthsystem.org",
+    "site_id": "beaconhealthsystem.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-92cc332a08de",
+    "website": "https://www.leevercancercenter.org",
+    "site_id": "leevercancercenter.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-92e89360175f",
+    "website": "https://www.mhsystem.org",
+    "site_id": "mhsystem.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-92f3209eb872",
+    "website": "https://phoebehealth.com",
+    "site_id": "phoebehealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-93f45bd7bbc5",
+    "website": "https://www.universityhealth.com",
+    "site_id": "universityhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9408a4396a28",
+    "website": "https://www.ctrc.net",
+    "site_id": "ctrc.net",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-94638d34bca5",
+    "website": "https://www.coxhealth.com",
+    "site_id": "coxhealth.com",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9565730cd1d7",
+    "website": "https://www.harbor-uclatrauma.org",
+    "site_id": "harbor-uclatrauma.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-95a588963950",
+    "website": "https://bamc.tricare.mil",
+    "site_id": "tricare.mil",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-96169db137d0",
+    "website": "https://thedacare.org",
+    "site_id": "thedacare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-96a6b0cc7d8e",
+    "website": "https://dcmh.net",
+    "site_id": "dcmh.net",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-970444efeb96",
+    "website": "https://www.tidalhealth.org",
+    "site_id": "tidalhealth.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-975a62c3db87",
+    "website": "https://www.augustahealth.com",
+    "site_id": "augustahealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9849978ed92f",
+    "website": "https://www.botsfordsystem.org",
+    "site_id": "botsfordsystem.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-98902b8aeebd",
+    "website": "https://www.owensborohealth.org",
+    "site_id": "owensborohealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-98b458966e9b",
+    "website": "https://atriumhealth.org",
+    "site_id": "atriumhealth.org",
+    "n_hospitals": 7,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-98b6e3f4601a",
+    "website": "https://www.arnothealth.org",
+    "site_id": "arnothealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9929aad39709",
+    "website": "http://www.smchealthwise.com",
+    "site_id": "smchealthwise.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9931416dc35a",
+    "website": "https://www.elliothospital.org",
+    "site_id": "elliothospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-99b1b1c88a38",
+    "website": "https://www.desertregional.com",
+    "site_id": "desertregional.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-9a09c1f459e1",
+    "website": "https://www.fairview.org",
+    "site_id": "fairview.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9a15481391e7",
+    "website": "https://www.dana-farber.org",
+    "site_id": "dana-farber.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9ab5115be0f8",
+    "website": "https://www.atlantichealth.org",
+    "site_id": "atlantichealth.org",
+    "n_hospitals": 7,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9aba221ec7ba",
+    "website": "https://www.universityhealthkc.org",
+    "site_id": "universityhealthkc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9adce6cbd8e3",
+    "website": "https://www.uvahealth.com",
+    "site_id": "uvahealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9af4b6957ae0",
+    "website": "https://www.tjsamson.org",
+    "site_id": "tjsamson.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9bb9cc8d4618",
+    "website": "https://colquittregional.com",
+    "site_id": "colquittregional.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9bec5ed2b155",
+    "website": "https://www.shoremedicalcenter.org",
+    "site_id": "shoremedicalcenter.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9c30379c411e",
+    "website": "https://stjosephshealth.org",
+    "site_id": "stjosephshealth.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9c3a447f8b92",
+    "website": "https://www.princetonhcs.org",
+    "site_id": "princetonhcs.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9c3aa05534d7",
+    "website": "https://unclineberger.org",
+    "site_id": "unclineberger.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9c5bdc7e1263",
+    "website": "https://www.saintpetershcs.com",
+    "site_id": "saintpetershcs.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9c75ee06dc63",
+    "website": "https://www.stjude.org",
+    "site_id": "stjude.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "descriptive"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9c85de007bf5",
+    "website": "https://www.vcuhealth.org",
+    "site_id": "vcuhealth.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "nci",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9cec02ff0016",
+    "website": "https://www.piedmontcancerinstitute.com",
+    "site_id": "piedmontcancerinstitute.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9d6e38554566",
+    "website": "https://www.hcafloridahealthcare.com",
+    "site_id": "hcafloridahealthcare.com",
+    "n_hospitals": 17,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9d7d3b9ca294",
+    "website": "https://www.marshfieldclinic.org",
+    "site_id": "marshfieldclinic.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9e085b43b2d1",
+    "website": "https://swgeneral.com",
+    "site_id": "swgeneral.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9e0fea9d881b",
+    "website": "https://www.adena.org",
+    "site_id": "adena.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9eff6ba37c9f",
+    "website": "https://www.swedish.org",
+    "site_id": "swedish.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-9f78ed43e8fa",
+    "website": "https://www.stdom.com",
+    "site_id": "stdom.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a0802f03d4af",
+    "website": "https://www.holycrosshospital.org",
+    "site_id": "holycrosshospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "missing"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a0acff30c0ca",
+    "website": "https://eisenhowerhealth.org",
+    "site_id": "eisenhowerhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a0bb0c0064a1",
+    "website": "https://www.thevillagesregionalhospital.org",
+    "site_id": "thevillagesregionalhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "edge_blocked",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-a1acb8dc165c",
+    "website": "https://www.glendaleadventist.com",
+    "site_id": "glendaleadventist.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a1bef70aa97d",
+    "website": "https://www.riversideonline.com",
+    "site_id": "riversideonline.com",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a1e041074491",
+    "website": "https://www.mountsinai.org",
+    "site_id": "mountsinai.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a257362a8e27",
+    "website": "https://www.stfrancis-shakopee.com",
+    "site_id": "stfrancis-shakopee.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a2d1bba888da",
+    "website": "https://memorial.health",
+    "site_id": "memorial.health",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a353e05f29de",
+    "website": "https://bidplymouth.org",
+    "site_id": "bidplymouth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a3bd756e834a",
+    "website": "https://muschealth.org",
+    "site_id": "muschealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a3d976530f64",
+    "website": "https://www.commonspirit.org",
+    "site_id": "commonspirit.org",
+    "n_hospitals": 13,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a3f54b7462fb",
+    "website": "https://bonsecours.org",
+    "site_id": "bonsecours.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a483d8aa2dc4",
+    "website": "https://www.asante.org",
+    "site_id": "asante.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-a4e68ed6a15d",
+    "website": "https://www.jdch.com",
+    "site_id": "jdch.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a52bbb3af185",
+    "website": "https://www.deaconess.com",
+    "site_id": "deaconess.com",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a5336921d688",
+    "website": "http://www.dominicanhospital.org",
+    "site_id": "dominicanhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-a5502129f8b0",
+    "website": "https://www.hcahealthcare.com",
+    "site_id": "hcahealthcare.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a5aecaee1a30",
+    "website": "https://www.brownhealth.org",
+    "site_id": "brownhealth.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a6190d1bbb03",
+    "website": "https://www.uky.edu",
+    "site_id": "uky.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a7177c9f746e",
+    "website": "https://www.rexhealth.com",
+    "site_id": "rexhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-a75418664636",
+    "website": "https://www.salemhealth.org",
+    "site_id": "salemhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a8132c0e448f",
+    "website": "https://singingriverhealthsystem.com",
+    "site_id": "singingriverhealthsystem.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a833fed6b88b",
+    "website": "https://www.mymhp.org",
+    "site_id": "mymhp.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a8c57f120bb7",
+    "website": "https://www.cchealth.org",
+    "site_id": "cchealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-a9204f1caac8",
+    "website": "https://www.selfregional.org",
+    "site_id": "selfregional.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a94e118afe24",
+    "website": "https://unitedgeneral.org",
+    "site_id": "unitedgeneral.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a9912a48b7d3",
+    "website": "https://www.northfieldhospital.org",
+    "site_id": "northfieldhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-a9c224ed7d19",
+    "website": "https://www.monhealth.com",
+    "site_id": "monhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-aa0ebf2d2b2c",
+    "website": "https://www.mdanderson.org",
+    "site_id": "mdanderson.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-aab150e60693",
+    "website": "https://www.uchicagomedicine.org",
+    "site_id": "uchicagomedicine.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "nci",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ac2a2c5e6c17",
+    "website": "https://www.covenanthealth.com",
+    "site_id": "covenanthealth.com",
+    "n_hospitals": 6,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ac2a83add50e",
+    "website": "https://www.myforrest.org",
+    "site_id": "myforrest.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ac3399409ad5",
+    "website": "https://www.kch.org",
+    "site_id": "kch.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ac53d2e9f2ab",
+    "website": "https://atammc.tricare.mil",
+    "site_id": "tricare.mil",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-ac58887435a6",
+    "website": "https://www.riversidehealthcare.org",
+    "site_id": "riversidehealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-acfed98da876",
+    "website": "https://www.dartmouth-hitchcock.org",
+    "site_id": "dartmouth-hitchcock.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ad947772cd02",
+    "website": "https://www.mymarinhealth.org",
+    "site_id": "mymarinhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ae6596d0e0b5",
+    "website": "https://weillcornell.org",
+    "site_id": "weillcornell.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b00c41734a27",
+    "website": "https://umiamihealth.org",
+    "site_id": "umiamihealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b0126c4706f7",
+    "website": "https://utswmed.org",
+    "site_id": "utswmed.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b02b23b5faff",
+    "website": "https://madigan.tricare.mil",
+    "site_id": "tricare.mil",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-b088dc49d3fc",
+    "website": "https://corewellhealth.org",
+    "site_id": "corewellhealth.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b0eaa6323e96",
+    "website": "https://hospital.uillinois.edu",
+    "site_id": "uillinois.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b14bba36be50",
+    "website": "https://www.bonsecours.com",
+    "site_id": "bonsecours.com",
+    "n_hospitals": 5,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-b16c5f398713",
+    "website": "https://exeterhospital.org",
+    "site_id": "exeterhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b187df83f83d",
+    "website": "https://harrisonmemhosp.com",
+    "site_id": "harrisonmemhosp.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b1be6570a8d5",
+    "website": "https://www.nicklauschildrens.org",
+    "site_id": "nicklauschildrens.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "descriptive"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b1d738021662",
+    "website": "https://www.kentri.org",
+    "site_id": "kentri.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b1dcade864fb",
+    "website": "https://www.orlandohealthcancer.com",
+    "site_id": "orlandohealthcancer.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-b1f64d6e19b0",
+    "website": "https://www.challiance.org",
+    "site_id": "challiance.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b265d406b5df",
+    "website": "https://www.mountain.commonspirit.org",
+    "site_id": "commonspirit.org",
+    "n_hospitals": 8,
+    "tiers": [
+      "academic",
+      "large_community",
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b2d419acf2e7",
+    "website": "https://www.montagehealth.org",
+    "site_id": "montagehealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-b2e456383228",
+    "website": "https://www.mainlinehealth.org",
+    "site_id": "mainlinehealth.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b2e812c8c99b",
+    "website": "https://www.griffinhospitalbariatrics.com",
+    "site_id": "griffinhospitalbariatrics.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b40b918186fd",
+    "website": "https://uscnorriscancer.usc.edu",
+    "site_id": "usc.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b5699650d5f3",
+    "website": "https://www.billingsclinic.com",
+    "site_id": "billingsclinic.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-b5fda92795da",
+    "website": "https://www.powershealth.org",
+    "site_id": "powershealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b68bfc07d782",
+    "website": "https://www.summithealth.com",
+    "site_id": "summithealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b6a18f1bfd78",
+    "website": "https://www.stmgb.org",
+    "site_id": "stmgb.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b70529aecaa7",
+    "website": "https://www.balladhealth.org",
+    "site_id": "balladhealth.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b75d750b845b",
+    "website": "https://www.sjrmc.org",
+    "site_id": "sjrmc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b7edb47b706e",
+    "website": "https://www.hopkinsmedicine.org",
+    "site_id": "hopkinsmedicine.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b80771919a77",
+    "website": "https://www.uclahealth.org",
+    "site_id": "uclahealth.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-b8319d505b14",
+    "website": "https://ww16.ssmdepaul.com",
+    "site_id": "ssmdepaul.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-b96d3fa28e52",
+    "website": "https://www.tfhd.com",
+    "site_id": "tfhd.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-b9f76ee46591",
+    "website": "https://www.kh.org",
+    "site_id": "kh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-bb81e2e11f6d",
+    "website": "https://www.schneckmed.org",
+    "site_id": "schneckmed.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-bb926b45439e",
+    "website": "https://www.cookchildrens.org",
+    "site_id": "cookchildrens.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "descriptive"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-bbbf0cfcf6ad",
+    "website": "https://www.stjameshealthcare.org",
+    "site_id": "stjameshealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-bbec44baa79c",
+    "website": "https://www.endeavorhealth.org",
+    "site_id": "endeavorhealth.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-bc254df5faa7",
+    "website": "https://capitalmedicalgroup.com",
+    "site_id": "capitalmedicalgroup.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-bc26c0f1babb",
+    "website": "https://www.avmc.org",
+    "site_id": "avmc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-bd0536b23de0",
+    "website": "https://www.scvmed.org",
+    "site_id": "scvmed.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-bd1dc4b6e4df",
+    "website": "https://www.whitememorial.com",
+    "site_id": "whitememorial.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-bd9da380b38b",
+    "website": "https://llumcmurrieta.org",
+    "site_id": "llumcmurrieta.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-be14b02bc8f1",
+    "website": "https://www.st-claire.org",
+    "site_id": "st-claire.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-be4f604d3b57",
+    "website": "https://www.northside.com",
+    "site_id": "northside.com",
+    "n_hospitals": 6,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-be95193ddb40",
+    "website": "http://www.harringtonhospital.org",
+    "site_id": "harringtonhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-beb00e90c74f",
+    "website": "https://www.froedtert.com",
+    "site_id": "froedtert.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-bf92bf7a37e9",
+    "website": "https://prismahealth.org",
+    "site_id": "prismahealth.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c04284e6dc04",
+    "website": "https://www.sanfordhealth.org",
+    "site_id": "sanfordhealth.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c0c762fcac09",
+    "website": "https://www.cmhc.org",
+    "site_id": "cmhc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c0cef513227a",
+    "website": "https://www.healthpartners.com",
+    "site_id": "healthpartners.com",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c11f080aac9e",
+    "website": "https://www.foundationhealth.org",
+    "site_id": "foundationhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c161b2b74ed8",
+    "website": "https://www.enloe.org",
+    "site_id": "enloe.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-c23473cb4eb5",
+    "website": "https://www.matherhospital.org",
+    "site_id": "matherhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c2ee8d92f906",
+    "website": "https://www.uhcancercenter.org",
+    "site_id": "uhcancercenter.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c30339b7dd13",
+    "website": "https://www.snhhealth.org",
+    "site_id": "snhhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c308cfb8a787",
+    "website": "https://www.gordonhospital.com",
+    "site_id": "gordonhospital.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c31af30c8d78",
+    "website": "https://www.tamarackhealth.org",
+    "site_id": "tamarackhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c334584d049c",
+    "website": "https://mountnittany.org",
+    "site_id": "mountnittany.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c33a7bc0ce57",
+    "website": "https://www.trinityhealthma.org",
+    "site_id": "trinityhealthma.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c351c8a33068",
+    "website": "https://www.hannibalregional.org",
+    "site_id": "hannibalregional.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c35e694025b8",
+    "website": "https://www.vmfh.org",
+    "site_id": "vmfh.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "large_community",
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c3695a423b32",
+    "website": "https://wghealth.org",
+    "site_id": "wghealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c4ababb82f58",
+    "website": "https://www.carolinashospital.com",
+    "site_id": "carolinashospital.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c4d748422000",
+    "website": "https://www.nm.org",
+    "site_id": "nm.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c552c32cfa6e",
+    "website": "https://ajh.org",
+    "site_id": "ajh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c5c748ac28d7",
+    "website": "https://www.trinity-health.org",
+    "site_id": "trinity-health.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c63babf312c9",
+    "website": "https://www.mcleodhealth.org",
+    "site_id": "mcleodhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c67373f6962d",
+    "website": "https://maimo.org",
+    "site_id": "maimo.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c68366f01601",
+    "website": "https://www.capefearvalley.com",
+    "site_id": "capefearvalley.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c77452ba6108",
+    "website": "https://www.centralfloridahealth.org",
+    "site_id": "centralfloridahealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c7d820575b60",
+    "website": "https://www.parkridgehealth.com",
+    "site_id": "parkridgehealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c8e6b312411c",
+    "website": "https://health.uconn.edu",
+    "site_id": "uconn.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-c9378cc19cca",
+    "website": "https://bestcare.org",
+    "site_id": "bestcare.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ca1198f9babd",
+    "website": "https://www.irmc.org",
+    "site_id": "irmc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-caf0da6d5b71",
+    "website": "https://www.piedmont.org",
+    "site_id": "piedmont.org",
+    "n_hospitals": 7,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cb224ff1cbc2",
+    "website": "https://www.trinityhealthofne.org",
+    "site_id": "trinityhealthofne.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cb22b977fb4f",
+    "website": "https://www.foxchase.org",
+    "site_id": "foxchase.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ccd3ac9d8483",
+    "website": "https://columbiamemorial.org",
+    "site_id": "columbiamemorial.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cce7611dcbec",
+    "website": "https://www.umc.edu",
+    "site_id": "umc.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cd1754791c9c",
+    "website": "https://www.cedars-sinai.edu",
+    "site_id": "cedars-sinai.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cd7925e7ed12",
+    "website": "https://www.delraymedicalctr.com",
+    "site_id": "delraymedicalctr.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-cd993b11f027",
+    "website": "https://www.muhealth.org",
+    "site_id": "muhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cda14bed50df",
+    "website": "https://www.lmhealth.org",
+    "site_id": "lmhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cdaed33e86e6",
+    "website": "https://www.sharp.com",
+    "site_id": "sharp.com",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cdb94dcea616",
+    "website": "https://nortonchildrens.com",
+    "site_id": "nortonchildrens.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "descriptive"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ce7c8b3c27de",
+    "website": "https://www.umchealthsystem.com",
+    "site_id": "umchealthsystem.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cea9a0020713",
+    "website": "https://www.dmc-modesto.com",
+    "site_id": "dmc-modesto.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-cecc83afb0d5",
+    "website": "https://www.ummhealth.org",
+    "site_id": "ummhealth.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ced1f81711a3",
+    "website": "https://montefioreeinstein.org",
+    "site_id": "montefioreeinstein.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cedc9b5f63a5",
+    "website": "https://phelpshealth.org",
+    "site_id": "phelpshealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cee36480d288",
+    "website": "https://www.pardeehospital.org",
+    "site_id": "pardeehospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-cf51fef10bf9",
+    "website": "https://www.hcc.musc.edu",
+    "site_id": "musc.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cfde85ef064d",
+    "website": "https://www.uhcc.com",
+    "site_id": "uhcc.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cfe272f69a41",
+    "website": "https://stanfordhealthcare.org",
+    "site_id": "stanfordhealthcare.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-cfe4a29e0f1a",
+    "website": "https://www.ohiohealth.com",
+    "site_id": "ohiohealth.com",
+    "n_hospitals": 8,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d01874322f3b",
+    "website": "https://www.conwaymedicalcenter.com",
+    "site_id": "conwaymedicalcenter.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d03f138e3670",
+    "website": "https://www.gprmc.com",
+    "site_id": "gprmc.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d04c48761bcd",
+    "website": "https://www.covenanthealthcare.com",
+    "site_id": "covenanthealthcare.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d0f0c90c0845",
+    "website": "https://www.munsonhealthcare.org",
+    "site_id": "munsonhealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d13420fb2db9",
+    "website": "https://www.hawaiipacifichealth.org",
+    "site_id": "hawaiipacifichealth.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community",
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d21659735543",
+    "website": "https://www.crh.org",
+    "site_id": "crh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d22e3eb50cb5",
+    "website": "https://www.uab.edu",
+    "site_id": "uab.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d2d6678af8c7",
+    "website": "https://www.peacehealth.org",
+    "site_id": "peacehealth.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community",
+      "missing",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d2f2da20a1b1",
+    "website": "https://www.pchonline.org",
+    "site_id": "pchonline.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-d3348829e092",
+    "website": "https://nashvillegeneral.org",
+    "site_id": "nashvillegeneral.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d38e90d9d4e8",
+    "website": "https://healthy.kaiserpermanente.org",
+    "site_id": "kaiserpermanente.org",
+    "n_hospitals": 9,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d3b5129f6506",
+    "website": "https://www.sutterhealth.org",
+    "site_id": "sutterhealth.org",
+    "n_hospitals": 12,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d4111ccc25da",
+    "website": "https://www.doctors-hospital.net",
+    "site_id": "doctors-hospital.net",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d47f390f7664",
+    "website": "https://www.dukehealth.org",
+    "site_id": "dukehealth.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "missing",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d4e36d0a7d13",
+    "website": "https://www.hennepinhealthcare.org",
+    "site_id": "hennepinhealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-d4ee64934546",
+    "website": "https://www.wpahs.org",
+    "site_id": "wpahs.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d4f6165cb7a5",
+    "website": "https://nsuh.northwell.edu",
+    "site_id": "northwell.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d5416a0f49d3",
+    "website": "https://www.stamhealth.org",
+    "site_id": "stamhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d54f2a58f793",
+    "website": "https://www.legacyhealth.org",
+    "site_id": "legacyhealth.org",
+    "n_hospitals": 6,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d591014eca75",
+    "website": "https://www.erlanger.org",
+    "site_id": "erlanger.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d5c9f02dbd71",
+    "website": "https://www.browardhealth.org",
+    "site_id": "browardhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-d5f111e06d90",
+    "website": "https://www.unchealthsoutheastern.org",
+    "site_id": "unchealthsoutheastern.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-d5f5fd74e242",
+    "website": "https://www.adventhealth.com",
+    "site_id": "adventhealth.com",
+    "n_hospitals": 13,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-d5ffb0d63344",
+    "website": "https://www.cabellhuntington.org",
+    "site_id": "cabellhuntington.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d690706e974e",
+    "website": "https://www.midhosp.org",
+    "site_id": "midhosp.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d6bd463d9c4b",
+    "website": "https://www.leesburgregional.org",
+    "site_id": "leesburgregional.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d700630aa645",
+    "website": "https://www.lutheranhospital.com",
+    "site_id": "lutheranhospital.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d70419cb4424",
+    "website": "https://charlottehungerford.org",
+    "site_id": "charlottehungerford.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d73430731c35",
+    "website": "https://www.beebehealthcare.org",
+    "site_id": "beebehealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d7be0f091b5c",
+    "website": "https://www.capitalhealth.org",
+    "site_id": "capitalhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d7cf2ac1c23e",
+    "website": "https://www.loyolamedicine.org",
+    "site_id": "loyolamedicine.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d7d3470ecd1c",
+    "website": "https://www.holyokehealth.com",
+    "site_id": "holyokehealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-d949ed694705",
+    "website": "https://childrensdayton.org",
+    "site_id": "childrensdayton.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "descriptive"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-db0c3d3de2c4",
+    "website": "https://bayareahospital.org",
+    "site_id": "bayareahospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-db9a8aeaf948",
+    "website": "https://www.mymlc.com",
+    "site_id": "mymlc.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-dbbd03613943",
+    "website": "https://locations.avera.org",
+    "site_id": "avera.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-dc099abcad3f",
+    "website": "https://www.mgh.net",
+    "site_id": "mgh.net",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-dcc0a69b675c",
+    "website": "https://www.promedica.org",
+    "site_id": "promedica.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-dcf98e11c3d8",
+    "website": "https://www.hbmc.org",
+    "site_id": "hbmc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-dd73e9d83581",
+    "website": "http://www.mountainsidehosp.com",
+    "site_id": "mountainsidehosp.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ddb1113d5d3c",
+    "website": "https://www.bmhsc.org",
+    "site_id": "bmhsc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ddc2e9b83e48",
+    "website": "https://www.brgeneral.org",
+    "site_id": "brgeneral.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-de37b85c45ac",
+    "website": "https://www.bswhealth.com",
+    "site_id": "bswhealth.com",
+    "n_hospitals": 11,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-de985324e5ed",
+    "website": "https://www.touro.com",
+    "site_id": "touro.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-dee4d1b8b4aa",
+    "website": "https://www.bronsonhealth.com",
+    "site_id": "bronsonhealth.com",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-deea22c447f9",
+    "website": "https://ssuh.northwell.edu",
+    "site_id": "northwell.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-dfb52b685a65",
+    "website": "https://www.rush.edu",
+    "site_id": "rush.edu",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "missing"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-dfe011e01ab5",
+    "website": "https://www.rockcastleregional.org",
+    "site_id": "rockcastleregional.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e03769fca047",
+    "website": "https://www.umcno.org",
+    "site_id": "umcno.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e05b0823f249",
+    "website": "https://bvhealthsystem.org",
+    "site_id": "bvhealthsystem.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e0bb69729e9a",
+    "website": "https://www.mhealthfairview.org",
+    "site_id": "mhealthfairview.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community",
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e0ffbc1b834d",
+    "website": "https://uihc.org",
+    "site_id": "uihc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e14c6c7fbeb5",
+    "website": "https://www.chihealth.com",
+    "site_id": "chihealth.com",
+    "n_hospitals": 7,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e1bbc3676e20",
+    "website": "https://www.va.gov",
+    "site_id": "va.gov",
+    "n_hospitals": 32,
+    "tiers": [
+      "descriptive"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e2ad9073eea7",
+    "website": "https://www.valleymed.org",
+    "site_id": "valleymed.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e2e7d264dc17",
+    "website": "https://www.windhamhospital.org",
+    "site_id": "windhamhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e44241482f86",
+    "website": "https://www.usahealthsystem.com",
+    "site_id": "usahealthsystem.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e472b2e34aeb",
+    "website": "https://www.jpshealthnet.org",
+    "site_id": "jpshealthnet.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e477d5ea7cf9",
+    "website": "https://www.tennova.com",
+    "site_id": "tennova.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e4da29dea522",
+    "website": "https://www.sentara.com",
+    "site_id": "sentara.com",
+    "n_hospitals": 12,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e505eec31e20",
+    "website": "https://www.smh.com",
+    "site_id": "smh.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e59353ed5105",
+    "website": "https://www.mercyone.org",
+    "site_id": "mercyone.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e5e7a4636fe5",
+    "website": "https://www.lcmh.com",
+    "site_id": "lcmh.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e6230e4c66a7",
+    "website": "https://www.franciscanhealth.org",
+    "site_id": "franciscanhealth.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e64d528fde70",
+    "website": "https://www.beaumonthospitals.com",
+    "site_id": "beaumonthospitals.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e6c850e17bca",
+    "website": "https://www.trihealth.com",
+    "site_id": "trihealth.com",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e6f41407406b",
+    "website": "https://www.tidelandshealth.org",
+    "site_id": "tidelandshealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-e74a6799570d",
+    "website": "https://www.aahs.org",
+    "site_id": "aahs.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e781e1cfe087",
+    "website": "https://www.wesleymc.com",
+    "site_id": "wesleymc.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e78f55664e4c",
+    "website": "https://www.advocatehealth.com",
+    "site_id": "advocatehealth.com",
+    "n_hospitals": 11,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e79952d74335",
+    "website": "https://www.nyp.org",
+    "site_id": "nyp.org",
+    "n_hospitals": 5,
+    "tiers": [
+      "academic",
+      "nci",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e81e6add4e40",
+    "website": "https://www.stmh.org",
+    "site_id": "stmh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e87ab45b32d6",
+    "website": "https://www.johnmuirhealth.com",
+    "site_id": "johnmuirhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-e8b5efec95e1",
+    "website": "https://www.massgeneralbrigham.org",
+    "site_id": "massgeneralbrigham.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ea3e6ad12f02",
+    "website": "https://www.virtua.org",
+    "site_id": "virtua.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ead07c9a95e7",
+    "website": "https://www.sahealth.com",
+    "site_id": "sahealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-eafe2b2356a4",
+    "website": "https://www.coffeeregional.org",
+    "site_id": "coffeeregional.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-eb20b87f1d31",
+    "website": "https://www.nanticoke.org",
+    "site_id": "nanticoke.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "missing"
+    ],
+    "original_lh_outcome": "edge_blocked",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-eb64328917b0",
+    "website": "https://wearememorial.com",
+    "site_id": "wearememorial.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ec827780a5aa",
+    "website": "https://www.lcmchealth.org",
+    "site_id": "lcmchealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ec8f64bbdf79",
+    "website": "https://www.druid-project.eu",
+    "site_id": "druid-project.eu",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ecfc7eed8ebc",
+    "website": "https://www.mmclc.org",
+    "site_id": "mmclc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ed7803ae6d9d",
+    "website": "https://www.lahey.org",
+    "site_id": "lahey.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-eda76c7bf6ba",
+    "website": "https://www.sunrisehealthinfo.com",
+    "site_id": "sunrisehealthinfo.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-edb604fe6162",
+    "website": "https://www.holyname.org",
+    "site_id": "holyname.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ee3221925884",
+    "website": "https://www.mmhealth.org",
+    "site_id": "mmhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ee51b4378011",
+    "website": "https://www.providence.org",
+    "site_id": "providence.org",
+    "n_hospitals": 21,
+    "tiers": [
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f018b6f7d86c",
+    "website": "https://www.holzer.org",
+    "site_id": "holzer.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-f0438aa7d04f",
+    "website": "https://aultmanalliance.org",
+    "site_id": "aultmanalliance.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f0cfe08fe427",
+    "website": "https://www.ynhh.org",
+    "site_id": "ynhh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "edge_blocked",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-f1afd6b44360",
+    "website": "https://www.whhs.com",
+    "site_id": "whhs.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f1ccd97711d7",
+    "website": "https://www.trinitasrmc.org",
+    "site_id": "trinitasrmc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f21126537d5d",
+    "website": "https://www.tgmc.com",
+    "site_id": "tgmc.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f2499ca6b624",
+    "website": "https://www.trhosp.org",
+    "site_id": "trhosp.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f320ff0b69f0",
+    "website": "https://tripler.tricare.mil",
+    "site_id": "tricare.mil",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-f39925fbc7b8",
+    "website": "https://www.texashealth.org",
+    "site_id": "texashealth.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f3ae1a9edf57",
+    "website": "https://www.evergreenhealth.com",
+    "site_id": "evergreenhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-f3b0fce9e6dc",
+    "website": "https://www.thehospitalsofprovidence.com",
+    "site_id": "thehospitalsofprovidence.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-f3edd615acf8",
+    "website": "https://www.kaleidahealth.org",
+    "site_id": "kaleidahealth.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f3f8974e3e10",
+    "website": "https://www.ahn.org",
+    "site_id": "ahn.org",
+    "n_hospitals": 4,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f468b2dca798",
+    "website": "https://www.scotlandhealth.org",
+    "site_id": "scotlandhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-f49518a0afdb",
+    "website": "https://cookcountyhealth.org",
+    "site_id": "cookcountyhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f4998292b7dc",
+    "website": "https://www.uhhospitals.org",
+    "site_id": "uhhospitals.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "nci"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f4a5e9ebf1e0",
+    "website": "https://www.unchealthblueridge.org",
+    "site_id": "unchealthblueridge.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-f4cc530788db",
+    "website": "https://www.parklandhealth.org",
+    "site_id": "parklandhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f58596dfe66b",
+    "website": "https://www.affinityhealth.org",
+    "site_id": "affinityhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f589dcf45bb2",
+    "website": "https://www.jmh.org",
+    "site_id": "jmh.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f58b490af6d1",
+    "website": "https://williamsonhealth.org",
+    "site_id": "williamsonhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f59e9bd6022a",
+    "website": "https://www.huntsvillehospital.org",
+    "site_id": "huntsvillehospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f5b4850cd5de",
+    "website": "https://www.henryford.com",
+    "site_id": "henryford.com",
+    "n_hospitals": 11,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f6727e99ccac",
+    "website": "https://www.woosterhospital.org",
+    "site_id": "woosterhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f676acab04e5",
+    "website": "https://www.guthrie.org",
+    "site_id": "guthrie.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "academic",
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f696643c0d6b",
+    "website": "https://www.fmolhs.org",
+    "site_id": "fmolhs.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f6c42a3f0725",
+    "website": "https://nwh.northwell.edu",
+    "site_id": "northwell.edu",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f7896b990796",
+    "website": "https://navicenthealth.org",
+    "site_id": "navicenthealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f78ec5b853b7",
+    "website": "https://dhs.lacounty.gov",
+    "site_id": "lacounty.gov",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f7bd5ffc50ee",
+    "website": "https://www.penncancer.org",
+    "site_id": "penncancer.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "edge_blocked",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f8362706af8f",
+    "website": "https://bhset.net",
+    "site_id": "bhset.net",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f86eface98bc",
+    "website": "https://www.mhs.net",
+    "site_id": "mhs.net",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f89e852fa9fe",
+    "website": "https://aultman.org",
+    "site_id": "aultman.org",
+    "n_hospitals": 2,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f94e9fc4e362",
+    "website": "https://www.sphp.com",
+    "site_id": "sphp.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-f9fc75c0b8cc",
+    "website": "https://www.somc.org",
+    "site_id": "somc.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-faa58bea844c",
+    "website": "https://www.renown.org",
+    "site_id": "renown.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": true
+  },
+  {
+    "origin_id": "f-fabcce387915",
+    "website": "https://www.carepointhealth.org",
+    "site_id": "carepointhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "error",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fb448f669aad",
+    "website": "https://www.mauryregional.com",
+    "site_id": "mauryregional.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fba103bf7ea9",
+    "website": "https://www.nch.org",
+    "site_id": "nch.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fba35707bf27",
+    "website": "https://carterethealth.org",
+    "site_id": "carterethealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fba6612773f5",
+    "website": "https://www.memorialhealth.com",
+    "site_id": "memorialhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fbfdc73dad31",
+    "website": "https://www.portsmouthhospital.com",
+    "site_id": "portsmouthhospital.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fc41bab4911f",
+    "website": "https://www.nationwidechildrens.org",
+    "site_id": "nationwidechildrens.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "descriptive"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fca499bf4808",
+    "website": "https://www.hancockhealth.org",
+    "site_id": "hancockhealth.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fcb972ea4e84",
+    "website": "https://www.pmcky.org",
+    "site_id": "pmcky.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fcc52bdb7fa6",
+    "website": "https://mysouthwell.com",
+    "site_id": "mysouthwell.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fcc5dbe1370d",
+    "website": "https://www.methodisthospitals.org",
+    "site_id": "methodisthospitals.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fcf3bedbdbcd",
+    "website": "https://jeffersonhealthcare.org",
+    "site_id": "jeffersonhealthcare.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fd9a80e492c5",
+    "website": "https://mountauburnhospital.org",
+    "site_id": "mountauburnhospital.org",
+    "n_hospitals": 1,
+    "tiers": [
+      "academic"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fdde9ff57e1d",
+    "website": "https://www.wilsonmedical.com",
+    "site_id": "wilsonmedical.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fde533ab6de2",
+    "website": "https://www.baptisthealth.com",
+    "site_id": "baptisthealth.com",
+    "n_hospitals": 6,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fe0be4896ad9",
+    "website": "https://stjosephhospital.com",
+    "site_id": "stjosephhospital.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fe3a0121f320",
+    "website": "https://www.methodisthealthsystem.org",
+    "site_id": "methodisthealthsystem.org",
+    "n_hospitals": 3,
+    "tiers": [
+      "academic",
+      "large_community",
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-fe9072f62e7e",
+    "website": "https://www.parrishhealthcare.com",
+    "site_id": "parrishhealthcare.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "small_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  },
+  {
+    "origin_id": "f-ff4f24d40110",
+    "website": "https://www.valleyhealth.com",
+    "site_id": "valleyhealth.com",
+    "n_hospitals": 1,
+    "tiers": [
+      "large_community"
+    ],
+    "original_lh_outcome": "measured",
+    "original_cf_blocked": false
+  }
+]

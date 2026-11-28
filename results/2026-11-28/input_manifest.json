@@ -1,0 +1,19 @@
+{
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/expanded_audit/runs/pages_full_v2/page_metrics.csv": "6a7737286b5f4f1544a335e1987e836bc41c35280326fe5fdafd453e3192b1bb",
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/expanded_audit/runs/pages_full_v2/program_links.csv": "1036f70f751d249ad83049ed4fc03a702246e8482f7c98f753b2c6de0870b821",
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/expanded_audit/runs/pages_full_v2/origin_policy.csv": "9262ba9e48ddab122765404e189c895a3a697b343b6324ef34a8a1ae721b942a",
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/expanded_audit/runs/pages_full_v2/homepage_reference.csv": "a474528f871a3748a5a9b530e12550d96a0e48ea44dfcd084f86a25e6d1dd098",
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/expanded_audit/runs/pages_full_v2/target_review_flags.csv": "e0bb68deee4387b4bdcd97c2935aeedc316b9da52994c1cfe888a530529b9fc8",
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/expanded_audit/runs/pages_full_v2/verification.json": "3ce15f844f288349950ca256a971fc389d60ba059642c2ac22150504f360f8bc",
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/page_vendor_results/page_vendor_metrics.csv": "aabdb8b830b122fdd8609213e19b9f070e4a89e087d17b1b662a0ca593f39a6e",
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/page_vendor_results/cloudflare_checks_long.csv": "53215cfdfee36293c19fa8cba3c24826907cf8823f0e76509d80d016a2b4e9df",
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/page_vendor_results/cloudflare_origin_latest.csv": "b2229cdd311da546afbc3f0746f1858f0a5b4fe5e2a21983df4e81e2ab8ffdec",
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/page_vendor_results/lighthouse_audits_long.csv": "bc44b1e1fcae23c41a70e3b6b36582f1152be495f57fbde5846d4568e171d78e",
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/page_vendor_results/vendor_source_provenance.csv": "c29a10b364c0327b508aac243ff04b8b2de7c3826128df8c957275c338c0b680",
+  "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/page_vendor_results/verification.json": "b6cb5ef17d2b09cc96da9a770c5f8c0b773574b4725972ac0af2173aff8f9b15",
+  "/Volumes/Kouzy/AnalysisAgentReady/agent_ready_oncology_data/corrected_dataset/hospitals.csv": "536beb6fe801c4226aaea2ad723c6e00ba8d94d96252c32a42946df23c4facff",
+  "/Volumes/Kouzy/AnalysisAgentReady/agent_ready_oncology_data/corrected_dataset/websites.csv": "5f60f317adb126bfccc624a9de97c51d36cfa8b8103d42e0ba7db0d726989246",
+  "/Volumes/Kouzy/AnalysisAgentReady/agent_ready_oncology_data/corrected_dataset/radar_benchmark.csv": "2110c01fec2c650b8f75beec0b9b94f51e6633c7538e75d8e404585eb078b4cf",
+  "/Volumes/Kouzy/AnalysisAgentReady/agent_ready_oncology_data/corrected_dataset/codebook.md": "f94d5a02bd0df62fe14605713e43eee5b65205bf811cd9fa60d0b0c7d8954f65",
+  "/Users/ramezkouzy/Downloads/coc_agent_readiness_study_plan.md": "ef0078fe82bbbf65fbc1e4916d92be4eb50521faecbab3bad0e18709220fbe1d"
+}

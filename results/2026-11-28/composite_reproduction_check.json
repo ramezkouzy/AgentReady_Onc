@@ -1,0 +1,14 @@
+{
+  "portable_composite_reproduction": "passed",
+  "result_tables_matched": [
+    "composite_url_scores.csv",
+    "composite_program_scores.csv",
+    "composite_summary.csv",
+    "composite_models.csv",
+    "composite_correlations.csv",
+    "composite_sensitivities.csv",
+    "composite_functional_accessibility.csv"
+  ],
+  "tolerance": 1e-10,
+  "added_models_verified": 4
+}

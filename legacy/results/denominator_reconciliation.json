@@ -1,0 +1,143 @@
+{
+  "study_dataset": {
+    "hospital_records": 1374,
+    "comparison_hospital_records": 1287,
+    "listed_url_nonempty_rows": 1367,
+    "unique_listed_full_urls": 1204,
+    "unique_listed_hosts": 985,
+    "mapped_hospital_records": 1361,
+    "unique_mapped_origins": 752,
+    "unique_mapped_domains": 731,
+    "website_table_rows": 752,
+    "unused_website_rows": 0,
+    "origin_multiplicity": {
+      "1": 587,
+      "2": 47,
+      "3": 37,
+      "4": 27,
+      "5": 15,
+      "6": 6,
+      "7": 7,
+      "8": 5,
+      "9": 7,
+      "10": 3,
+      "11": 4,
+      "12": 2,
+      "15": 1,
+      "17": 2,
+      "19": 1,
+      "32": 1
+    },
+    "largest_shared_origins": [
+      {
+        "website": "https://www.va.gov",
+        "hospitals": 32
+      },
+      {
+        "website": "https://www.providence.org",
+        "hospitals": 19
+      },
+      {
+        "website": "https://www.aurorahealthcare.org",
+        "hospitals": 17
+      },
+      {
+        "website": "https://www.hcafloridahealthcare.com",
+        "hospitals": 17
+      },
+      {
+        "website": "https://healthcare.ascension.org",
+        "hospitals": 15
+      },
+      {
+        "website": "https://www.mercy.com",
+        "hospitals": 12
+      },
+      {
+        "website": "https://www.sutterhealth.org",
+        "hospitals": 12
+      },
+      {
+        "website": "https://www.intermountainhealth.org",
+        "hospitals": 11
+      }
+    ],
+    "original_lighthouse_outcomes_active_origins": {
+      "measured": 614,
+      "error": 130,
+      "edge_blocked": 8
+    },
+    "comparison_hospitals_with_lh_measurement": 1123
+  },
+  "corrected_dataset": {
+    "hospital_records": 1374,
+    "comparison_hospital_records": 1287,
+    "listed_url_nonempty_rows": 1367,
+    "unique_listed_full_urls": 1204,
+    "unique_listed_hosts": 985,
+    "mapped_hospital_records": 1361,
+    "unique_mapped_origins": 690,
+    "unique_mapped_domains": 668,
+    "website_table_rows": 780,
+    "unused_website_rows": 90,
+    "origin_multiplicity": {
+      "1": 528,
+      "2": 40,
+      "3": 30,
+      "4": 23,
+      "5": 25,
+      "6": 6,
+      "7": 10,
+      "8": 5,
+      "9": 5,
+      "10": 4,
+      "11": 4,
+      "12": 3,
+      "13": 2,
+      "17": 2,
+      "21": 1,
+      "22": 1,
+      "32": 1
+    },
+    "largest_shared_origins": [
+      {
+        "website": "https://www.va.gov",
+        "hospitals": 32
+      },
+      {
+        "website": "https://healthcare.ascension.org",
+        "hospitals": 22
+      },
+      {
+        "website": "https://www.providence.org",
+        "hospitals": 21
+      },
+      {
+        "website": "https://www.aurorahealthcare.org",
+        "hospitals": 17
+      },
+      {
+        "website": "https://www.hcafloridahealthcare.com",
+        "hospitals": 17
+      },
+      {
+        "website": "https://www.commonspirit.org",
+        "hospitals": 13
+      },
+      {
+        "website": "https://www.adventhealth.com",
+        "hospitals": 13
+      },
+      {
+        "website": "https://www.mercy.com",
+        "hospitals": 12
+      }
+    ],
+    "original_lighthouse_outcomes_active_origins": {
+      "measured": 642,
+      "error": 40,
+      "edge_blocked": 8
+    },
+    "comparison_hospitals_with_lh_measurement": 1227
+  }
+}

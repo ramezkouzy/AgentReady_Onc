@@ -1,0 +1,16 @@
+unit,metric,frame_n,missing_n,n,mean,median,q1,q3,median_ci_low,median_ci_high,ci_method
+Listed URL,Lighthouse agentic category (0–100),1204,279,925,63.40864864864865,50.0,49.0,100.0,50.0,56.00000000000001,"2,000 cluster bootstrap replicates"
+Listed URL,Lighthouse accessibility (0–100),1204,279,925,92.75783783783784,95.0,89.0,99.0,94.5,96.0,"2,000 cluster bootstrap replicates"
+Listed URL,Cloudflare seven-check Content Site profile (0–100),1204,584,620,38.920967741935485,43.0,43.0,43.0,43.0,43.0,"2,000 cluster bootstrap replicates"
+Listed URL,Same-navigation initial HTML token coverage (%),1204,308,896,88.01082195601884,99.0018528480067,86.70653242211607,100.0,98.40182648401826,99.54737477368741,"2,000 cluster bootstrap replicates"
+Listed URL,Separate HTTP rendered-token coverage (%),1204,417,787,86.11562769407017,98.49124924562463,85.50499697153239,100.0,97.63313609467455,99.1451090136019,"2,000 cluster bootstrap replicates"
+Normalized submitted URL,Lighthouse agentic category (0–100),1180,271,909,63.22882288228823,50.0,49.0,100.0,,,not calculated
+Normalized submitted URL,Lighthouse accessibility (0–100),1180,271,909,92.6897689768977,95.0,89.0,99.0,,,not calculated
+Normalized submitted URL,Cloudflare seven-check Content Site profile (0–100),1180,567,613,38.80587275693311,43.0,43.0,43.0,,,not calculated
+Normalized submitted URL,Same-navigation initial HTML token coverage (%),1180,300,880,88.02542476822536,98.959753572691,86.70653242211607,100.0,,,not calculated
+Normalized submitted URL,Separate HTTP rendered-token coverage (%),1180,408,772,85.99133407573179,98.45027952340924,85.42488164254193,100.0,,,not calculated
+Program record,Lighthouse agentic category (0–100),1374,308,1066,64.07223264540337,50.0,50.0,100.0,,,not calculated
+Program record,Lighthouse accessibility (0–100),1374,308,1066,93.10975609756098,95.0,89.25,99.0,,,not calculated
+Program record,Cloudflare seven-check Content Site profile (0–100),1374,662,712,39.00140449438202,43.0,43.0,43.0,,,not calculated
+Program record,Same-navigation initial HTML token coverage (%),1374,339,1035,88.19342211848638,98.9648033126294,86.58318425760287,100.0,,,not calculated
+Program record,Separate HTTP rendered-token coverage (%),1374,459,915,86.47217525440097,98.44961240310076,85.43307086614173,100.0,,,not calculated

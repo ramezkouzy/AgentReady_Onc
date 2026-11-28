@@ -1,0 +1,11 @@
+{
+  "prepared_utc": "2026-11-27T22:17:15.083764+00:00",
+  "source_directory": "/Volumes/Kouzy/AnalysisAgentReady/agent_ready_oncology_data/corrected_dataset",
+  "sha256": {
+    "websites.csv": "5f60f317adb126bfccc624a9de97c51d36cfa8b8103d42e0ba7db0d726989246",
+    "hospitals.csv": "536beb6fe801c4226aaea2ad723c6e00ba8d94d96252c32a42946df23c4facff",
+    "checks_long.csv.gz": "348e62607ad1e0486ead1836f3b98c307150ed155b576d652cab641c626da5a0",
+    "codebook.md": "f94d5a02bd0df62fe14605713e43eee5b65205bf811cd9fa60d0b0c7d8954f65",
+    "addendum.md": "5bc97d9826e80b5a2bb4c457800706b2dbe4d06b09f6996b916bafa03ff41086"
+  }
+}

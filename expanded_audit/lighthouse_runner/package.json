@@ -1,0 +1,7 @@
+{
+  "name": "oncology-listed-page-lighthouse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {"lighthouse": "13.6.0", "chrome-launcher": "1.2.1"}
+}

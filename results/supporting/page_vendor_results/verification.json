@@ -1,0 +1,24 @@
+{
+  "full_run_complete": true,
+  "listed_targets": 1204,
+  "unique_new_request_targets": {
+    "cloudflare": 720,
+    "lighthouse": 685
+  },
+  "reused_source_links_checked": 983,
+  "shared_normalized_url_links_checked": 8,
+  "raw_report_hashes_checked": 2393,
+  "lighthouse_audit_rows": 99434,
+  "cloudflare_check_rows": 21965,
+  "collected_archive_refs_checked": 1402,
+  "frozen_tool_code_hashes_verified": true,
+  "run_frame_hashes_verified": true,
+  "creation_user_agent_acknowledgments_checked": 717,
+  "exact_submitted_urls_reconciled": true,
+  "existing_urls_excluded_from_new_queues": true,
+  "failed_scores_suppressed": true,
+  "origin_checks_separated": true,
+  "latest_origin_selection_verified": true,
+  "source_file_hashes_verified": true,
+  "credentials_absent_from_exports": true
+}

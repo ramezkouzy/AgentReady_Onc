@@ -1,0 +1,15 @@
+{
+  "verified_site_records": 690,
+  "verified_hospital_records": 1374,
+  "verified_compressed_archives": 4006,
+  "checks": "IDs, complete frame, observation states, failure/missingness separation, archive hashes and lengths, metric bounds, metadata count identities, code hashes and cohort joins",
+  "independently_recomputed_coverage_values": 1806,
+  "verification_code_sha256": "45de511b319cb507c3af83da3a97e485f854def20bab1e71312d00b0669831bc",
+  "original_source_files_unchanged": [
+    "websites.csv",
+    "hospitals.csv",
+    "checks_long.csv.gz",
+    "codebook.md",
+    "addendum.md"
+  ]
+}

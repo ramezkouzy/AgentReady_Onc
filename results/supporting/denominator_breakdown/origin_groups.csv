@@ -1,0 +1,691 @@
+origin_id,mapped_origin,program_records,records_beyond_first,unique_listed_urls,unique_listed_hosts,path_or_query_listed_urls,records_with_changed_origin,unique_previous_origins,states,tiers,records_with_ccn,distinct_nonempty_ccns,records_beyond_first_with_repeated_ccn,program_names
+f-e1bbc3676e20,https://www.va.gov,32,31,27,22,9,0,1,AL; AR; CA; CT; DC; FL; IL; IN; MA; MD; MI; MN; NJ; NM; NY; OH; OR; PA; PR; SC; TX; WA; WI,descriptive,0,0,0,"Albany Stratton Veterans Affairs Medical Center; Amarillo Veterans Affairs Health Care System; Bay Pines Veterans Affairs Healthcare System; Birmingham Veterans Affairs Medical Center; Central Arkansas Veterans Healthcare System; Clement J. Zablocki Veterans Affairs Medical Center; Edward Hines, Jr. Veterans Affairs Hospital; Jamaica Plain VA Medical Center; James J. Peters VA Medical Center; John D. Dingell Veterans Affairs Medical Center; Michael E DeBakey Veterans Affair Medical Center; Minneapolis Veterans Affairs Health Care System; New Mexico Veterans Affairs Health Care System - Raymond G. Murphy Medical Center; Ralph H. Johnson Veterans Affairs Medical Center; Richard L. Roudebush Veterans Affairs Medical Center; South Texas Veterans Health Care System; Tibor Rubin VA Medical Center; VA Northeast Ohio Healthcare System; VA Palo Alto Health Care System; VA Portland Healthcare System; Veterans Affairs Ann Arbor Healthcare System; Veterans Affairs Caribbean Healthcare System; Veterans Affairs Connecticut Healthcare System; Veterans Affairs Loma Linda Healthcare System; Veterans Affairs Maryland Health Care System-Baltimore Division; Veterans Affairs New Jersey Health Care System; Veterans Affairs New York Harbor Healthcare System; Veterans Affairs North Texas Health Care System; Veterans Affairs Pittsburgh Healthcare System; Veterans Affairs Puget Sound Health Care System; Washington DC VA Medical Center; Wilkes-Barre Veterans Affairs Medical Center"
+f-5202d2a287c8,https://healthcare.ascension.org,22,21,18,12,9,7,6,FL; IL; IN; KS; MD; OK; TN; TX; WI,academic; large_community; small_community,17,17,0,Ascension Alexian Brothers; Ascension Alexian Brothers and Ascension St. Alexius; Ascension All Saints; Ascension Columbia St. Mary's Hospital - Ozaukee Campus; Ascension Columbia St. Mary's Hospital Milwaukee; Ascension Northeast Wisconsin St. Elizabeth Hospital; Ascension Providence; Ascension Sacred Heart Pensacola; Ascension Saint Joseph – Chicago; Ascension Saint Thomas; Ascension Saint Thomas Hospital Midtown; Ascension Saint Thomas Rutherford; Ascension Southeast Wisconsin Hospital - St. Joseph's Campus; Ascension St. Alexius; Ascension St. Francis Hospital; Ascension St. John Medical Center; Ascension St. Vincent Evansville; Ascension St. Vincent Mercy; Ascension St. Vincent's Riverside; Ascension Via Christi St. Francis; Ascension Wisconsin; Saint Agnes Hospital
+f-ee51b4378011,https://www.providence.org,21,20,17,12,8,2,3,AK; CA; OR; TX; WA,large_community; small_community,19,19,0,Covenant Medical Center; Kadlec Regional Medical Center; Providence Alaska Medical Center; Providence Cedars-Sinai Tarzana Medical Center; Providence Health & Services - Oregon; Providence Holy Cross Medical Center; Providence Holy Family Hospital; Providence Little Company of Mary Medical Center - Torrance; Providence Mission Hospital Mission Viejo; Providence Network Los Angeles; Providence Portland Medical Center; Providence Queen of the Valley Medical Center; Providence Regional Medical Center - Everett; Providence Sacred Heart Medical Center & Children's Hospital; Providence Saint John's Health Center; Providence Saint Joseph Medical Center; Providence Santa Rosa Memorial Hospital; Providence St. Joseph Hospital Eureka; Providence St. Joseph Hospital Orange; Providence St. Jude Medical Center; Providence St. Vincent Medical Center
+f-54af89c9b94e,https://www.aurorahealthcare.org,17,16,7,4,1,0,1,WI,large_community,14,13,1,Aurora BayCare Medical Center; Aurora Health Care - Central Wisconsin INCP; Aurora Health Care - Greater Milwaukee and Southern WI INCP; Aurora Health Care - Northern WI INCP; Aurora Lakeland Medical Center; Aurora Medical Center - Bay Area; Aurora Medical Center - Manitowoc County; Aurora Medical Center Burlington; Aurora Medical Center Grafton; Aurora Medical Center Kenosha; Aurora Medical Center Summit; Aurora Medical Center in Washington County; Aurora Medical Center of Oshkosh; Aurora Medical Center – Sheboygan County; Aurora Sinai Medical Center; Aurora St. Luke's Medical Center; Aurora West Allis Memorial Hospital
+f-9d6e38554566,https://www.hcafloridahealthcare.com,17,16,17,6,14,0,1,FL,academic; large_community; small_community,11,11,0,Aventura Hospital and Medical Center; HCA Florida Bayonet Point Hospital; HCA Florida Capital Hospital; HCA Florida Citrus Hospital; HCA Florida Gulf Coast Hospital; HCA Florida Healthcare; HCA Florida Mercy Hospital; HCA Florida Miami-Dade Integrated Cancer Program; HCA Florida St. Petersburg Hospital; HCA Florida Trinity Hospital; HCA Florida West Hospital; HCA Westside Regional Medical Center; Kendall Regional Medical Center; Largo Medical Center; Memorial Hospital Jacksonville; North Florida Regional Medical Center; Osceola Regional Medical Center
+f-d5f5fd74e242,https://www.adventhealth.com,13,12,13,4,10,3,4,CO; FL; KS; NC,academic; large_community; small_community,12,12,0,Advent Health Colorado; AdventHealth DeLand; AdventHealth Hendersonville; AdventHealth New Smyrna Beach; AdventHealth Ocala; AdventHealth Orlando; AdventHealth Palm Coast; AdventHealth Porter; AdventHealth Shawnee Mission; AdventHealth Tampa; AdventHealth Waterman; Littleton Adventist Hospital; Parker Adventist Hospital
+f-a3d976530f64,https://www.commonspirit.org,13,12,13,8,6,2,3,CA; KY; TN; TX,academic; large_community; small_community,11,11,0,Baylor St. Luke's Medical Center; CHI Memorial; CHI Saint Joseph Health; CHI Saint Joseph Health - Flaget Memorial Hospital; Dignity Health GSD Cancer Program; French Hospital Medical Center; Marian Regional Medical Center; Mercy Medical Center Merced; Mercy Medical Center Redding; Mercy San Juan Medical Center; Sierra Nevada Memorial Hospital; St. John's Regional Medical Center; Woodland Memorial Hospital
+f-63326318dc6d,https://www.mercy.com,12,11,12,2,10,0,1,KY; OH,academic; large_community; small_community,11,10,1,"Mercy Health - Anderson Hospital; Mercy Health - Cincinnati, Ohio; Mercy Health - Clermont Hospital; Mercy Health - Fairfield Hospital; Mercy Health - Lorain Hospital; Mercy Health - Lourdes Hospital; Mercy Health - St. Elizabeth Youngstown Hospital; Mercy Health - St. Elizabeth Youngstown Hospital; Mercy Health - St. Joseph Warren Hospital; Mercy Health - St. Rita's Medical Center; Mercy Health - West Hospital; The Jewish Hospital - Mercy Health"
+f-e4da29dea522,https://www.sentara.com,12,11,6,5,2,1,2,NC; VA,academic; large_community,10,10,0,Sentara Albemarle Medical Center; Sentara Blue Ridge Cancer Program; Sentara CarePlex Hospital; Sentara Health; Sentara Leigh Hospital; Sentara Martha Jefferson Hospital; Sentara Norfolk General Hospital; Sentara Northern Virginia Medical Center; Sentara Obici Hospital; Sentara Princess Anne Hospital; Sentara Virginia Beach General Hospital; Sentara Williamsburg Regional Medical Center
+f-d3b5129f6506,https://www.sutterhealth.org,12,11,11,10,4,0,1,CA,academic; large_community,9,9,0,"Alta Bates Summit Medical Center - Summit Campus; California Pacific Medical Center; Eden Medical Center; Memorial Medical Center; Mills Health Care Surgery Center; Palo Alto Center; Sutter Auburn Faith Hospital; Sutter Health; Sutter Medical Center, Sacramento; Sutter Roseville Medical Center; Sutter Santa Rosa Regional Hospital; Sutter Solano Medical Center"
+f-e78f55664e4c,https://www.advocatehealth.com,11,10,8,2,5,0,1,IL,academic; large_community,8,8,0,Advocate Christ Medical Center; Advocate Condell Medical Center; Advocate Good Samaritan Hospital; Advocate Good Shepherd Hospital; Advocate Health North Chicago INCP; Advocate Health South Chicago INCP; Advocate Illinois Masonic Medical Center; Advocate Lutheran General Hospital; Advocate Sherman Hospital; Advocate South Suburban Hospital; Advocate Trinity Hospital
+f-de37b85c45ac,https://www.bswhealth.com,11,10,10,5,4,1,2,TX,academic; large_community; small_community,11,11,0,Baylor Scott & White All Saints Medical Center - Fort Worth; Baylor Scott & White College Station Medical Center; Baylor Scott & White Medical Center - Grapevine; Baylor Scott & White Medical Center - Hillcrest; Baylor Scott & White Medical Center - Irving; Baylor Scott & White Medical Center - Round Rock; Baylor Scott & White Medical Center - Temple; Baylor Scott & White Medical Center at - McKinney; Baylor Scott & White Medical Center at Waxahachie; Baylor Scott & White Regional Medical Center at Plano; Baylor University Medical Center
+f-f5b4850cd5de,https://www.henryford.com,11,10,9,5,3,2,2,MI,academic; large_community,8,7,1,"Ascension Genesys Hospital; Ascension Macomb-Oakland Hospital, Warren Campus; Ascension St. John Hospital; Ascension of Providence Hospital, Southfield Campus; Henry Ford Allegiance Health; Henry Ford Health; Henry Ford Hospital; Henry Ford Macomb Hospitals; Henry Ford Metro East; Henry Ford West Bloomfield Hospital; Henry Ford Wyandotte Hospital"
+f-6a5eddfa4402,https://www.intermountainhealth.org,11,10,8,5,3,0,1,CO; MT; UT,academic; large_community; small_community,8,8,0,Good Samaritan Medical Center; Intermountain Healthcare Cancer Program Network; Intermountain Medical Center; Lutheran Medical Center; McKay-Dee Hospital; Platte Valley Medical Center; SCL Health MT - St. Vincent Healthcare; Saint Joseph Hospital; St. George Regional Hospital; St. Mary's Hospital and Medical Center; Utah Valley Regional Medical Center
+f-0a27f0085a97,https://memorialhermann.org,10,9,6,3,2,0,1,TX,academic; large_community,6,6,0,Memorial Hermann - Texas Medical Center; Memorial Hermann Greater Heights; Memorial Hermann Health System; Memorial Hermann Katy Hospital; Memorial Hermann Memorial City Medical Center; Memorial Hermann Northeast; Memorial Hermann Southeast Hospital; Memorial Hermann Southwest Hospital; Memorial Hermann Sugar Land Hospital; Memorial Hermann The Woodlands Medical Center
+f-77dfb43db92d,https://my.clevelandclinic.org,10,9,10,6,5,1,2,FL; OH,academic; large_community; small_community,8,8,0,Cleveland Clinic; Cleveland Clinic Akron General; Cleveland Clinic Avon Hospital; Cleveland Clinic Fairview Hospital; Cleveland Clinic Florida; Cleveland Clinic Foundation (Fairview-Avon Network); Cleveland Clinic Hillcrest Hospital; Cleveland Clinic Indian River Hospital; Cleveland Clinic Martin North Hospital; Cleveland Clinic South Pointe Hospital
+f-1bdfe06fd8b1,https://www.baptistonline.org,10,9,5,4,1,1,2,AR; MS; TN,large_community,10,10,0,Anderson Regional Medical Center; Baptist Memorial Healthcare Memphis; Baptist Memorial Hospital - Crittenden; Baptist Memorial Hospital - DeSoto; Baptist Memorial Hospital - North Mississippi; Baptist Memorial Hospital-Golden Triangle; Baptist Memorial Hospital-Tipton; Baptist Memorial Hospital-Union City; Baptist Memorial Hospital-Union County; Mississippi Baptist Medical Center
+f-05da6eeeb033,https://www.novanthealth.org,10,9,7,2,5,1,2,NC,large_community,10,9,1,Novant Health Cancer Institute; Novant Health Forsyth Medical Center; Novant Health Huntersville Medical Center; Novant Health Matthews Medical Center; Novant Health Medical Park Hospital; Novant Health Mint Hill Medical Center; Novant Health New Hanover Regional Medical Center; Novant Health Presbyterian Medical Center; Novant Health Rowan Medical Center; Novant Health Thomasville Medical Center
+f-d38e90d9d4e8,https://healthy.kaiserpermanente.org,9,8,7,4,5,0,1,CA; HI; MD; OR; WA,academic; large_community,2,2,0,"Kaiser Permanente Foundation Hospital, Modesto; Kaiser Permanente Medical Center (Moanalua); Kaiser Permanente Renton Medical Center; Kaiser Permanente San Francisco Medical Center; Kaiser Permanente San Jose Medical Center; Kaiser Permanente Santa Clara Medical Center; Kaiser Permanente South Sacramento Medical Center; Kaiser Permanente of the Mid-Atlantic States; Kaiser Sunnyside Medical Center"
+f-4dec2b5b786c,https://www.allinahealth.org,9,8,8,5,3,0,1,MN; WI,large_community,8,8,0,Abbott Northwestern Hospital; Allina Health; Allina Health Faribault Medical Center; Allina Health Mercy Hospital; Buffalo Hospital; Cambridge Medical Center; New Ulm Medical Center; River Falls Area Hospital; United Hospital
+f-0e7a9772cabf,https://www.rwjbh.org,9,8,9,3,6,3,3,NJ,academic; large_community; nci; small_community,9,9,0,"Clara Maass Medical Center; Community Medical Center; Cooperman Barnabas Medical Center; Jersey City Medical Center; Monmouth Medical Center, Long Branch Campus; Monmouth Medical Center, Southern Campus; Newark Beth Israel Medical Center; Robert Wood Johnson University Hospital; Robert Wood Johnson University Hospital at Hamilton"
+f-0b939d529db6,https://www.tristarhealth.com,9,8,8,7,2,1,2,KY; TN,large_community,8,8,0,HCA Healthcare Sarah Cannon Cancer Network at TriStar Integrated Network Cancer Program; TriStar Centennial Medical Center; TriStar Greenview Regional Hospital; TriStar Hendersonville Medical Center; TriStar Horizon Medical Center; TriStar Skyline Medical Center; TriStar Southern Hills Medical Center; TriStar StoneCrest Medical Center; TriStar Summit Medical Center
+f-11a065a9b18c,https://www.uchealth.org,9,8,9,3,6,0,1,CO,large_community; nci,7,7,0,Longs Peak Hospital; UCHealth Greeley; UCHealth Highlands Ranch Hospital; UCHealth Medical Center of the Rockies; UCHealth Memorial Hospital Central; UCHealth Network; UCHealth Poudre Valley Hospital; University of Colorado Hospital; Yampa Valley Medical Center
+f-87f5bff38011,https://www.hackensackmeridianhealth.org,8,7,6,4,3,0,1,NJ,academic; large_community,6,6,0,Hackensack Meridian Health Bayshore Community Hospital; Hackensack Meridian Health Hackensack University Medical Center; Hackensack Meridian Health Jersey Shore University Medical Center; Hackensack Meridian Health Riverview Medical Center; Hackensack Meridian Health Southern Ocean Medical Center; JFK University Medical Center; Meridian Health System; Ocean Medical Center
+f-638b85e832d4,https://www.medstarhealth.org,8,7,8,7,4,0,1,DC; MD,academic; large_community; nci,7,7,0,MedStar Franklin Square Medical Center; MedStar Georgetown University Hospital; MedStar Good Samaritan Hospital; MedStar Harbor Hospital; MedStar Health Community Oncology Network; MedStar Southern Maryland Hospital Center; MedStar St. Mary's Hospital; MedStar Washington Hospital Center
+f-b265d406b5df,https://www.mountain.commonspirit.org,8,7,4,2,2,0,1,CO,academic; large_community; missing,6,6,0,Centura - Mercy Hospital; Centura - St. Francis Hospital; CommonSpirit Health - Mountain Region; Longmont United Hospital; Penrose-St. Francis Health Services; St. Anthony Hospital; St. Anthony North Health Campus; St. Mary-Corwin Medical Center
+f-cfe4a29e0f1a,https://www.ohiohealth.com,8,7,7,2,5,0,1,OH,academic; large_community; small_community,8,8,0,OhioHealth Doctors Hospital; OhioHealth Dublin Methodist Hospital; OhioHealth Grady Memorial Hospital; OhioHealth Grant Medical Center; OhioHealth Mansfield Hospital; OhioHealth Marion General Hospital; OhioHealth O'Bleness Hospital; OhioHealth Riverside Methodist Hospital
+f-4792fc25b210,https://www.ssmhealth.com,8,7,6,4,4,4,3,IL; MO; OK; WI,academic; large_community,8,7,1,SSM Health Care-St. Louis; SSM Health Good Samaritan Hospital; SSM Health Saint Louis University Hospital; SSM Health St. Agnes Hospital - Fond du Lac; SSM Health St. Anthony Hospital - Oklahoma City; SSM Health St. Joseph Hospital-Lake St. Louis; SSM Health St. Joseph Hospital-St. Charles; SSM Health St. Mary's Hospital - St. Louis
+f-98b458966e9b,https://atriumhealth.org,7,6,6,3,3,0,1,NC,large_community,5,5,0,Atrium Health; Atrium Health Cabarrus; Atrium Health Mercy; Atrium Health Stanly; Atrium Health University City; Atrium Health's Carolinas Medical Center; Atrium Health-Pineville
+f-276b386d39e3,https://www.arh.org,7,6,4,1,2,0,1,KY,large_community; missing,5,5,0,"Appalachian Regional Healthcare; Appalachian Regional Healthcare, Inc.; Harlan ARH Hospital; Hazard ARH Regional Medical Center; Highlands ARH Regional Medical Center; Middlesboro ARH Hospital; Tug Valley ARH Regional Medical Center"
+f-9ab5115be0f8,https://www.atlantichealth.org,7,6,4,3,1,0,1,NJ,academic; large_community,6,5,1,CentraState Healthcare System; Chilton Medical Center; Hackettstown Medical Center; Morristown Medical Center; Newton Medical Center; Newton Medical Center Network; Overlook Medical Center
+f-e14c6c7fbeb5,https://www.chihealth.com,7,6,4,4,0,5,4,IA; NE,academic; large_community; small_community,6,6,0,CHI Health; CHI Health Creighton University Medical Center - Bergan Mercy; CHI Health Good Samaritan; CHI Health Immanuel; CHI Health Lakeside; CHI Health Mercy Council Bluffs; CHI Health Midlands
+f-20b1eee0c719,https://www.healthonecares.com,7,6,7,5,4,1,2,CO,large_community,5,4,1,Medical Center of Aurora; North Suburban Medical Center; Presbyterian/St. Luke's Medical Center; Rose Medical Center; Sarah Cannon HealthONE; Sky Ridge Medical Center; Swedish Medical Center
+f-3fb480c27799,https://www.houstonmethodist.org,7,6,4,1,3,0,1,TX,academic; large_community; small_community,7,7,0,Houston Methodist Baytown; Houston Methodist Clear Lake Hospital; Houston Methodist Hospital; Houston Methodist Sugar Land Hospital; Houston Methodist The Woodlands Hospital; Houston Methodist West Hospital; Houston Methodist Willowbrook Hospital
+f-38b17d8cc967,https://www.mercy.net,7,6,5,1,3,0,1,AR; MO; OK,large_community; small_community,6,6,0,Mercy Hospital Ada; Mercy Hospital Fort Smith; Mercy Hospital Joplin; Mercy Hospital Oklahoma City; Mercy Hospital South; Mercy Hospital Springfield; Mercy Hospital St. Louis
+f-4483ab19a166,https://www.northwell.edu,7,6,7,5,3,0,1,CT; NY,academic; large_community,5,5,0,Danbury Hospital; Long Island Jewish Medical Center; Norwalk Hospital Association; Nuvance Health; Putnam Hospital Center; Staten Island University Hospital; Vassar Brothers Medical Center
+f-caf0da6d5b71,https://www.piedmont.org,7,6,6,4,2,2,3,GA,academic; large_community,7,7,0,Columbus Regional Health; Piedmont Augusta; Piedmont Fayette Hospital; Piedmont Henry; Piedmont Hospital; Piedmont Macon; Piedmont Newnan Hospital
+f-3dc651605c3d,https://www.wellstar.org,7,6,3,2,1,0,1,GA,academic; large_community,5,5,0,Augusta University Medical Center; WellStar Health System; WellStar Kennestone Hospital; WellStar North Fulton Hospital; Wellstar Cobb Hospital; Wellstar Douglas Hospital; Wellstar Paulding Hospital
+f-fde533ab6de2,https://www.baptisthealth.com,6,5,6,4,3,0,1,IN; KY,large_community,5,5,0,Baptist Health Floyd; Baptist Health Hardin; Baptist Health LOULAG; Baptist Health La Grange; Baptist Health Lexington; Baptist Health Louisville
+f-ac2a2c5e6c17,https://www.covenanthealth.com,6,5,6,6,1,0,1,TN,large_community,5,5,0,Covenant Health; Cumberland Medical Center; Fort Sanders Regional Medical Center; Methodist Medical Center of Oak Ridge; Morristown-Hamblen Healthcare System; Parkwest Medical Center
+f-1d9b6da45649,https://www.hcavirginia.com,6,5,5,5,1,0,1,VA,academic; large_community; missing,4,4,0,Henrico Doctors' Hospital; Johnston-Willis Hospital; LewisGale Hospital Pulaski; LewisGale Medical Center; LewisGale Regional Health System Oncology Network; Reston Hospital Center
+f-81f4d9583cc5,https://www.jeffersonhealth.org,6,5,6,6,1,3,4,NJ; PA,academic; large_community; nci,5,5,0,Abington Hospital - Jefferson Health; Einstein Medical Center Montgomery; Einstein Medical Center Philadelphia; Jefferson Health Northeast; Sidney Kimmel Cancer Center - Washington Township; Thomas Jefferson University Hospital
+f-d54f2a58f793,https://www.legacyhealth.org,6,5,2,1,1,0,1,OR; WA,large_community,5,5,0,Legacy Emanuel Medical Center; Legacy Good Samaritan Medical Center; Legacy Health; Legacy Meridian Park Medical Center; Legacy Mount Hood Medical Center; Legacy Salmon Creek Medical Center
+f-be4f604d3b57,https://www.northside.com,6,5,5,3,2,2,3,GA; ME,large_community,6,5,1,Northern Light Eastern Maine Medical Center; Northside Hospital; Northside Hospital - Cherokee; Northside Hospital - Gwinnett; Northside Hospital Cancer Network; Northside Hospital-Forsyth
+f-dbbd03613943,https://locations.avera.org,5,4,5,5,0,2,3,MN; SD,large_community,5,5,0,Avera Marshall Regional Medical Center; Avera Queen of Peace Hospital; Avera Sacred Heart Hospital; Avera St. Luke's Hospital; Avera St. Mary's Hospital
+f-bf92bf7a37e9,https://prismahealth.org,5,4,3,2,1,0,1,SC; TN,academic; large_community,4,4,0,Prisma Health - Blount Memorial Hospital; Prisma Health Baptist Hospital; Prisma Health Greenville Memorial Hospital; Prisma Health Richland Hospital; Prisma Health-Midlands
+f-8849543a8b26,https://www.adventisthealth.org,5,4,5,2,3,1,2,CA; OR,large_community; small_community,5,5,0,Adventist Health Bakersfield; Adventist Health Portland; Adventist Health St. Helena; Adventist Health and Rideout; Sierra Vista Regional Medical Center
+f-b70529aecaa7,https://www.balladhealth.org,5,4,4,3,1,3,2,TN; VA,large_community,4,4,0,Bristol Regional Medical Center; Greeneville Community Hospital East; Holston Valley Medical Center; Johnson City Medical Center; Wellmont Southwest Virginia Cancer Ctr
+f-59f178bea29c,https://www.bannerhealth.com,5,4,3,2,1,1,2,AZ; CO,large_community; nci,3,3,0,Banner - University Medical Center Tucson; Banner Gateway Medical Center; Banner MD Anderson Cancer Center; McKee Medical Center; North Colorado Medical Center
+f-b14bba36be50,https://www.bonsecours.com,5,4,3,2,0,0,1,SC; VA,large_community,5,5,0,Bon Secours Memorial Regional Medical Center; Bon Secours Southside Medical Center; Bon Secours St. Francis Downtown; Bon Secours St. Francis Medical Center; Bon Secours St. Mary's Hospital
+f-a5aecaee1a30,https://www.brownhealth.org,5,4,5,3,1,0,1,MA; RI,academic; large_community,4,4,0,Brown University Health Cancer Institute; Miriam Hospital; Newport Hospital; Rhode Island Hospital; Saint Anne's Hospital
+f-89774283b84f,https://www.emoryhealthcare.org,5,4,5,4,1,1,2,GA,missing; nci,4,4,0,Emory Decatur Hospital; Emory Johns Creek Hospital; Emory Saint Joseph Hospital; Emory University Hospital; Emory University Hospital Midtown
+f-bbec44baa79c,https://www.endeavorhealth.org,5,4,4,3,0,0,1,IL,academic; large_community,4,4,0,Edward Hospital; Edward-Elmhurst Health Integrated Cancer Program; Elmhurst Hospital; NorthShore University Health System; Swedish Hospital
+f-e6230e4c66a7,https://www.franciscanhealth.org,5,4,5,3,3,1,2,IL; IN,academic; large_community,5,5,0,Franciscan Health Crown Point; Franciscan Health Indianapolis; Franciscan Health Lafayette East; Franciscan Health Michigan City; Franciscan Health Olympia Fields
+f-2f2cc9560d1d,https://www.hcamidwest.com,5,4,5,5,1,0,1,KS; MO,academic; large_community,4,4,0,Centerpoint Medical Center; Menorah Medical Center; Overland Park Regional Medical Center; Research Medical Center; Sarah Cannon HCA Midwest Health
+f-231210a50730,https://www.hshs.org,5,4,4,4,0,0,1,IL; WI,academic; large_community; small_community,5,4,1,HSHS St. Elizabeth's Hospital; HSHS St. John's Hospital; HSHS St. Nicholas Hospital; HSHS St. Vincent Hospital; St. Vincent Regional Cancer Center
+f-5fe6245d8b2e,https://www.inova.org,5,4,2,1,1,0,1,VA,large_community,4,4,0,Inova Alexandria Hospital; Inova Fair Oaks Hospital; Inova Fairfax Hospital; Inova Loudoun Hospital; Inova Schar Cancer Institute
+f-53b768bab3c7,https://www.lvhn.org,5,4,4,4,0,2,3,PA,large_community,4,3,1,Lehigh Valley Health Network; Lehigh Valley Hospital - Cedar Crest; Lehigh Valley Hospital - Hazleton; Lehigh Valley Hospital - Pocono; Lehigh Valley Hospital - Schuylkill E. Norwegian Street
+f-0f6b9b4985bc,https://www.mayoclinic.org,5,4,3,2,2,0,1,AZ; FL; MN,academic; large_community; nci,3,3,0,MCHS (Mayo Clinic Health System); Mayo Clinic Hospital; Mayo Clinic Hospital -  Rochester; Mayo Clinic Hospital in Florida; Mayo Clinic Network
+f-a1e041074491,https://www.mountsinai.org,5,4,5,4,1,0,1,NY,academic; large_community; nci,3,3,0,Mount Sinai Beth Israel; Mount Sinai Beth Israel & Mount Sinai West; Mount Sinai Morningside; Mount Sinai South Nassau; The Mount Sinai Hospital
+f-39b01d239357,https://www.mymichigan.org,5,4,3,2,0,0,1,MI,academic; large_community,4,3,1,Ascension St. Mary's Hospital; MyMichigan Health; MyMichigan Medical Center - Alpena; MyMichigan Medical Center Alma; MyMichigan Medical Center-Midland
+f-c4d748422000,https://www.nm.org,5,4,5,3,4,0,1,IL,large_community,4,4,0,Northwestern Medicine Central DuPage Hospital; Northwestern Medicine Delnor Hospital; Northwestern Medicine Health Network; Northwestern Medicine Kishwaukee Hospital; Northwestern Medicine Lake Forest Hospital
+f-e79952d74335,https://www.nyp.org,5,4,5,2,4,0,1,NY,academic; nci; small_community,2,2,0,New York-Presbyterian Brooklyn Methodist Hospital; New York-Presbyterian Queens; New York-Presbyterian/Hudson Valley Hospital; NewYork-Presbyterian/Westchester; Herbert Irving Comprehensive Cancer Center
+f-12a21a629007,https://www.saintlukeskc.org,5,4,3,2,1,4,2,KS; MO,academic; large_community,4,4,0,Saint Luke's East Hospital; Saint Luke's Health System; Saint Luke's Hospital of Kansas City; Saint Luke's North Hospital - Barry Road; Saint Luke's South Hospital
+f-5915517e7c10,https://www.stdavids.com,5,4,2,2,0,0,1,TX,large_community,4,4,0,St. David's Medical Center; St. David's North Austin Medical Center; St. David's Round Rock Medical Center; St. David's South Austin Medical Center; St. David’s Healthcare Integrated Oncology Program
+f-11506eb0657c,https://www.trinityhealthmichigan.org,5,4,4,4,0,2,3,MI,academic; large_community,3,3,0,Saint Joseph Mercy Livingston Hospital; St. Joseph Mercy Ann Arbor; St. Mary Mercy Livonia Hospital; Trinity Health Cancer Network -Southeast Michigan; Trinity Health Grand Rapids Hospital
+f-66a06bf6e677,https://www.umms.org,5,4,5,3,4,1,2,MD,academic; large_community; nci,5,5,0,University of Maryland Baltimore Washington Medical Center; University of Maryland Medical Center; University of Maryland Shore Medical Center at Easton; University of Maryland St. Joseph Medical Center; University of Maryland Upper Chesapeake Medical Center
+f-c35e694025b8,https://www.vmfh.org,5,4,4,3,2,3,2,WA,large_community; missing,4,4,0,St. Anne Hospital; St. Clare Hospital; St. Francis Hospital; St. Joseph Medical Center; Virginia Mason Franciscan Health
+f-75b028998642,https://www.wellspan.org,5,4,3,2,0,0,1,PA,academic; missing; small_community,5,5,0,Evangelical Community Hospital; WellSpan Ephrata Community Hospital; WellSpan Gettysburg Hospital; WellSpan Good Samaritan Hospital; WellSpan York Hospital
+f-2a4179449e41,https://baptisthealth.net,4,3,3,3,1,0,1,FL,large_community,3,3,0,Baptist Health Cancer Care; Baptist Hospital of Miami; Boca Raton Regional Hospital; South Miami Hospital
+f-7287f1b54ab1,https://ketteringhealth.org,4,3,2,1,1,0,1,OH,academic; large_community,2,2,0,Kettering Health Dayton; Kettering Health Hamilton; Kettering Health Main Campus; Kettering Health Network
+f-352c2e1e57b1,https://nortonhealthcare.com,4,3,3,3,1,1,2,KY,large_community; missing,2,1,1,Norton Audubon Hospital; Norton Brownsboro Hospital; Norton Hospital; Norton Women's and Children's Hospital
+f-7019f207d03e,https://validate.perfdrive.com,4,3,3,3,0,0,1,PA,academic; large_community; missing,3,3,0,Geisinger Cancer Institute Network Program; Geisinger Community Medical Center; Geisinger Medical Center; Geisinger Wyoming Valley Medical Center
+f-5168f81c3c99,https://wvumedicine.org,4,3,4,4,0,0,1,WV,academic; large_community,4,4,0,Camden Clark Medical Center; United Hospital Center; West Virginia University Hospitals; Wheeling Hospital
+f-f3f8974e3e10,https://www.ahn.org,4,3,2,1,0,0,1,PA,academic; large_community,4,4,0,Allegheny Valley Hospital; Jefferson Hospital; Saint Vincent Hospital; West Penn Hospital
+f-04149165d945,https://www.ecommunity.com,4,3,3,3,0,1,2,IN,large_community,3,3,0,Community Health Network MD Anderson Cancer Center; Community Hospital Anderson; Community Hospital East; Community Howard Regional Health
+f-1b8bb2d9015d,https://www.ecuhealth.org,4,3,4,4,2,0,1,NC,large_community; missing,3,3,0,ECU Health Edgecombe Hospital; ECU Health Medical Center; Vidant Beaufort Oncology - Marion L. Shepard Cancer Center; Vident Roanoke Chowan Hospital
+f-4c4e49dddf6f,https://www.essentiahealth.org,4,3,1,1,0,0,1,MN; ND,large_community,3,3,0,Essentia Health - St. Joseph's Medical Center; Essentia Health Fargo; Essentia Health St. Mary's Medical Center; Essentia Health/Ashland Medical Center
+f-d13420fb2db9,https://www.hawaiipacifichealth.org,4,3,4,3,2,0,1,HI,large_community; missing,4,4,0,Kapi'olani Medical Center for Women & Children; Pali Momi Medical Center; Straub Medical Center; Wilcox Medical Center
+f-3755757ddd61,https://www.lifebridgehealth.org,4,3,4,2,2,0,1,MD,large_community,3,3,0,Carroll Hospital; LifeBridge Health Network; Northwest Hospital; Sinai Hospital of Baltimore
+f-b2e456383228,https://www.mainlinehealth.org,4,3,3,2,1,1,2,PA,academic; large_community,4,4,0,Bryn Mawr Hospital; Lankenau Medical Center; Paoli Hospital; Riddle Hospital
+f-4abceca04a7b,https://www.medicalcityhealthcare.com,4,3,4,4,0,0,1,TX,academic; large_community,4,4,0,Medical City Arlington; Medical City Dallas; Medical City Fort Worth; Medical City Plano
+f-29143c7d1381,https://www.multicare.org,4,3,1,1,0,0,1,WA,large_community,2,2,0,MultiCare Cancer Institute; MultiCare Good Samaritan Hospital; MultiCare Tacoma General Hospital; Yakima Valley Memorial
+f-04b8caf0e888,https://www.nychealthandhospitals.org,4,3,4,1,3,0,1,NY,academic,4,4,0,NYC Health + Hospitals/Bellevue; NYC Health + Hospitals/Elmhurst; NYC Health + Hospitals/Kings County; NYC Health + Hospitals/Queens
+f-60e2b39a7a0f,https://www.osfhealthcare.org,4,3,4,3,1,0,1,IL,academic; large_community; small_community,4,4,0,OSF Little Company of Mary Medical Center; OSF Saint Anthony Medical Center; OSF Saint Anthony's Health Center; OSF Saint Francis Medical Center
+f-03c386373f73,https://www.premierhealth.com,4,3,4,4,0,0,1,OH,large_community,3,3,0,Atrium Medical Center; Miami Valley Hospital; Premier Health Partners; Upper Valley Medical Center
+f-dcc0a69b675c,https://www.promedica.org,4,3,2,1,1,0,1,MI; OH,academic; large_community,2,2,0,"ProMedica Cancer Institute, North Central Region; ProMedica Hickman Cancer Center - Adrian; ProMedica Monroe Regional Hospital; ProMedica Toledo Hospital"
+f-a1bef70aa97d,https://www.riversideonline.com,4,3,4,1,2,0,1,VA,large_community,3,3,0,Riverside Health System; Riverside Regional Medical Center; Riverside Shore Memorial Hospital; Riverside Walter Reed Hospital
+f-c04284e6dc04,https://www.sanfordhealth.org,4,3,3,2,1,0,1,MN; ND; SD,academic; large_community,4,4,0,Sanford Bemidji Medical Center; Sanford Broadway Medical Center; Sanford Medical Center Bismarck; Sanford USD Medical Center
+f-cdaed33e86e6,https://www.sharp.com,4,3,4,2,2,1,2,CA,large_community,3,3,0,Sharp Chula Vista Medical Center; Sharp Grossmont Hospital; Sharp Health Care; Sharp Memorial Hospital
+f-f39925fbc7b8,https://www.texashealth.org,4,3,4,1,4,0,1,TX,large_community,4,4,0,Texas Health Arlington Memorial Hospital; Texas Health Harris Methodist Hospital Fort Worth; Texas Health Presbyterian Hospital Dallas; Texas Health Presbyterian Hospital Plano
+f-e6c850e17bca,https://www.trihealth.com,4,3,2,1,1,0,1,OH,large_community,3,2,1,Bethesda North Hospital; Bethesda North Hospital; Good Samaritan Hospital; TriHealth Hospital Services
+f-39dfe92de7b0,https://baycare.org,3,2,3,1,3,0,1,FL,large_community; missing,3,2,1,Mease Countryside Hospital; Morton Plant Hospital; Morton Plant Mease Health Care
+f-c9378cc19cca,https://bestcare.org,3,2,3,2,1,1,2,IA; NE,academic; small_community,3,3,0,Methodist Fremont Health; Methodist Jennie Edmundson Hospital; Nebraska Methodist Hospital
+f-b088dc49d3fc,https://corewellhealth.org,3,2,2,2,0,0,1,MI,academic; large_community,2,2,0,Corewell Health Beaumont Troy Hospital; Corewell Health Dearborn Hospital; Corewell Health Marie Yeager Cancer Center
+f-49870797c2f9,https://iuhealth.org,3,2,3,3,1,0,1,IN,large_community; nci; small_community,2,2,0,Indiana University Health Bedford Hospital; Indiana University Health Bloomington Hospital; Indiana University Melvin and Bren Simon Comprehensive Cancer Center
+f-9c30379c411e,https://stjosephshealth.org,3,2,3,3,0,2,3,NJ,academic,3,1,2,St. Joseph's University Medical Center; St. Joseph's University Medical Center; St. Joseph's Wayne Hospital
+f-870f48bbc8c9,https://uthealtheasttexas.com,3,2,2,2,0,1,2,TX,academic; large_community,2,2,0,UT Health Athens; UT Health East Texas; UT Health Tyler
+f-419a1f2e5be4,https://www.cancercenter.com,3,2,2,1,1,0,1,AZ; GA; IL,large_community; small_community,1,1,0,City of Hope Atlanta; City of Hope Chicago; City of Hope Phoenix
+f-003feccba3fa,https://www.capecodhealth.org,3,2,2,2,0,0,1,MA,large_community,3,2,1,Cape Cod Healthcare; Cape Cod Hospital; Falmouth Hospital
+f-596a242c7e19,https://www.centerpointhealth.com,3,2,3,2,1,0,1,KY,large_community,2,2,0,Clark Regional Medical Center; Georgetown Community Hospital; LifePoint Central Kentucky
+f-107073b5bede,https://www.christushealth.org,3,2,3,3,1,0,1,LA; NM; TX,large_community,3,3,0,CHRISTUS Mother Frances Hospital - Tyler; CHRISTUS St. Frances Cabrini Hospital; CHRISTUS St. Vincent Regional Medical Center
+f-94638d34bca5,https://www.coxhealth.com,3,2,2,2,0,1,2,MO,large_community,2,2,0,Cox Medical Center Branson; Cox Medical Center South; CoxHealth Oncology
+f-a52bbb3af185,https://www.deaconess.com,3,2,3,1,2,0,1,IN; KY,large_community; small_community,3,3,0,Deaconess Henderson Hospital; Deaconess Midtown Hospital; Memorial Hospital and Health Care Center
+f-6324e18db4c7,https://www.hcahoustonhealthcare.com,3,2,3,3,1,0,1,TX,large_community; small_community,2,2,0,HCA HOUSTON HEALTHCARE NORTH CYPRESS; HCA Houston Healthcare Clear Lake; HCA Houston Healthcare Southeast
+f-c0cef513227a,https://www.healthpartners.com,3,2,3,2,1,0,1,MN,academic; large_community,2,2,0,HealthPartners Cancer Care; Park Nicollet Methodist Hospital; Regions Hospital
+f-f3edd615acf8,https://www.kaleidahealth.org,3,2,1,1,0,0,1,NY,academic; large_community,1,1,0,Buffalo General Medical Center; Kaleida Health; Millard Fillmore Suburban
+f-e8b5efec95e1,https://www.massgeneralbrigham.org,3,2,3,3,1,0,1,MA; NH,academic; large_community,3,3,0,Brigham and Women's Hospital; Newton-Wellesley Hospital; Wentworth-Douglass Hospital
+f-5d10acd7671a,https://www.mayoclinichealthsystem.org,3,2,3,2,1,0,1,MN; WI,large_community,3,3,0,Mayo Clinic Health System - Franciscan Healthcare; Mayo Clinic Health System in Eau Claire; Mayo Clinic Health System in Mankato
+f-e59353ed5105,https://www.mercyone.org,3,2,3,3,2,0,1,IA,large_community,3,3,0,Genesis Medical Center - Davenport; MercyOne Des Moines Medical Center; MercyOne Waterloo Medical Center
+f-fe3a0121f320,https://www.methodisthealthsystem.org,3,2,1,1,0,0,1,TX,academic; large_community; small_community,3,3,0,Methodist Charlton Medical Center; Methodist Dallas Medical Center; Methodist Richardson Medical Center
+f-e0bb69729e9a,https://www.mhealthfairview.org,3,2,3,2,2,0,1,MN,large_community; nci,2,2,0,M Health Fairview Cancer Center; M Health Fairview St. John's Hospital; University of Minnesota
+f-8493527d4522,https://www.mountainstar.com,3,2,3,3,0,0,1,UT,large_community; small_community,3,3,0,Ogden Regional Medical Center; St. Mark's Hospital; Timpanogos Regional Hospital
+f-8f9969d7bb3d,https://www.ochsner.org,3,2,3,2,1,1,2,LA,academic,3,3,0,Ochsner LSU Health Shreveport - Academic Medical Center; Ochsner Lafayette General Medical Center; Ochsner Medical Center
+f-d2d6678af8c7,https://www.peacehealth.org,3,2,3,1,2,0,1,WA,large_community; missing; small_community,3,3,0,PeaceHealth Southwest Medical Center; PeaceHealth St. John Medical Center; PeaceHealth St. Joseph Medical Center
+f-4aeefdee5eb6,https://www.sjchs.org,3,2,1,1,0,0,1,GA,large_community,2,2,0,Candler Hospital; St. Joseph's Hospital; St. Joseph's/Candler Health System
+f-7fe7796fe2a7,https://www.slhn.org,3,2,2,2,0,0,1,PA,academic; large_community,3,2,1,Grand View Health; St. Luke's Health Network; St. Luke's University Hospital - Bethlehem Campus
+f-9eff6ba37c9f,https://www.swedish.org,3,2,2,1,1,0,1,WA,large_community,2,2,0,Swedish Edmonds; Swedish First Hill; Swedish Health Services INCP
+f-b80771919a77,https://www.uclahealth.org,3,2,3,1,2,0,1,CA,academic; nci,2,2,0,Ronald Reagan UCLA Medical Center; UCLA Santa Monica Medical Center; UCLAHealth
+f-4e65386ad562,https://www.unitypoint.org,3,2,3,2,1,0,1,IA,large_community; small_community,3,3,0,UnityPoint Health - Iowa Methodist Medical Center; UnityPoint Health - St. Luke's Hospital; UnityPoint Health - Trinity Regional Medical Center
+f-002ca2ac92f0,https://www.upmc.com,3,2,3,3,1,2,3,PA,academic; large_community; nci,2,2,0,UPMC Harrisburg; UPMC Passavant; UPMC Shadyside
+f-d4ee64934546,https://www.wpahs.org,3,2,1,1,0,0,1,PA,academic; large_community,3,2,1,Allegheny General Hospital; Allegheny Health Network; Forbes Regional Hospital
+f-f89e852fa9fe,https://aultman.org,2,1,2,2,0,0,1,OH,large_community,0,0,0,Aultman Healthcare Delivery System; Aultman Specialty Hospital
+f-66b17b873e6b,https://bidmc.org,2,1,2,1,1,0,1,MA,academic,2,1,1,Beth Israel Deaconess Medical Center; Beth Israel Deaconess Medical Center
+f-345c80c953d3,https://block.charter-prod.hosted.cujo.io,2,1,2,2,0,0,1,PA; TX,large_community,1,1,0,Holy Redeemer Hospital; UT Health North Campus Tyler
+f-cfe272f69a41,https://stanfordhealthcare.org,2,1,2,2,0,0,1,CA,large_community; nci,1,1,0,Stanford Health Care - ValleyCare; Stanford Cancer Institute (SCI)
+f-1274b12d86fa,https://uabstvincents.org,2,1,1,1,0,0,1,AL,large_community,2,2,0,Ascension St. Vincent's Birmingham; Ascension St. Vincent's East
+f-548a5aab8155,https://uoflhealth.org,2,1,2,2,0,0,1,KY,academic; large_community,1,1,0,CHI Saint Joseph Health - Saint Joseph East; UofL Health - UofL Hospital
+f-5b1e61dbaed7,https://www.albanymed.org,2,1,2,2,0,0,1,NY,large_community,2,2,0,Glens Falls Hospital; Saratoga Hospital
+f-291633be0561,https://www.aspirus.org,2,1,2,2,0,0,1,MN; WI,large_community,2,2,0,"Aspirus Wausau Hospital, Inc.; St. Luke's Hospital"
+f-17e31e1a51a4,https://www.avera.org,2,1,1,1,0,0,1,SD,large_community,1,1,0,Avera Cancer Institute; Avera McKennan Hospital and University Health Center
+f-02973f0d3550,https://www.bayhealth.org,2,1,2,1,0,0,1,DE,academic; small_community,2,2,0,"Bayhealth; Bayhealth Hospital, Sussex Campus"
+f-9290c556184c,https://www.beaconhealthsystem.org,2,1,2,1,0,0,1,IN,large_community,2,2,0,Elkhart General Hospital; Memorial Hospital of South Bend
+f-00568d0fe45c,https://www.beaumont.org,2,1,1,1,0,0,1,MI,academic; large_community,2,2,0,Corewell Health Beaumont Grosse Pointe Hospital; Corewell Health William Beaumont University Hospital
+f-dee4d1b8b4aa,https://www.bronsonhealth.com,2,1,2,1,0,0,1,MI,large_community,1,1,0,Bronson Cancer Network; Bronson Methodist Hospital
+f-26b49fc0a69b,https://www.carle.org,2,1,1,1,0,0,1,IL,large_community; small_community,2,2,0,Carle BroMenn Medical Center; Carle Health- Methodist Hospital
+f-73a2d55971e0,https://www.comhs.org,2,1,1,1,0,0,1,IN,large_community,2,1,1,Community Hospital; Community Hospital Network
+f-d47f390f7664,https://www.dukehealth.org,2,1,2,2,1,0,1,NC,missing; nci,1,1,0,Duke Raleigh Hospital; Duke University Hospital
+f-9a09c1f459e1,https://www.fairview.org,2,1,2,1,2,0,1,MN,large_community,2,2,0,Fairview Ridges Hospital; Fairview Southdale Hospital 
+f-63c77992c006,https://www.garnethealth.org,2,1,1,1,0,0,1,NY,academic,2,1,1,Garnet Health; Garnet Health Medical Center
+f-f676acab04e5,https://www.guthrie.org,2,1,2,1,1,0,1,NY; PA,academic; large_community,2,2,0,"Guthrie Robert Packer Hospital; Our Lady of Lourdes Memorial Hospital, Inc."
+f-b7edb47b706e,https://www.hopkinsmedicine.org,2,1,2,2,1,0,1,MD,large_community; nci,2,2,0,Johns Hopkins Hospital; Suburban Hospital - Johns Hopkins Medicine
+f-33c1c63b3026,https://www.inspirahealthnetwork.org,2,1,2,1,0,0,1,NJ,academic,2,2,0,Inspira Medical Center Mullica Hill; Inspira Medical Center-Vineland
+f-864853d723a0,https://www.integrisok.com,2,1,1,1,0,0,1,OK,large_community,2,2,0,INTEGRIS Baptist Medical Center; INTEGRIS Southwest Medical Center
+f-7fb4e6935e76,https://www.keepingyouwell.com,2,1,1,1,0,0,1,IL,missing,2,2,0,AdventHealth Hinsdale; AdventHealth La Grange
+f-470d3ff67920,https://www.memorialcare.org,2,1,1,1,0,0,1,CA,academic; large_community,2,2,0,"MemorialCare, Orange Coast Memorial Medical Center; Miller Children's & Women's Hospital Long Beach"
+f-05670b663ebc,https://www.mercyhealthsystem.org,2,1,2,2,0,1,2,IL; WI,academic; large_community,1,1,0,Javon Bea Hospital—Rockton; Mercyhealth Hospital and Trauma Center - Janesville
+f-f86eface98bc,https://www.mhs.net,2,1,2,2,0,0,1,FL,large_community,1,1,0,Memorial Healthcare System; Memorial Hospital West
+f-7c437133bffe,https://www.mylrh.org,2,1,2,2,0,2,2,FL; NY,large_community,2,2,0,Huntington Hospital; Lakeland Regional Health Medical Center
+f-4203788a7570,https://www.pennmedicine.org,2,1,1,1,1,0,1,PA,academic; nci,2,2,0,Hospital of the University of Pennsylvania; Penn Presbyterian Medical Center
+f-7dcebcb28b16,https://www.prohealthcare.org,2,1,1,1,0,0,1,WI,large_community,2,1,1,"ProHealth Care, Inc.; ProHealth Waukesha Memorial Hospital"
+f-007bb4a67d9b,https://www.rochesterregional.org,2,1,2,1,1,0,1,NY,academic; missing,2,2,0,Rochester General Hospital; Unity Hospital
+f-dfb52b685a65,https://www.rush.edu,2,1,2,2,0,0,1,IL,academic; missing,2,2,0,Rush University Medical Center; Rush-Copley Medical Center
+f-970444efeb96,https://www.tidalhealth.org,2,1,2,2,0,0,1,MD,large_community; small_community,2,2,0,TidalHealth Peninsula Regional; TidalHealth Specialty Care LLC
+f-c33a7bc0ce57,https://www.trinityhealthma.org,2,1,2,2,1,0,1,PA,academic; large_community,2,2,0,Mercy Catholic Medical Center - Mercy Fitzgerald Campus; St. Mary Medical Center
+f-6a85d0e7d0da,https://www.tuftsmedicine.org,2,1,2,2,1,0,1,MA,academic; large_community,2,2,0,Lowell General Hospital; Tufts Medical Center
+f-aab150e60693,https://www.uchicagomedicine.org,2,1,2,2,0,0,1,IL,nci; small_community,2,2,0,UChicago Medicine Ingalls Memorial; University of Chicago Medical Center
+f-cecc83afb0d5,https://www.ummhealth.org,2,1,2,2,0,0,1,MA,academic; large_community,2,2,0,"UMass Memorial HealthAlliance - Clinton Hospital, Leominster Campus; UMass Memorial Medical Center"
+f-8390c9391548,https://www.uofmhealth.org,2,1,2,2,1,0,1,MI,large_community; nci,2,2,0,Chelsea Community Hospital; University of Michigan Medical Center
+f-51907e2b63b1,https://www.uwhealth.org,2,1,1,1,0,0,1,IL; WI,large_community; nci,0,0,0,SwedishAmerican Regional Cancer Center; University Hospital
+f-9c85de007bf5,https://www.vcuhealth.org,2,1,2,1,1,0,1,VA,nci; small_community,1,1,0,VCU Health Community Memorial Hospital; VCU Medical Center
+f-2713fa193226,https://www.wakehealth.edu,2,1,2,1,2,0,1,NC,large_community; nci,0,0,0,Atrium Wake Forest Baptist; High Point Medical Center
+f-0af636233d8e,http://si.org,1,0,1,1,0,0,1,NY,academic,1,1,0,Richmond University Medical Center
+f-6d0c370076f5,http://stjosephscares.org,1,0,1,1,0,0,1,CA,academic,1,1,0,St. Joseph's Medical Center
+f-a5336921d688,http://www.dominicanhospital.org,1,0,1,1,0,0,1,CA,small_community,1,1,0,Dominican Hospital
+f-be95193ddb40,http://www.harringtonhospital.org,1,0,1,1,0,0,1,MA,small_community,1,1,0,UMass Memorial Health - Harrington
+f-403fbbd04f69,http://www.macneal.com,1,0,1,1,0,0,1,IL,academic,1,1,0,MacNeal Hospital
+f-dd73e9d83581,http://www.mountainsidehosp.com,1,0,1,1,1,0,1,NJ,academic,1,1,0,Hackensack Meridian Health Mountainside Medical Center
+f-9929aad39709,http://www.smchealthwise.com,1,0,1,1,0,0,1,NJ,large_community,1,1,0,Robert Wood Johnson University Hospital Somerset
+f-c552c32cfa6e,https://ajh.org,1,0,1,1,0,0,1,MA,small_community,1,1,0,Anna Jaques Hospital
+f-3a7802094081,https://alomerehealth.com,1,0,1,1,0,0,1,MN,small_community,1,1,0,Alomere Health
+f-40cb116b2bc8,https://anmed.org,1,0,1,1,1,0,1,SC,large_community,0,0,0,AnMed Cancer Center
+f-ac53d2e9f2ab,https://atammc.tricare.mil,1,0,1,1,0,0,1,VA,small_community,0,0,0,Fort Belvoir Community Hospital
+f-f0438aa7d04f,https://aultmanalliance.org,1,0,1,1,0,0,1,OH,large_community,1,1,0,Aultman Alliance Community Hospital
+f-95a588963950,https://bamc.tricare.mil,1,0,1,1,0,0,1,TX,academic,0,0,0,Brooke Army Medical Center
+f-0f965e9e9053,https://bariatricsurgeryga.com,1,0,1,1,0,0,1,GA,academic,1,1,0,AdventHealth Redmond
+f-db0c3d3de2c4,https://bayareahospital.org,1,0,1,1,0,0,1,OR,small_community,1,1,0,Bay Area Hospital
+f-1ba3004fbe0b,https://beverlyhospital.org,1,0,1,1,0,0,1,MA,large_community,1,1,0,Beverly Hospital
+f-f8362706af8f,https://bhset.net,1,0,1,1,0,0,1,TX,large_community,0,0,0,Baptist Hospitals of Southeast Texas
+f-51ce7d4a2ffa,https://bidneedham.org,1,0,1,1,0,0,1,MA,large_community,1,1,0,Beth Israel Deaconess Hospital-Needham
+f-a353e05f29de,https://bidplymouth.org,1,0,1,1,0,0,1,MA,large_community,1,1,0,Beth Israel Deaconess Hospital - Plymouth
+f-a3f54b7462fb,https://bonsecours.org,1,0,1,1,0,0,1,VA,large_community,0,0,0,Bon Secours Richmond Cancer Institute
+f-1be92babeb9a,https://bozemanhealth.org,1,0,1,1,0,0,1,MT,small_community,1,1,0,Bozeman Health Deaconess Regional Medical Center
+f-82bf578b5a6e,https://bsahs.org,1,0,1,1,0,0,1,TX,large_community,1,1,0,BSA Hospital
+f-e05b0823f249,https://bvhealthsystem.org,1,0,1,1,0,0,1,OH,large_community,1,1,0,Blanchard Valley Hospital
+f-5a5b1e04e985,https://cancer.northwell.edu,1,0,1,1,0,0,1,NY,large_community,0,0,0,Northwell Cancer Institute of Westchester
+f-134a3117ada3,https://cancer.stonybrookmedicine.edu,1,0,1,1,1,0,1,NY,academic,1,1,0,Stony Brook University Hospital
+f-bc254df5faa7,https://capitalmedicalgroup.com,1,0,1,1,1,0,1,DC,academic,1,1,0,George Washington University Hospital
+f-477374ffb4ca,https://carle.org,1,0,1,1,0,0,1,IL,academic,1,1,0,Carle Foundation Hospital
+f-8823a7e94bac,https://caromonthealth.org,1,0,1,1,0,0,1,NC,large_community,1,1,0,CaroMont Regional Medical Center
+f-fba35707bf27,https://carterethealth.org,1,0,1,1,0,0,1,NC,small_community,1,1,0,Carteret Health Care
+f-d70419cb4424,https://charlottehungerford.org,1,0,1,1,0,0,1,CT,large_community,1,1,0,Charlotte Hungerford Hospital
+f-14f9a69ab53d,https://chesapeakeregional.com,1,0,1,1,0,0,1,VA,large_community,1,1,0,Chesapeake Regional Medical Center
+f-748de8312a3c,https://chihealthstfrancis.org,1,0,1,1,0,0,1,NE,small_community,1,1,0,CHI Health Saint Francis
+f-d949ed694705,https://childrensdayton.org,1,0,1,1,0,0,1,OH,descriptive,1,1,0,Dayton Children's Hospital
+f-64634a1e225a,https://christianacare.org,1,0,1,1,0,0,1,DE,academic,1,1,0,Christiana Care Health System
+f-04b6e3cb9c75,https://cmc-union.org,1,0,1,1,0,0,1,NC,large_community,1,1,0,Atrium Health Union
+f-9bb9cc8d4618,https://colquittregional.com,1,0,1,1,0,0,1,GA,small_community,1,1,0,Colquitt Regional Medical Center
+f-ccd3ac9d8483,https://columbiamemorial.org,1,0,1,1,0,0,1,OR,small_community,1,1,0,Columbia Memorial Hospital
+f-f49518a0afdb,https://cookcountyhealth.org,1,0,1,1,0,0,1,IL,academic,0,0,0,John H. Stroger Jr. Hospital of Cook County
+f-96a6b0cc7d8e,https://dcmh.net,1,0,1,1,0,0,1,IN,small_community,1,1,0,Decatur County Memorial Hospital
+f-4ec9098b3088,https://dhrhealth.com,1,0,1,1,1,0,1,TX,academic,1,1,0,Doctors Hospital at Renaissance
+f-f78ec5b853b7,https://dhs.lacounty.gov,1,0,1,1,1,0,1,CA,academic,0,0,0,LAC+USC Medical Center
+f-a0acff30c0ca,https://eisenhowerhealth.org,1,0,1,1,0,1,1,CA,large_community,0,0,0,Eisenhower Health
+f-0ba052c4c87f,https://emhealth.org,1,0,1,1,0,0,1,KY,small_community,1,1,0,Ephraim McDowell Regional Medical Center
+f-b16c5f398713,https://exeterhospital.org,1,0,1,1,0,0,1,NH,large_community,1,1,0,Exeter Hospital
+f-76d2a71801c3,https://findadoctor.spectrumhealth.org,1,0,1,1,1,0,1,MI,academic,1,1,0,Corewell Health Butterworth Hospital
+f-8d05f664452c,https://fmolhs.org,1,0,1,1,1,0,1,LA,large_community,1,1,0,Our Lady of Lourdes Regional Medical Center
+f-90c55eff8cbc,https://goodsamaritanmc.com,1,0,1,1,0,0,1,FL,large_community,0,0,0,Palm Beach Health Network
+f-916b6f227d08,https://goshenhealth.com,1,0,1,1,1,0,1,IN,large_community,1,1,0,Goshen Health
+f-4dc712f7de60,https://greenwichhospital.org,1,0,1,1,0,0,1,CT,large_community,1,1,0,Greenwich Hospital
+f-b187df83f83d,https://harrisonmemhosp.com,1,0,1,1,0,0,1,KY,small_community,1,1,0,Harrison Memorial Hospital
+f-790eda317906,https://hartfordhealthcare.org,1,0,1,1,1,0,1,CT,large_community,0,0,0,Hartford HealthCare Cancer Institute
+f-2614b2502a30,https://hartfordhospital.org,1,0,1,1,0,1,1,CT,academic,1,1,0,Hartford Hospital
+f-2361d8d9d260,https://hca.venturacounty.gov,1,0,1,1,0,1,1,CA,small_community,1,1,0,Ventura County Medical Center
+f-5daf74fef568,https://hcahealthcare.com,1,0,1,1,0,0,1,FL,small_community,1,1,0,HCA Florida Fort Walton-Destin Hospital
+f-915793b168ae,https://health.ucdavis.edu,1,0,1,1,1,0,1,CA,nci,1,1,0,"University of California, Davis Medical Center"
+f-c8e6b312411c,https://health.uconn.edu,1,0,1,1,1,0,1,CT,academic,1,1,0,"UConn, John Dempsey Hospital"
+f-19addc6acbea,https://health.ucsd.edu,1,0,1,1,0,0,1,CA,nci,0,0,0,Jacobs Medical Center at UC San Diego
+f-17da832a1c65,https://health.utoledo.edu,1,0,1,1,0,0,1,OH,academic,1,1,0,The University of Toledo Medical Center
+f-0071dff54a96,https://healthcare.utah.edu,1,0,1,1,0,0,1,UT,nci,1,1,0,University of Utah Health
+f-6a0fc4c2188b,https://hopkinsmedicine.org,1,0,1,1,1,0,1,MD,large_community,0,0,0,Johns Hopkins Kimmel Cancer Center in the National Capital Region
+f-b0eaa6323e96,https://hospital.uillinois.edu,1,0,1,1,1,0,1,IL,academic,1,1,0,University of Illinois Hospital
+f-fcf3bedbdbcd,https://jeffersonhealthcare.org,1,0,1,1,0,0,1,WA,small_community,1,1,0,Jefferson Healthcare
+f-0af5d4a51178,https://kutopeka.com,1,0,1,1,0,1,1,KS,large_community,1,1,0,University of Kansas Health System St. Francis Campus
+f-40dda205c842,https://lakeregional.com,1,0,1,1,0,0,1,MO,small_community,1,1,0,Lake Regional Health System
+f-524a0fff5bd0,https://lancastergeneralhealth.org,1,0,1,1,1,0,1,PA,large_community,0,0,0,Lancaster General Hospital
+f-5c79c82e3c62,https://lexhealth.com,1,0,1,1,0,0,1,SC,large_community,1,1,0,Lexington Medical Center
+f-4b6c03760e69,https://lluh.org,1,0,1,1,0,0,1,CA,academic,1,1,0,Loma Linda University Medical Center
+f-bd9da380b38b,https://llumcmurrieta.org,1,0,1,1,0,0,1,CA,academic,1,1,0,Loma Linda University Medical Center - Murrieta
+f-2efe69461c90,https://locations.geisinger.org,1,0,1,1,1,0,1,PA,large_community,1,1,0,Geisinger Lewistown Hospital
+f-b02b23b5faff,https://madigan.tricare.mil,1,0,1,1,0,1,1,WA,small_community,0,0,0,Madigan Army Medical Center
+f-c67373f6962d,https://maimo.org,1,0,1,1,0,0,1,NY,academic,1,1,0,Maimonides Medical Center
+f-0983621f5aa3,https://mainehealth.org,1,0,1,1,1,0,1,ME,academic,1,1,0,Maine Medical Center
+f-3861f2006f38,https://marybird.org,1,0,1,1,0,0,1,LA,small_community,0,0,0,Mary Bird Perkins Cancer Center - Main Campus
+f-74bd125e7bab,https://mdmercy.com,1,0,1,1,1,0,1,MD,academic,1,1,0,Mercy Medical Center
+f-11283b16ae2b,https://medcenterhealth.org,1,0,1,1,0,0,1,KY,large_community,1,1,0,Medical Center at Bowling Green
+f-a2d1bba888da,https://memorial.health,1,0,1,1,1,0,1,IL,academic,0,0,0,Springfield Memorial Hospital
+f-23b2d94da8ed,https://midstatemedical.org,1,0,1,1,0,0,1,CT,large_community,1,1,0,MidState Medical Center
+f-ced1f81711a3,https://montefioreeinstein.org,1,0,1,1,0,0,1,NY,nci,1,1,0,Montefiore Medical Center
+f-fd9a80e492c5,https://mountauburnhospital.org,1,0,1,1,0,0,1,MA,academic,1,1,0,Mount Auburn Hospital
+f-c334584d049c,https://mountnittany.org,1,0,1,1,0,0,1,PA,large_community,1,1,0,Mount Nittany Medical Center
+f-a3bd756e834a,https://muschealth.org,1,0,1,1,1,0,1,SC,academic,1,1,0,Regional Medical Center
+f-fcc52bdb7fa6,https://mysouthwell.com,1,0,1,1,0,0,1,GA,large_community,1,1,0,Tift Regional Medical Center
+f-d3348829e092,https://nashvillegeneral.org,1,0,1,1,0,0,1,TN,academic,1,1,0,Nashville General Hospital
+f-f7896b990796,https://navicenthealth.org,1,0,1,1,0,0,1,GA,academic,1,1,0,Atrium Health Navicent The Medical Center
+f-76f902be2d48,https://neabaptistclinic.org,1,0,1,1,1,0,1,AR,large_community,1,1,0,NEA Baptist Memorial Hospital
+f-1482a8f3914c,https://northernlighthealth.org,1,0,1,1,1,0,1,ME,small_community,1,1,0,Northern Light Mercy Hospital
+f-cdb94dcea616,https://nortonchildrens.com,1,0,1,1,0,0,1,KY,descriptive,0,0,0,Norton Children's Hospital
+f-d4f6165cb7a5,https://nsuh.northwell.edu,1,0,1,1,1,0,1,NY,academic,1,1,0,North Shore University Hospital
+f-f6c42a3f0725,https://nwh.northwell.edu,1,0,1,1,0,0,1,NY,large_community,1,1,0,Northern Westchester Hospital
+f-380cf0d2d749,https://nyulangone.org,1,0,1,1,1,0,1,NY,nci,1,1,0,NYU Langone Hospitals
+f-6b0822993f1b,https://oconomowocmemorial.org,1,0,1,1,0,0,1,WI,large_community,1,1,0,ProHealth Oconomowoc Memorial Hospital
+f-529ea159946a,https://pbmc.northwell.edu,1,0,1,1,0,0,1,NY,academic,1,1,0,Peconic Bay Medical Center
+f-7852763f8155,https://phelps.northwell.edu,1,0,1,1,0,1,1,NY,large_community,0,0,0,Phelps Hospital
+f-cedc9b5f63a5,https://phelpshealth.org,1,0,1,1,0,0,1,MO,large_community,1,1,0,Phelps Health
+f-92f3209eb872,https://phoebehealth.com,1,0,1,1,0,0,1,GA,large_community,1,1,0,Phoebe Putney Memorial Hospital
+f-6aaac98452f8,https://reading.towerhealth.org,1,0,1,1,0,0,1,PA,academic,1,1,0,Reading Hospital
+f-2cba913f8443,https://reidhealth.org,1,0,1,1,0,0,1,IN,large_community,1,1,0,Reid Health
+f-7cd588c703e8,https://resurrectionmedicalcenter.com,1,0,1,1,0,0,1,IL,academic,1,1,0,Ascension Resurrection
+f-46846fbfe719,https://rmccares.org,1,0,1,1,0,0,1,AL,large_community,1,1,0,Northeast Alabama Regional Medical Center
+f-6051bec168de,https://samhealth.org,1,0,1,1,0,0,1,OR,academic,1,1,0,Good Samaritan Regional Medical Center
+f-619f30c27474,https://sandiego.tricare.mil,1,0,1,1,0,0,1,CA,small_community,0,0,0,Naval Medical Center San Diego
+f-02efd763e229,https://signature-healthcare.org,1,0,1,1,0,0,1,MA,large_community,1,1,0,Signature Healthcare Brockton Hospital
+f-a8132c0e448f,https://singingriverhealthsystem.com,1,0,1,1,1,0,1,MS,large_community,1,1,0,Singing River Health System
+f-deea22c447f9,https://ssuh.northwell.edu,1,0,1,1,0,0,1,NY,large_community,1,1,0,South Shore University Hospital
+f-0c46b473d2ad,https://stcharleshealthcare.org,1,0,1,1,0,0,1,OR,large_community,1,1,0,St. Charles Bend
+f-fe0be4896ad9,https://stjosephhospital.com,1,0,1,1,0,0,1,NH,small_community,1,1,0,St. Joseph Hospital
+f-580dc522c8c7,https://stlukesonline.org,1,0,1,1,0,0,1,ID,large_community,1,1,0,St. Luke’s Boise Medical Center
+f-5db5cc20e479,https://stvincents.org,1,0,1,1,0,0,1,CT,large_community,1,1,0,St. Vincent's Medical Center
+f-9e085b43b2d1,https://swgeneral.com,1,0,1,1,0,0,1,OH,large_community,1,1,0,Southwest General Health Center
+f-96169db137d0,https://thedacare.org,1,0,1,1,0,0,1,WI,large_community,0,0,0,ThedaCare Regional Cancer Center - Appleton
+f-664177af1420,https://tridenthealthsystem.com,1,0,1,1,0,0,1,SC,large_community,1,1,0,Trident Medical Center
+f-f320ff0b69f0,https://tripler.tricare.mil,1,0,1,1,0,0,1,HI,small_community,0,0,0,Tripler Army Medical Center
+f-874e2662e6c3,https://ufhealth.org,1,0,1,1,0,0,1,FL,nci,1,1,0,UF Health Shands Hospital
+f-e0ffbc1b834d,https://uihc.org,1,0,1,1,1,0,1,IA,nci,1,1,0,University of Iowa Hospitals and Clinics
+f-6366ee67a276,https://ukhealthcare.uky.edu,1,0,1,1,0,1,1,KY,large_community,1,1,0,King's Daughters Medical Center
+f-b00c41734a27,https://umiamihealth.org,1,0,1,1,0,1,1,FL,nci,0,0,0,UMHC-Sylvester Comprehensive Cancer Center
+f-9c3aa05534d7,https://unclineberger.org,1,0,1,1,1,0,1,NC,nci,0,0,0,University of North Carolina Hospitals
+f-a94e118afe24,https://unitedgeneral.org,1,0,1,1,0,0,1,WA,missing,1,1,0,PeaceHealth United General Medical Center
+f-77da49e3bd60,https://usahealthsystem.com,1,0,1,1,1,0,1,AL,academic,1,1,0,USA Health University Hospital
+f-b40b918186fd,https://uscnorriscancer.usc.edu,1,0,1,1,0,1,1,CA,nci,1,1,0,USC Norris Comprehensive Cancer Center
+f-b0126c4706f7,https://utswmed.org,1,0,1,1,0,0,1,TX,nci,0,0,0,University of Texas Southwestern Medical Center
+f-4dc03a58c91f,https://vitruvianhealth.com,1,0,1,1,1,0,1,GA,large_community,1,1,0,Hamilton Medical Center
+f-65c3a342894c,https://walterreed.tricare.mil,1,0,1,1,1,1,1,MD,academic,0,0,0,Walter Reed National Military Medical Center
+f-eb64328917b0,https://wearememorial.com,1,0,1,1,0,0,1,MS,large_community,1,1,0,Memorial Hospital at Gulfport
+f-ae6596d0e0b5,https://weillcornell.org,1,0,1,1,1,0,1,NY,academic,1,1,0,New York Presbyterian Hospital - Weill Cornell Medical Center
+f-5b0161f5256f,https://wexnermedical.osu.edu,1,0,1,1,1,0,1,OH,nci,1,1,0,Ohio State University Wexner Medical Center
+f-c3695a423b32,https://wghealth.org,1,0,1,1,0,0,1,GA,large_community,1,1,0,WellStar West Georgia Medical Center
+f-32b12bc6f597,https://whidbeyhealth.org,1,0,1,1,0,0,1,WA,small_community,1,1,0,WhidbeyHealth
+f-32cb6632b71e,https://william-beaumont.tricare.mil,1,0,1,1,0,0,1,TX,small_community,0,0,0,William Beaumont Army Medical Center
+f-f58b490af6d1,https://williamsonhealth.org,1,0,1,1,0,0,1,TN,small_community,1,1,0,Williamson Medical Center
+f-7ebffb919e9d,https://winchesterhospital.org,1,0,1,1,0,0,1,MA,large_community,1,1,0,Winchester Hospital
+f-59f8bf8d90cd,https://wvuniversityhealthcare.com,1,0,1,1,0,0,1,WV,small_community,1,1,0,Berkeley Medical Center
+f-b8319d505b14,https://ww16.ssmdepaul.com,1,0,1,1,0,0,1,MO,large_community,1,1,0,SSM Health DePaul Hospital-St. Louis
+f-e74a6799570d,https://www.aahs.org,1,0,1,1,0,0,1,MD,large_community,1,1,0,Luminis Health Anne Arundel Medical Center
+f-9e0fea9d881b,https://www.adena.org,1,0,1,1,0,0,1,OH,large_community,1,1,0,Adena Regional Medical Center
+f-f58596dfe66b,https://www.affinityhealth.org,1,0,1,1,0,0,1,WI,large_community,0,0,0,Ascension Northeast Wisconsin Mercy Hospital
+f-79d6fda9e26e,https://www.alaskaregional.com,1,0,1,1,0,0,1,AK,small_community,1,1,0,Alaska Regional Hospital
+f-0b6a937da211,https://www.altru.org,1,0,1,1,0,0,1,ND,large_community,0,0,0,Altru Health System
+f-5b8edc3fccf7,https://www.amc.edu,1,0,1,1,0,0,1,NY,academic,1,1,0,Albany Medical Center
+f-98b6e3f4601a,https://www.arnothealth.org,1,0,1,1,1,0,1,NY,academic,1,1,0,Arnot Ogden Medical Center
+f-7c63cf86cd16,https://www.arrowheadregional.org,1,0,1,1,0,0,1,CA,academic,1,1,0,Arrowhead Regional Medical Center
+f-a483d8aa2dc4,https://www.asante.org,1,0,1,1,0,0,1,OR,large_community,1,1,0,Asante Rogue Regional Medical Center
+f-4716d9c19bc1,https://www.atlanticare.org,1,0,1,1,0,0,1,NJ,large_community,0,0,0,AtlantiCare Cancer Care Institute
+f-1d7a4decba29,https://www.atriumhealthfloydharbin.org,1,0,1,1,0,0,1,GA,small_community,1,1,0,Atrium Health Floyd
+f-975a62c3db87,https://www.augustahealth.com,1,0,1,1,0,0,1,VA,large_community,1,1,0,Augusta Health
+f-bc26c0f1babb,https://www.avmc.org,1,0,1,1,0,0,1,CA,large_community,1,1,0,Antelope Valley Hospital
+f-6c32a1abe6b4,https://www.azkrmc.com,1,0,1,1,0,0,1,AZ,large_community,1,1,0,Kingman Regional Medical Center
+f-05aceac68ed2,https://www.backushospital.org,1,0,1,1,0,0,1,CT,large_community,1,1,0,The William W. Backus Hospital
+f-3e5ebb7ec809,https://www.baptistcancercenter.com,1,0,1,1,0,0,1,TN,large_community,0,0,0,Baptist Cancer Center-Memphis-Humphreys
+f-5e591427c580,https://www.baptistfirst.org,1,0,1,1,0,0,1,AL,large_community,1,1,0,Baptist Medical Center South
+f-723ab3ca19ae,https://www.baptisthealthdeaconess.com,1,0,1,1,0,1,1,KY,small_community,1,1,0,"Baptist Health Deaconess Madisonville, Inc."
+f-8832388b3cb4,https://www.baptisthealthpaducah.com,1,0,1,1,0,0,1,KY,large_community,0,0,0,Baptist Health Paducah
+f-82e86c3d47d5,https://www.baptisthealthsystem.com,1,0,1,1,0,0,1,TX,large_community,0,0,0,Baptist Health System
+f-2f51c4ab82c1,https://www.baptistjax.com,1,0,1,1,1,0,1,FL,large_community,0,0,0,Baptist MD Anderson Cancer Center
+f-45f99a0e03cf,https://www.barnesjewish.org,1,0,1,1,0,0,1,MO,nci,1,1,0,Barnes-Jewish Hospital
+f-7a402dde7a49,https://www.bassett.org,1,0,1,1,0,0,1,NY,academic,1,1,0,Bassett Medical Center
+f-51deb2630ab3,https://www.bch.org,1,0,1,1,0,0,1,CO,large_community,1,1,0,Boulder Community Health
+f-27ac5b8565f7,https://www.bchdwv.org,1,0,1,1,0,0,1,KY,large_community,0,0,0,Gateway Regional Health System
+f-6d2ef40b7f35,https://www.bcm.edu,1,0,1,1,1,0,1,TX,nci,0,0,0,Dan L Duncan Comprehensive Cancer Center
+f-e64d528fde70,https://www.beaumonthospitals.com,1,0,1,1,0,0,1,MI,academic,1,1,0,Beaumont Health System
+f-d73430731c35,https://www.beebehealthcare.org,1,0,1,1,0,0,1,DE,large_community,0,0,0,Beebe Healthcare Specialty Surgical Hospital
+f-0076ecafa073,https://www.bellin.org,1,0,1,1,0,0,1,WI,large_community,1,1,0,Bellin Hospital
+f-4f112ba1bb13,https://www.bergerhealth.com,1,0,1,1,0,0,1,OH,small_community,1,1,0,OhioHealth Berger Hospital
+f-231082a2a63f,https://www.berkshirehealthsystems.org,1,0,1,1,0,0,1,MA,academic,1,1,0,Berkshire Medical Center
+f-b5699650d5f3,https://www.billingsclinic.com,1,0,1,1,0,0,1,MT,large_community,0,0,0,Billings Clinic
+f-865333f58f34,https://www.blessinghealth.org,1,0,1,1,1,0,1,IL,large_community,1,1,0,Blessing Hospital
+f-1e339e504df2,https://www.bmc.org,1,0,1,1,0,0,1,MA,academic,1,1,0,Boston Medical Center
+f-04ef3d544f7c,https://www.bmchealthsystem.org,1,0,1,1,0,0,1,MA,academic,0,0,0,St. Elizabeth's Medical Center
+f-ddb1113d5d3c,https://www.bmhsc.org,1,0,1,1,0,0,1,SC,small_community,1,1,0,Beaufort Memorial Hospital
+f-9849978ed92f,https://www.botsfordsystem.org,1,0,1,1,0,0,1,MI,academic,1,1,0,Corewell Health Farmington Hills Hospital
+f-ddc2e9b83e48,https://www.brgeneral.org,1,0,1,1,0,0,1,LA,academic,1,1,0,Baton Rouge General Medical Center
+f-79761ae5771a,https://www.bridgeporthospital.org,1,0,1,1,0,0,1,CT,academic,1,1,0,Bridgeport Hospital
+f-18dd087b119c,https://www.bronsonbattlecreek.com,1,0,1,1,0,0,1,MI,large_community,1,1,0,Bronson Battle Creek Hospital
+f-d5c9f02dbd71,https://www.browardhealth.org,1,0,1,1,1,0,1,FL,large_community,1,1,0,Broward Health Medical Center
+f-28b34d9326d1,https://www.bryanhealth.com,1,0,1,1,0,0,1,NE,large_community,1,1,0,Bryan Medical Center
+f-d5ffb0d63344,https://www.cabellhuntington.org,1,0,1,1,0,0,1,WV,missing,1,1,0,Cabell Huntington Hospital
+f-8b83bfb5ab55,https://www.calverthealthmedicine.org,1,0,1,1,0,1,1,MD,small_community,1,1,0,CalvertHealth Medical Center
+f-2b57b1cedebc,https://www.camc.org,1,0,1,1,0,0,1,WV,academic,0,0,0,CAMC Cancer Center
+f-56944d310747,https://www.cancer.northwestern.edu,1,0,1,1,1,0,1,IL,nci,1,1,0,Northwestern Memorial Hospital
+f-6a2968ced435,https://www.cantonmercy.com,1,0,1,1,0,0,1,OH,large_community,0,0,0,Cleveland Clinic Mercy Hospital
+f-c68366f01601,https://www.capefearvalley.com,1,0,1,1,0,0,1,NC,academic,1,1,0,Cape Fear Valley Medical Center
+f-d7be0f091b5c,https://www.capitalhealth.org,1,0,1,1,0,0,1,NJ,large_community,1,1,0,Capital Health Medical Center- Hopewell
+f-16d177185441,https://www.carenewengland.org,1,0,1,1,1,0,1,RI,academic,1,1,0,Women & Infants Hospital of Rhode Island
+f-fabcce387915,https://www.carepointhealth.org,1,0,1,1,0,0,1,NJ,academic,1,1,0,CarePoint Health Bayonne Medical Center
+f-683293010bbb,https://www.carilionclinic.org,1,0,1,1,0,0,1,VA,missing,1,1,0,Carilion Roanoke Memorial Hospital
+f-c4ababb82f58,https://www.carolinashospital.com,1,0,1,1,0,0,1,SC,missing,0,0,0,MUSC Health Integrated Network Cancer Program
+f-2f5ab63e0b9f,https://www.cayugamed.org,1,0,1,1,0,0,1,NY,academic,1,1,0,Cayuga Medical Center at Ithaca
+f-a8c57f120bb7,https://www.cchealth.org,1,0,1,1,1,0,1,CA,small_community,1,1,0,Contra Costa Regional Medical Center
+f-07b39ce511ac,https://www.cchosp.com,1,0,1,1,0,0,1,PA,large_community,1,1,0,Chester County Hospital
+f-cd1754791c9c,https://www.cedars-sinai.edu,1,0,1,1,1,0,1,CA,academic,1,1,0,Cedars-Sinai Medical Center
+f-17771a3566af,https://www.centegra.org,1,0,1,1,1,0,1,IL,large_community,1,1,0,Northwestern Medicine McHenry
+f-6bd0f0a31f58,https://www.centracare.com,1,0,1,1,0,0,1,MN,large_community,1,1,0,CentraCare - St. Cloud Hospital
+f-8bd828c4e84e,https://www.centrahealth.com,1,0,1,1,0,0,1,VA,large_community,1,1,0,Centra Lynchburg General Hospital
+f-c77452ba6108,https://www.centralfloridahealth.org,1,0,1,1,0,0,1,FL,large_community,0,0,0,Central Florida Health
+f-b1f64d6e19b0,https://www.challiance.org,1,0,1,1,0,1,1,MA,academic,1,1,0,Cambridge Health Alliance
+f-4c8d1d4852d8,https://www.chartercare.org,1,0,1,1,0,0,1,RI,academic,1,1,0,Roger Williams Medical Center
+f-747ec2659505,https://www.chisaintjosephhealthpartners.org,1,0,1,1,0,1,1,KY,large_community,1,1,0,CHI Saint Joseph Health
+f-6c8515352518,https://www.chistalexiushealth.org,1,0,1,1,1,0,1,ND,large_community,1,1,0,CHI St. Alexius Health Bismarck
+f-893a42625dbf,https://www.cincinnatichildrens.org,1,0,1,1,0,0,1,OH,descriptive,1,1,0,Cincinnati Children's Hospital Medical Center
+f-5b029a33679a,https://www.cityofhope.org,1,0,1,1,0,0,1,CA,nci,1,1,0,City of Hope's Helford Clinical Research Hospital
+f-1444357c82bf,https://www.clevelandregional.org,1,0,1,1,0,0,1,NC,large_community,1,1,0,Atrium Health-Cleveland
+f-c0c762fcac09,https://www.cmhc.org,1,0,1,1,1,0,1,ME,large_community,1,1,0,Central Maine Medical Center
+f-eafe2b2356a4,https://www.coffeeregional.org,1,0,1,1,0,0,1,GA,small_community,1,1,0,Coffee Regional Medical Center
+f-0744c7d2c122,https://www.communitymedical.org,1,0,1,1,1,0,1,CA,academic,1,1,0,Clovis Community Medical Center
+f-51fc7a01df75,https://www.concordhospital.org,1,0,1,1,0,0,1,NH,large_community,1,1,0,Concord Hospital
+f-9252b36d5ecd,https://www.confluencehealth.org,1,0,1,1,0,0,1,WA,large_community,1,1,0,Confluence Health/Central Washington Hospital
+f-d01874322f3b,https://www.conwaymedicalcenter.com,1,0,1,1,1,0,1,SC,large_community,1,1,0,Conway Medical Center
+f-bb926b45439e,https://www.cookchildrens.org,1,0,1,1,0,0,1,TX,descriptive,1,1,0,Cook Children's Medical Center
+f-90687eec6705,https://www.cooperhealth.org,1,0,1,1,0,0,1,NJ,academic,1,1,0,Cooper University Health Care
+f-d04c48761bcd,https://www.covenanthealthcare.com,1,0,1,1,0,0,1,MI,large_community,0,0,0,Covenant HealthCare
+f-d21659735543,https://www.crh.org,1,0,1,1,0,0,1,IN,large_community,1,1,0,Columbus Regional Hospital
+f-5e1e9cf48b1e,https://www.crmcny.org,1,0,1,1,0,0,1,NY,large_community,1,1,0,"Garnet Health Medical Center - Catskills, Harris Campus"
+f-9408a4396a28,https://www.ctrc.net,1,0,1,1,0,0,1,TX,nci,0,0,0,Mays Cancer Center at UT Health San Antonio
+f-169ed30c0a6f,https://www.cuyunamed.org,1,0,1,1,0,0,1,MN,small_community,1,1,0,Cuyuna Regional Medical Center
+f-9a15481391e7,https://www.dana-farber.org,1,0,1,1,0,0,1,MA,nci,1,1,0,Dana-Farber Cancer Institute
+f-acfed98da876,https://www.dartmouth-hitchcock.org,1,0,1,1,0,0,1,NH,nci,0,0,0,Dartmouth-Hitchcock Medical Center
+f-59498fd5f692,https://www.dchsystem.com,1,0,1,1,1,0,1,AL,large_community,1,1,0,DCH Regional Medical Center
+f-cd7925e7ed12,https://www.delraymedicalctr.com,1,0,1,1,0,0,1,FL,large_community,1,1,0,Delray Medical Center
+f-99b1b1c88a38,https://www.desertregional.com,1,0,1,1,1,0,1,CA,large_community,1,1,0,Desert Regional Medical Center
+f-cea9a0020713,https://www.dmc-modesto.com,1,0,1,1,0,0,1,CA,large_community,1,1,0,Doctors Medical Center of Modesto
+f-d4111ccc25da,https://www.doctors-hospital.net,1,0,1,1,0,0,1,GA,large_community,1,1,0,Doctors Hospital of Augusta
+f-49309eb519d1,https://www.doylestownhealth.org,1,0,1,1,0,0,1,PA,large_community,1,1,0,Doylestown Health
+f-ec8f64bbdf79,https://www.druid-project.eu,1,0,1,1,0,0,1,NC,small_community,1,1,0,UNC Health Lenoir
+f-75068a2af1ea,https://www.eastalabamahealth.org,1,0,1,1,0,0,1,AL,large_community,1,1,0,East Alabama Medical Center
+f-2335862367d8,https://www.ebaptisthealthcare.org,1,0,1,1,0,0,1,FL,large_community,0,0,0,Baptist Hospital
+f-8655bf9af699,https://www.ecmc.edu,1,0,1,1,0,0,1,NY,academic,1,1,0,Erie County Medical Center
+f-9931416dc35a,https://www.elliothospital.org,1,0,1,1,0,0,1,NH,large_community,1,1,0,Elliot Hospital
+f-5d7bd95e9c27,https://www.englewoodhealth.org,1,0,1,1,0,0,1,NJ,large_community,1,1,0,Englewood Health
+f-c161b2b74ed8,https://www.enloe.org,1,0,1,1,0,0,1,CA,large_community,0,0,0,Enloe Medical Center
+f-d591014eca75,https://www.erlanger.org,1,0,1,1,0,0,1,TN,academic,1,1,0,Erlanger Medical Center
+f-f3ae1a9edf57,https://www.evergreenhealth.com,1,0,1,1,0,0,1,WA,large_community,1,1,0,EvergreenHealth
+f-7c49c12f2933,https://www.faith.health,1,0,1,1,0,0,1,NE,small_community,1,1,0,Faith Regional Health Services
+f-7459136b303d,https://www.faxtonstlukes.com,1,0,1,1,0,0,1,NY,large_community,0,0,0,Faxton St. Luke's Healthcare
+f-5526e90db90a,https://www.firelands.com,1,0,1,1,0,0,1,OH,small_community,1,1,0,Firelands Regional Health System
+f-7282fcc1a1b4,https://www.firsthealth.org,1,0,1,1,0,0,1,NC,large_community,1,1,0,FirstHealth Moore Regional Hospital
+f-90c3bdcd0c27,https://www.fishertitus.org,1,0,1,1,0,0,1,OH,small_community,1,1,0,Fisher-Titus Medical Center
+f-704fd8961eee,https://www.flaglerhospital.org,1,0,1,1,0,0,1,FL,large_community,1,1,0,Flagler Hospital
+f-7446372d289d,https://www.floridahospital.com,1,0,1,1,1,0,1,FL,large_community,1,1,0,Advent Health Daytona Beach
+f-5824a0fcf118,https://www.fmchealth.org,1,0,1,1,0,0,1,OH,small_community,1,1,0,Fairfield Medical Center
+f-f696643c0d6b,https://www.fmolhs.org,1,0,1,1,1,0,1,LA,academic,1,1,0,Our Lady of the Lake Regional Medical Center
+f-c11f080aac9e,https://www.foundationhealth.org,1,0,1,1,0,0,1,AK,small_community,1,1,0,Fairbanks Memorial Hospital
+f-cb22b977fb4f,https://www.foxchase.org,1,0,1,1,0,0,1,PA,nci,1,1,0,Fox Chase Cancer Center
+f-1e35b5573319,https://www.frederickhealth.org,1,0,1,1,1,0,1,MD,large_community,1,1,0,Frederick Health
+f-2df918cf76c5,https://www.fredhutch.org,1,0,1,1,0,0,1,WA,nci,1,1,0,Fred Hutchinson Cancer Center
+f-beb00e90c74f,https://www.froedtert.com,1,0,1,1,1,0,1,WI,academic,0,0,0,Froedtert and the Medical College of Wisconsin Froedtert Hospital
+f-1a0c3244f1aa,https://www.froedtertsouth.com,1,0,1,1,0,0,1,WI,small_community,1,1,0,Froedtert Pleasant Prairie Hospital
+f-444ce839df7d,https://www.gbmc.org,1,0,1,1,0,0,1,MD,large_community,1,1,0,Greater Baltimore Medical Center
+f-36d7f8e73bad,https://www.genesishcs.org,1,0,1,1,0,0,1,OH,large_community,1,1,0,Genesis HealthCare System
+f-a1acb8dc165c,https://www.glendaleadventist.com,1,0,1,1,0,0,1,CA,large_community,1,1,0,Adventist Health Glendale
+f-2eb1bca70dc4,https://www.goodsamaritanmc.com,1,0,1,1,0,0,1,FL,large_community,1,1,0,Good Samaritan Medical Center
+f-1d0763c33052,https://www.goodsamsanjose.com,1,0,1,1,0,0,1,CA,large_community,1,1,0,Good Samaritan Hospital
+f-c308cfb8a787,https://www.gordonhospital.com,1,0,1,1,0,0,1,GA,small_community,1,1,0,AdventHealth Gordon
+f-d03f138e3670,https://www.gprmc.com,1,0,1,1,0,0,1,NE,small_community,1,1,0,Great Plains Health
+f-28d2f2f98e60,https://www.gradyhealth.org,1,0,1,1,0,0,1,GA,academic,0,0,0,Grady Health System
+f-b2e812c8c99b,https://www.griffinhospitalbariatrics.com,1,0,1,1,0,0,1,CT,academic,1,1,0,Griffin Hospital
+f-4fd2b91a9ad8,https://www.gundersenhealth.org,1,0,1,1,0,0,1,WI,large_community,1,1,0,Gundersen Lutheran Medical Center
+f-fca499bf4808,https://www.hancockhealth.org,1,0,1,1,0,1,1,IN,small_community,1,1,0,Hancock Regional Hospital
+f-c351c8a33068,https://www.hannibalregional.org,1,0,1,1,1,0,1,MO,small_community,1,1,0,Hannibal Regional Hospital
+f-9565730cd1d7,https://www.harbor-uclatrauma.org,1,0,1,1,0,0,1,CA,academic,1,1,0,Harbor-UCLA Medical Center
+f-70362db4e065,https://www.harrishealth.org,1,0,1,1,0,0,1,TX,academic,0,0,0,Ben Taub Hospital
+f-dcf98e11c3d8,https://www.hbmc.org,1,0,1,1,0,1,1,HI,small_community,1,1,0,Hilo Medical Center
+f-a5502129f8b0,https://www.hcahealthcare.com,1,0,1,1,1,0,1,FL,academic,1,1,0,HCA Florida Ocala Hospital
+f-cf51fef10bf9,https://www.hcc.musc.edu,1,0,1,1,0,0,1,SC,nci,1,1,0,MUSC Health of Medical University of South Carolina
+f-13d384740f8a,https://www.hendricks.org,1,0,1,1,0,0,1,IN,large_community,1,1,0,Hendricks Regional Health
+f-d4e36d0a7d13,https://www.hennepinhealthcare.org,1,0,1,1,0,0,1,MN,academic,0,0,0,Hennepin Healthcare
+f-391170242dbd,https://www.highpointhealthsystem.com,1,0,1,1,1,0,1,TN,large_community,1,1,0,HighPoint Health- Sumner with Ascension Saint Thomas
+f-4672fca0a272,https://www.holy-cross.com,1,0,1,1,0,0,1,FL,academic,1,1,0,Holy Cross Hospital
+f-823539ea5af0,https://www.holycrosshealth.org,1,0,1,1,0,0,1,MD,large_community,1,1,0,Holy Cross Hospital
+f-a0802f03d4af,https://www.holycrosshospital.org,1,0,1,1,0,0,1,IL,missing,0,0,0,Sinai Chicago
+f-edb604fe6162,https://www.holyname.org,1,0,1,1,1,0,1,NJ,large_community,1,1,0,Holy Name Medical Center
+f-d7d3470ecd1c,https://www.holyokehealth.com,1,0,1,1,0,0,1,MA,small_community,1,1,0,Holyoke Medical Center
+f-f018b6f7d86c,https://www.holzer.org,1,0,1,1,0,0,1,OH,small_community,1,1,0,Holzer Medical Center
+f-79abdac1e43e,https://www.hunterdonhealth.org,1,0,1,1,0,0,1,NJ,large_community,1,1,0,Hunterdon Healthcare
+f-3f7897c8f424,https://www.huntingtonhospital.com,1,0,1,1,0,0,1,CA,large_community,1,1,0,Huntington Hospital
+f-f59e9bd6022a,https://www.huntsvillehospital.org,1,0,1,1,0,0,1,AL,large_community,1,1,0,Huntsville Hospital
+f-7c999753de38,https://www.iredellhealth.org,1,0,1,1,0,0,1,NC,small_community,1,1,0,Iredell Memorial Hospital
+f-ca1198f9babd,https://www.irmc.org,1,0,1,1,0,0,1,PA,small_community,1,1,0,Indiana Regional Medical Center
+f-a4e68ed6a15d,https://www.jdch.com,1,0,1,1,0,0,1,FL,large_community,1,1,0,Memorial Regional Hospital
+f-f589dcf45bb2,https://www.jmh.org,1,0,1,1,0,0,1,VA,academic,1,1,0,Johnston Memorial Hospital
+f-e87ab45b32d6,https://www.johnmuirhealth.com,1,0,1,1,0,0,1,CA,large_community,1,1,0,"John Muir Medical Center, Walnut Creek"
+f-e472b2e34aeb,https://www.jpshealthnet.org,1,0,1,1,0,0,1,TX,academic,1,1,0,JPS Health Network
+f-34b1d162eb2a,https://www.jupitermed.com,1,0,1,1,0,0,1,FL,large_community,1,1,0,Jupiter Medical Center
+f-275c3159b3ea,https://www.kansashealthsystem.com,1,0,1,1,0,0,1,KS,nci,1,1,0,The University of Kansas Hospital
+f-1a10f53ac5db,https://www.karmanos.org,1,0,1,1,0,0,1,MI,nci,0,0,0,The Barbara Ann Karmanos Cancer Institute
+f-ac3399409ad5,https://www.kch.org,1,0,1,1,0,0,1,OH,small_community,1,1,0,Knox Community Hospital
+f-b1d738021662,https://www.kentri.org,1,0,1,1,0,0,1,RI,academic,1,1,0,Kent Hospital
+f-3450ed368b99,https://www.kernmedical.com,1,0,1,1,0,0,1,CA,academic,1,1,0,Kern Medical
+f-b9f76ee46591,https://www.kh.org,1,0,1,1,0,0,1,ID,large_community,1,1,0,Kootenai Health
+f-84b90dbe9333,https://www.kuakini.org,1,0,1,1,0,0,1,HI,small_community,1,1,0,Kuakini Medical Center
+f-ed7803ae6d9d,https://www.lahey.org,1,0,1,1,0,0,1,MA,academic,1,1,0,Lahey Hospital & Medical Center
+f-1755e7547408,https://www.lakecumberlandhospital.com,1,0,1,1,0,0,1,KY,small_community,1,1,0,Lake Cumberland Regional Hospital
+f-ec827780a5aa,https://www.lcmchealth.org,1,0,1,1,0,0,1,LA,academic,0,0,0,Tulane Health System
+f-e5e7a4636fe5,https://www.lcmh.com,1,0,1,1,0,0,1,LA,large_community,1,1,0,Lake Charles Memorial Hospital
+f-d6bd463d9c4b,https://www.leesburgregional.org,1,0,1,1,0,0,1,FL,large_community,0,0,0,Leesburg Regional Medical Center
+f-92cc332a08de,https://www.leevercancercenter.org,1,0,1,1,0,0,1,CT,small_community,1,1,0,Waterbury Hospital
+f-5ee5a560797e,https://www.limamemorial.org,1,0,1,1,0,0,1,OH,small_community,1,1,0,Lima Memorial Health System
+f-86e3267375e0,https://www.lmh.org,1,0,1,1,0,0,1,KS,large_community,1,1,0,LMH Health
+f-cda14bed50df,https://www.lmhealth.org,1,0,1,1,0,0,1,OH,large_community,1,1,0,Licking Memorial Hospital
+f-38431ccab93f,https://www.lmhospital.org,1,0,1,1,0,0,1,CT,large_community,0,0,0,Smilow Cancer Hospital Care Center - Waterford
+f-2127d921c523,https://www.logan.org,1,0,1,1,1,0,1,MT,small_community,1,1,0,Logan Health
+f-05b939fcb5d8,https://www.losrobleshospital.com,1,0,1,1,0,0,1,CA,academic,1,1,0,Los Robles Hospital and Medical Center
+f-d7cf2ac1c23e,https://www.loyolamedicine.org,1,0,1,1,0,0,1,IL,academic,1,1,0,Loyola University Medical Center
+f-48e3595b0c54,https://www.lsuhospitals.org,1,0,1,1,1,0,1,LA,academic,1,1,0,Ochsner University Hospital & Clinics
+f-d700630aa645,https://www.lutheranhospital.com,1,0,1,1,1,0,1,IN,large_community,1,1,0,Lutheran Hospital of Indiana
+f-3f8e2f939557,https://www.mainegeneral.org,1,0,1,1,0,0,1,ME,large_community,1,1,0,MaineGeneral Medical Center
+f-4f65d61abe74,https://www.manchestermemorialhospital.org,1,0,1,1,0,0,1,CT,large_community,1,1,0,Manchester Memorial Hospital
+f-0b311de7129f,https://www.mariaparham.com,1,0,1,1,0,1,1,NC,small_community,0,0,0,Maria Parham Health
+f-622e79caec80,https://www.marshallmedical.org,1,0,1,1,0,0,1,CA,small_community,1,1,0,Marshall Medical Center
+f-9d7d3b9ca294,https://www.marshfieldclinic.org,1,0,1,1,1,0,1,WI,large_community,1,1,0,Marshfield Medical Center
+f-71c25358eb47,https://www.marymount.com,1,0,1,1,0,0,1,KY,large_community,0,0,0,Marymount Medical Center
+f-60680e3be72c,https://www.marywashingtonhealthcare.com,1,0,1,1,0,0,1,VA,large_community,1,1,0,Mary Washington Hospital
+f-c23473cb4eb5,https://www.matherhospital.org,1,0,1,1,0,0,1,NY,academic,1,1,0,Mather Hospital
+f-fb448f669aad,https://www.mauryregional.com,1,0,1,1,1,0,1,TN,large_community,1,1,0,Maury Regional Medical Center
+f-c63babf312c9,https://www.mcleodhealth.org,1,0,1,1,0,0,1,SC,large_community,1,1,0,McLeod Regional Medical Center
+f-aa0ebf2d2b2c,https://www.mdanderson.org,1,0,1,1,0,0,1,TX,nci,1,1,0,University of Texas MD Anderson Cancer Center
+f-5b60fa459c00,https://www.meadowviewregional.com,1,0,1,1,0,0,1,KY,small_community,1,1,0,Meadowview Regional Medical Center
+f-28228e3be1a1,https://www.med.navy.mil,1,0,1,1,1,0,1,VA,small_community,0,0,0,Naval Medical Center
+f-fba6612773f5,https://www.memorialhealth.com,1,0,1,1,1,0,1,GA,academic,1,1,0,Memorial Health University Medical Center
+f-14e1f48f668c,https://www.mercycare.org,1,0,1,1,0,0,1,IA,large_community,1,1,0,Mercy Medical Center - Cedar Rapids
+f-48f3e1de355d,https://www.mercycares.com,1,0,1,1,0,0,1,MA,large_community,1,1,0,Mercy Medical Center
+f-119024ff6d07,https://www.mercygeneral.org,1,0,1,1,0,0,1,CA,large_community,1,1,0,Mercy General Hospital
+f-2fba4ce04991,https://www.meritushealth.com,1,0,1,1,0,0,1,MD,large_community,1,1,0,Meritus Health
+f-4196e1c6c2c3,https://www.methodisthealth.org,1,0,1,1,0,0,1,TN,academic,1,1,0,Methodist Healthcare Memphis Hospitals
+f-fcc5dbe1370d,https://www.methodisthospitals.org,1,0,1,1,0,0,1,IN,small_community,1,1,0,"Methodist Hospitals, Inc"
+f-5a23d291e4da,https://www.metrohealth.org,1,0,1,1,0,0,1,OH,academic,1,1,0,MetroHealth Medical Center
+f-dc099abcad3f,https://www.mgh.net,1,0,1,1,0,0,1,IN,small_community,1,1,0,Marion General Hospital
+f-736e96616dc2,https://www.mgmc.org,1,0,1,1,0,0,1,IA,large_community,1,1,0,Mary Greeley Medical Center
+f-92e89360175f,https://www.mhsystem.org,1,0,1,1,0,0,1,OH,large_community,1,1,0,Marietta Memorial Hospital
+f-d690706e974e,https://www.midhosp.org,1,0,1,1,0,0,1,CT,large_community,1,1,0,Middlesex Health
+f-03ce0eeb12c0,https://www.milfordregional.com,1,0,1,1,0,0,1,MA,large_community,1,1,0,Milford Regional Medical Center
+f-1d8a134e6e60,https://www.missionhealth.org,1,0,1,1,0,0,1,NC,large_community,1,1,0,Mission Hospital
+f-ecfc7eed8ebc,https://www.mmclc.org,1,0,1,1,0,0,1,NM,large_community,1,1,0,Memorial Medical Center
+f-ee3221925884,https://www.mmhealth.org,1,0,1,1,0,0,1,IN,small_community,1,1,0,Margaret Mary Health
+f-0d9ee3dcdfba,https://www.moffitt.org,1,0,1,1,0,0,1,FL,nci,1,1,0,H. Lee Moffitt Cancer Center and Research Institute
+f-a9c224ed7d19,https://www.monhealth.com,1,0,1,1,0,0,1,WV,large_community,1,1,0,Mon Health Medical Center
+f-b2d419acf2e7,https://www.montagehealth.org,1,0,1,1,0,0,1,CA,large_community,1,1,0,Community Hospital of the Monterey Peninsula
+f-82df7fbdc09d,https://www.montefioreslc.org,1,0,1,1,0,0,1,NY,small_community,1,1,0,St. Luke's - Cornwall Hospital
+f-2faf2a4232eb,https://www.montgomerygeneral.com,1,0,1,1,0,0,1,MD,large_community,1,1,0,MedStar Montgomery Medical Center
+f-2ead9d532aca,https://www.mountcarmelhealth.com,1,0,1,1,0,0,1,OH,large_community,0,0,0,Mount Carmel Health
+f-20be8991bbaa,https://www.mskcc.org,1,0,1,1,0,0,1,NY,nci,0,0,0,Memorial Sloan-Kettering Cancer Center
+f-30992bd618d7,https://www.msmc.com,1,0,1,1,0,0,1,FL,academic,1,1,0,Mount Sinai Medical Center
+f-cd993b11f027,https://www.muhealth.org,1,0,1,1,1,0,1,MO,academic,1,1,0,University of Missouri Health Care
+f-d0f0c90c0845,https://www.munsonhealthcare.org,1,0,1,1,1,0,1,MI,large_community,1,1,0,Munson Medical Center
+f-19be131291d4,https://www.murrayhospital.org,1,0,1,1,0,0,1,KY,small_community,1,1,0,Murray-Calloway County Hospital
+f-ac2a83add50e,https://www.myforrest.org,1,0,1,1,0,0,1,MS,large_community,1,1,0,Forrest General Hospital
+f-ad947772cd02,https://www.mymarinhealth.org,1,0,1,1,1,0,1,CA,large_community,1,1,0,MarinHealth Medical Center
+f-a833fed6b88b,https://www.mymhp.org,1,0,1,1,0,0,1,IN,small_community,1,1,0,Major Hospital
+f-db9a8aeaf948,https://www.mymlc.com,1,0,1,1,0,0,1,MO,large_community,1,1,0,Mosaic Life Care at St. Joseph - Medical Center
+f-eb20b87f1d31,https://www.nanticoke.org,1,0,1,1,0,0,1,DE,missing,1,1,0,TidalHealth Nanticoke
+f-2d833bcd6403,https://www.nashunchealthcare.org,1,0,1,1,0,0,1,NC,large_community,1,1,0,Nash UNC Health Care
+f-fc41bab4911f,https://www.nationwidechildrens.org,1,0,1,1,0,0,1,OH,descriptive,1,1,0,Nationwide Children's Hospital
+f-fba103bf7ea9,https://www.nch.org,1,0,1,1,0,0,1,IL,large_community,1,1,0,Northwest Community Healthcare
+f-4c886d507395,https://www.nebraskamed.com,1,0,1,1,0,0,1,NE,nci,1,1,0,Nebraska Medicine - Nebraska Medical Center
+f-52e3ce0896c8,https://www.nemours.org,1,0,1,1,0,0,1,DE,descriptive,1,1,0,"Nemours Children's Hospital, Delaware"
+f-2cce907c6a91,https://www.nghs.com,1,0,1,1,0,0,1,GA,academic,1,1,0,Northeast Georgia Medical Center
+f-b1be6570a8d5,https://www.nicklauschildrens.org,1,0,1,1,0,0,1,FL,descriptive,1,1,0,Nicklaus Children's Hospital
+f-23eebda63f67,https://www.nkchealth.org,1,0,1,1,0,0,1,MO,large_community,0,0,0,North Kansas City Hospital
+f-20dd28aa4905,https://www.nmhs.net,1,0,1,1,0,0,1,MS,large_community,1,1,0,North Mississippi Medical Center
+f-4ad3d25301b7,https://www.northbay.org,1,0,1,1,1,0,1,CA,large_community,1,1,0,NorthBay Medical Center
+f-a9912a48b7d3,https://www.northfieldhospital.org,1,0,1,1,0,0,1,MN,small_community,1,1,0,Northfield Hospital and Clinics
+f-4b6bc06cffbd,https://www.northwesternmedicalcenter.org,1,0,1,1,0,1,1,VT,small_community,1,1,0,Northwestern Medical Center
+f-5b9c362e1a8c,https://www.nyackhospital.org,1,0,1,1,0,0,1,NY,large_community,1,1,0,Montefiore Nyack Hospital
+f-89aaade004ca,https://www.nyc.gov,1,0,1,1,0,0,1,NY,small_community,0,0,0,NYC Health + Hospitals/Jacobi
+f-5dba4f8db77e,https://www.nycbariatrics.com,1,0,1,1,0,0,1,NY,academic,1,1,0,Lenox Hill Hospital
+f-4f9909046249,https://www.ohsu.edu,1,0,1,1,1,0,1,OR,nci,0,0,0,Oregon Health & Science University
+f-8e32c23bbc09,https://www.olympicmedical.org,1,0,1,1,0,0,1,WA,large_community,1,1,0,Olympic Medical Center
+f-2d07c063fa39,https://www.onslow.org,1,0,1,1,0,0,1,NC,small_community,1,1,0,Onslow Memorial Hospital
+f-033ea3cfc562,https://www.opelousasgeneral.com,1,0,1,1,0,0,1,LA,small_community,1,1,0,Opelousas General Health System
+f-b1dcade864fb,https://www.orlandohealthcancer.com,1,0,1,1,0,0,1,FL,academic,1,1,0,Orlando Health Orlando Regional Medical Center
+f-56aff747d684,https://www.ouhealth.com,1,0,1,1,0,0,1,OK,nci,1,1,0,OU Health - University of Oklahoma Medical Center
+f-84a83b87230a,https://www.outerbankshealth.org,1,0,1,1,0,0,1,NC,small_community,1,1,0,The Outer Banks Hospital
+f-6c18dc1ddc89,https://www.overlakehospital.org,1,0,1,1,0,0,1,WA,large_community,1,1,0,Overlake Medical Center and Clinics
+f-98902b8aeebd,https://www.owensborohealth.org,1,0,1,1,0,0,1,KY,large_community,1,1,0,Owensboro Health Regional Hospital
+f-cee36480d288,https://www.pardeehospital.org,1,0,1,1,0,0,1,NC,large_community,0,0,0,Pardee UNC Health Care
+f-f4cc530788db,https://www.parklandhealth.org,1,0,1,1,0,0,1,TX,academic,1,1,0,Parkland Memorial Hospital
+f-c7d820575b60,https://www.parkridgehealth.com,1,0,1,1,0,0,1,TN,small_community,1,1,0,Parkridge Medical Center
+f-7eaf6d86f117,https://www.parkview.com,1,0,1,1,0,0,1,IN,large_community,1,1,0,Parkview Regional Medical Center
+f-fe9072f62e7e,https://www.parrishhealthcare.com,1,0,1,1,0,1,1,FL,small_community,1,1,0,Parrish Medical Center
+f-d2f2da20a1b1,https://www.pchonline.org,1,0,1,1,0,0,1,WV,small_community,1,1,0,Princeton Community Hospital
+f-12ca9864f011,https://www.pchosp.org,1,0,1,1,0,0,1,IN,small_community,1,1,0,Putnam County Hospital
+f-f7bd5ffc50ee,https://www.penncancer.org,1,0,1,1,0,0,1,PA,academic,1,1,0,Pennsylvania Hospital
+f-33fa243c2f9a,https://www.pennstatehealth.org,1,0,1,1,1,0,1,PA,academic,1,1,0,Penn State Milton S. Hershey Medical Center
+f-2e68ec93dd4b,https://www.phs.org,1,0,1,1,0,0,1,NM,large_community,1,1,0,Presbyterian Hospital
+f-9cec02ff0016,https://www.piedmontcancerinstitute.com,1,0,1,1,0,1,1,GA,large_community,0,0,0,Piedmont Cancer Network
+f-3a52397de57e,https://www.pihhealth.org,1,0,1,1,0,0,1,CA,large_community,1,1,0,PIH Health Hospital - Whittier
+f-fcb972ea4e84,https://www.pmcky.org,1,0,1,1,0,0,1,KY,large_community,1,1,0,"Pikeville Medical Center, Inc."
+f-fbfdc73dad31,https://www.portsmouthhospital.com,1,0,1,1,0,0,1,NH,academic,1,1,0,Portsmouth Regional Hospital
+f-b5fda92795da,https://www.powershealth.org,1,0,1,1,1,0,1,IN,large_community,1,1,0,St. Mary Medical Center
+f-9c3a447f8b92,https://www.princetonhcs.org,1,0,1,1,0,0,1,NJ,large_community,1,1,0,Penn Medicine Princeton Medical Center
+f-91147925c044,https://www.pvhmc.org,1,0,1,1,0,0,1,CA,large_community,1,1,0,Pomona Valley Hospital Medical Center
+f-7d430ed7ae36,https://www.queens.org,1,0,1,1,0,0,1,HI,academic,1,1,0,The Queen's Medical Center
+f-62234a980d58,https://www.range.fairview.org,1,0,1,1,0,0,1,MN,large_community,0,0,0,Fairview Range Medical Center
+f-1bd666974c92,https://www.rapidesregional.com,1,0,1,1,0,0,1,LA,small_community,1,1,0,Rapides Regional Medical Center
+f-8fed36273d48,https://www.redlandshospital.org,1,0,1,1,0,0,1,CA,large_community,1,1,0,Redlands Community Hospital
+f-20572d85f51d,https://www.regionalonehealth.org,1,0,1,1,0,0,1,TN,academic,1,1,0,Regional One Health
+f-faa58bea844c,https://www.renown.org,1,0,1,1,0,0,1,NV,large_community,1,1,0,Renown Regional Medical Center
+f-a7177c9f746e,https://www.rexhealth.com,1,0,1,1,0,0,1,NC,large_community,1,1,0,Rex Hospital
+f-0849189dae81,https://www.riversidecommunityhospital.com,1,0,1,1,0,0,1,CA,academic,1,1,0,Riverside Community Hospital
+f-ac58887435a6,https://www.riversidehealthcare.org,1,0,1,1,0,1,1,IL,small_community,1,1,0,Riverside Medical Center
+f-0f3535f57e0e,https://www.rmhonline.com,1,0,1,1,0,0,1,VA,large_community,1,1,0,Sentara RMH Medical Center
+f-dfe011e01ab5,https://www.rockcastleregional.org,1,0,1,1,0,1,1,KY,small_community,1,1,0,Rockcastle Regional Hospital and Respiratory Care Center
+f-91d250b7bfe7,https://www.roswellpark.org,1,0,1,1,0,0,1,NY,nci,0,0,0,Roswell Park Comprehensive Cancer Center
+f-77ebb0e07a09,https://www.rsfh.com,1,0,1,1,0,0,1,SC,large_community,1,1,0,Roper Hospital
+f-5943aaad3708,https://www.ruhealth.org,1,0,1,1,1,0,1,CA,large_community,1,1,0,Riverside University Health System-Medical Center
+f-83047d417199,https://www.rwhs.org,1,0,1,1,0,0,1,NE,small_community,1,1,0,Regional West Medical Center
+f-ead07c9a95e7,https://www.sahealth.com,1,0,1,1,0,0,1,TX,large_community,1,1,0,Methodist Hospital
+f-56a1aa098811,https://www.saintalphonsus.org,1,0,1,1,0,0,1,ID,large_community,1,1,0,Saint Alphonsus Regional Medical Center
+f-1eff63a72897,https://www.saintelizabethonline.com,1,0,1,1,0,0,1,NE,small_community,1,1,0,CHI Health St. Elizabeth
+f-0ed854ac21fb,https://www.saintfrancis.com,1,0,1,1,0,0,1,OK,large_community,1,1,0,Saint Francis Hospital
+f-9c5bdc7e1263,https://www.saintpetershcs.com,1,0,1,1,0,1,1,NJ,academic,1,1,0,Saint Peter's University Hospital
+f-a75418664636,https://www.salemhealth.org,1,0,1,1,0,0,1,OR,large_community,1,1,0,Salem Hospital
+f-3ca50ff70c07,https://www.salemregional.com,1,0,1,1,0,0,1,OH,small_community,1,1,0,Salem Regional Medical Center
+f-75e1901d21da,https://www.sarh.org,1,0,1,1,0,0,1,CA,large_community,1,1,0,San Antonio Regional Hospital
+f-677b2ee7d7bf,https://www.sbbca.org,1,0,1,1,0,0,1,CA,large_community,1,1,0,Santa Barbara Cottage Hospital
+f-bb81e2e11f6d,https://www.schneckmed.org,1,0,1,1,0,0,1,IN,small_community,1,1,0,Schneck Medical Center
+f-f468b2dca798,https://www.scotlandhealth.org,1,0,1,1,0,0,1,NC,small_community,0,0,0,Scotland Health Care System
+f-bd0536b23de0,https://www.scvmed.org,1,0,1,1,0,0,1,CA,large_community,1,1,0,Santa Clara Valley Medical Center
+f-a9204f1caac8,https://www.selfregional.org,1,0,1,1,0,0,1,SC,large_community,1,1,0,Self Regional Healthcare
+f-3f0d313e0979,https://www.sfmc.net,1,0,1,1,0,0,1,MO,large_community,1,1,0,Saint Francis Medical Center
+f-7f66a28d2bef,https://www.sghs.org,1,0,1,1,0,0,1,GA,large_community,1,1,0,Southeast Georgia Health System Brunswick Campus
+f-5d21efcb29db,https://www.shannonhealth.com,1,0,1,1,0,0,1,TX,large_community,1,1,0,Shannon Medical Center
+f-91a81327f183,https://www.shawcancercenter.com,1,0,1,1,0,0,1,CO,small_community,0,0,0,Shaw Cancer Center
+f-9bec5ed2b155,https://www.shoremedicalcenter.org,1,0,1,1,0,0,1,NJ,small_community,1,1,0,Shore Medical Center
+f-54fdab7eda5d,https://www.sih.net,1,0,1,1,0,0,1,IL,large_community,1,1,0,Memorial Hospital of Carbondale
+f-27baf98cd19c,https://www.silvercross.org,1,0,1,1,0,0,1,IL,large_community,1,1,0,Silver Cross Hospital
+f-6102f4730771,https://www.sinaichicago.org,1,0,1,1,0,0,1,IL,academic,1,1,0,Mount Sinai Hospital Medical Center
+f-b75d750b845b,https://www.sjrmc.org,1,0,1,1,0,0,1,ID,small_community,1,1,0,St. Joseph Regional Medical Center
+f-501e7be93190,https://www.skagitvalleyhospital.org,1,0,1,1,0,0,1,WA,academic,1,1,0,Skagit Valley Hospital
+f-3c4ca5712cb2,https://www.slidellmemorial.org,1,0,1,1,0,0,1,LA,large_community,1,1,0,Slidell Memorial Hospital
+f-e505eec31e20,https://www.smh.com,1,0,1,1,0,0,1,FL,large_community,1,1,0,Sarasota Memorial Hospital
+f-c30339b7dd13,https://www.snhhealth.org,1,0,1,1,0,0,1,NH,small_community,1,1,0,Southern New Hampshire Medical Center
+f-f9fc75c0b8cc,https://www.somc.org,1,0,1,1,0,1,1,OH,small_community,1,1,0,Southern Ohio Medical Center
+f-25ff03d6ffdd,https://www.southcoast.org,1,0,1,1,0,0,1,MA,large_community,0,0,0,Southcoast Health Cancer Center (Fairhaven)
+f-6fc674eb47bf,https://www.spartanburgregional.com,1,0,1,1,0,0,1,SC,large_community,1,1,0,Spartanburg Medical Center
+f-f94e9fc4e362,https://www.sphp.com,1,0,1,1,0,0,1,NY,large_community,1,1,0,St. Peter's Hospital
+f-be14b02bc8f1,https://www.st-claire.org,1,0,1,1,0,0,1,KY,small_community,1,1,0,St. Claire HealthCare
+f-096ecee0ddf0,https://www.st-marys.org,1,0,1,1,0,0,1,WV,missing,1,1,0,St. Mary's Medical Center
+f-d5416a0f49d3,https://www.stamhealth.org,1,0,1,1,0,0,1,CT,academic,0,0,0,Stamford Health
+f-875bbeac448b,https://www.stbernards.info,1,0,1,1,1,0,1,AR,large_community,1,1,0,St. Bernards Medical Center
+f-1b5245541e9b,https://www.stclair.org,1,0,1,1,0,0,1,PA,large_community,1,1,0,St. Clair Hospital
+f-9f78ed43e8fa,https://www.stdom.com,1,0,1,1,0,0,1,MS,large_community,1,1,0,St. Dominic-Jackson Memorial Hospital
+f-a257362a8e27,https://www.stfrancis-shakopee.com,1,0,1,1,0,0,1,MN,small_community,1,1,0,St. Francis Regional Medical Center
+f-bbbf0cfcf6ad,https://www.stjameshealthcare.org,1,0,1,1,0,0,1,MT,small_community,1,1,0,SCL Health MT - St. James Healthcare
+f-9c75ee06dc63,https://www.stjude.org,1,0,1,1,1,0,1,TN,descriptive,0,0,0,St. Jude Children's Research Hospital
+f-36a2a1849893,https://www.stlukes-stl.com,1,0,1,1,0,0,1,MO,large_community,1,1,0,St. Luke's Hospital
+f-b6a18f1bfd78,https://www.stmgb.org,1,0,1,1,0,0,1,WI,large_community,1,1,0,HSHS St. Mary's Hospital Medical Center
+f-e81e6add4e40,https://www.stmh.org,1,0,1,1,0,0,1,CT,academic,1,1,0,Saint Mary's Hospital
+f-2fb3e9debbb1,https://www.stormontvail.org,1,0,1,1,0,0,1,KS,large_community,1,1,0,Stormont Vail Health
+f-3ebf4d5f630d,https://www.sttammany.health,1,0,1,1,0,0,1,LA,large_community,1,1,0,St. Tammany Health System
+f-2a00efa261ab,https://www.summahealth.org,1,0,1,1,0,0,1,OH,academic,1,1,0,Summa Health System – Akron Campus
+f-b68bfc07d782,https://www.summithealth.com,1,0,1,1,0,0,1,NJ,small_community,0,0,0,Summit Health Cancer Center
+f-eda76c7bf6ba,https://www.sunrisehealthinfo.com,1,0,1,1,0,0,1,NV,large_community,1,1,0,Sunrise Hospital and Medical Center
+f-2946816fa81e,https://www.svmh.com,1,0,1,1,0,0,1,CA,large_community,1,1,0,Salinas Valley Memorial Healthcare System
+f-c31af30c8d78,https://www.tamarackhealth.org,1,0,1,1,0,0,1,WI,large_community,1,1,0,Memorial Medical Center of Ashland
+f-8b373883c81e,https://www.tanner.org,1,0,1,1,0,0,1,GA,large_community,1,1,0,Tanner Medical Center-Carrollton
+f-2639865eea08,https://www.templehealth.org,1,0,1,1,0,1,1,PA,academic,1,1,0,Temple University Hospital
+f-e477d5ea7cf9,https://www.tennova.com,1,0,1,1,0,0,1,TN,large_community,1,1,0,Physicians Regional Medical Center
+f-b96d3fa28e52,https://www.tfhd.com,1,0,1,1,0,0,1,CA,small_community,1,1,0,Tahoe Forest Hospital District
+f-8c46b31cc483,https://www.tgh.org,1,0,1,1,0,0,1,FL,academic,1,1,0,Tampa General Hospital
+f-f21126537d5d,https://www.tgmc.com,1,0,1,1,0,0,1,LA,small_community,1,1,0,Terrebonne General Medical Center
+f-30c4ca9b19df,https://www.thechristhospital.com,1,0,1,1,0,0,1,OH,academic,1,1,0,The Christ Hospital
+f-09fdff2b3a53,https://www.thefutureofhealthcare.org,1,0,1,1,0,0,1,PA,small_community,1,1,0,Penn State Health St. Joseph
+f-f3b0fce9e6dc,https://www.thehospitalsofprovidence.com,1,0,1,1,0,0,1,TX,large_community,1,1,0,The Hospitals of Providence Memorial Campus - TENET Healthcare
+f-a0bb0c0064a1,https://www.thevillagesregionalhospital.org,1,0,1,1,0,0,1,FL,large_community,1,1,0,UF Health The Villages Hospital
+f-635b182343fc,https://www.thibodaux.com,1,0,1,1,0,0,1,LA,large_community,1,1,0,Thibodaux Regional Medical Center
+f-695efa5b724e,https://www.thocc.org,1,0,1,1,0,0,1,CT,large_community,1,1,0,The Hospital of Central Connecticut
+f-e6f41407406b,https://www.tidelandshealth.org,1,0,1,1,1,0,1,SC,large_community,1,1,0,Tidelands Waccamaw Community Hospital
+f-9af4b6957ae0,https://www.tjsamson.org,1,0,1,1,0,0,1,KY,small_community,1,1,0,T. J. Samson Community Hospital
+f-71b4d6bd1f49,https://www.tmh.org,1,0,1,1,1,0,1,FL,large_community,1,1,0,Tallahassee Memorial HealthCare
+f-2c5ff49e647e,https://www.torrancememorial.org,1,0,1,1,1,0,1,CA,large_community,1,1,0,Torrance Memorial Medical Center
+f-de985324e5ed,https://www.touro.com,1,0,1,1,1,0,1,LA,academic,1,1,0,Touro Infirmary
+f-f2499ca6b624,https://www.trhosp.org,1,0,1,1,0,0,1,KY,small_community,1,1,0,Taylor Regional Hospital
+f-f1ccd97711d7,https://www.trinitasrmc.org,1,0,1,1,0,0,1,NJ,small_community,1,1,0,Trinitas Regional Medical Center
+f-c5c748ac28d7,https://www.trinity-health.org,1,0,1,1,0,0,1,MI,academic,1,1,0,Trinity Health Oakland Hospital
+f-cb224ff1cbc2,https://www.trinityhealthofne.org,1,0,1,1,1,0,1,CT,academic,1,1,0,Saint Francis Hospital and Medical Center
+f-d22e3eb50cb5,https://www.uab.edu,1,0,1,1,0,0,1,AL,nci,1,1,0,University of Alabama at Birmingham Hospital
+f-706984d8c6f8,https://www.uchicagomedicineadventhealth.org,1,0,1,1,0,0,1,IL,large_community,0,0,0,UChicago Medicine AdventHealth Cancer Institute Hinsdale and LaGrange
+f-2d6d948333cf,https://www.ucihealth.org,1,0,1,1,1,0,1,CA,nci,0,0,0,UCI Medical Center
+f-10be21cbb1b1,https://www.ucsf.edu,1,0,1,1,0,0,1,CA,nci,1,1,0,UCSF Medical Center
+f-4f793ed37e83,https://www.ufhealthjax.org,1,0,1,1,0,0,1,FL,academic,1,1,0,UF Health Jacksonville
+f-c2ee8d92f906,https://www.uhcancercenter.org,1,0,1,1,0,0,1,HI,nci,0,0,0,University of Hawai'i Cancer Center
+f-cfde85ef064d,https://www.uhcc.com,1,0,1,1,0,0,1,MD,small_community,0,0,0,"ChristianaCare, Union Hospital"
+f-f4998292b7dc,https://www.uhhospitals.org,1,0,1,1,0,0,1,OH,nci,1,1,0,University Hospitals Cleveland Medical Center
+f-4c2a11c3b485,https://www.uhnj.org,1,0,1,1,1,0,1,NJ,academic,1,1,0,University Hospital
+f-841bec55e0d4,https://www.uhs.net,1,0,1,1,0,0,1,NY,large_community,0,0,0,UHS Wilson Medical Center
+f-a6190d1bbb03,https://www.uky.edu,1,0,1,1,0,0,1,KY,nci,1,1,0,University of Kentucky Albert B. Chandler Hospital
+f-cce7611dcbec,https://www.umc.edu,1,0,1,1,0,0,1,MS,academic,1,1,0,University of Mississippi Medical Center
+f-5512913f0501,https://www.umcelpaso.org,1,0,1,1,0,0,1,TX,academic,1,1,0,University Medical Center of El Paso
+f-ce7c8b3c27de,https://www.umchealthsystem.com,1,0,1,1,0,0,1,TX,academic,1,1,0,University Medical Center
+f-e03769fca047,https://www.umcno.org,1,0,1,1,0,0,1,LA,academic,1,1,0,University Medical Center
+f-58ef1df99198,https://www.unchealthappalachian.org,1,0,1,1,0,0,1,NC,small_community,1,1,0,Watauga Medical Center
+f-f4a5e9ebf1e0,https://www.unchealthblueridge.org,1,0,1,1,0,0,1,NC,large_community,1,1,0,UNC Health Blue Ridge
+f-2ba22e4ee935,https://www.unchealthjohnston.org,1,0,1,1,0,0,1,NC,large_community,1,1,0,Johnston UNC Healthcare
+f-d5f111e06d90,https://www.unchealthsoutheastern.org,1,0,1,1,0,0,1,NC,academic,1,1,0,UNC Southeastern Regional Medical Center
+f-52cb02ae93b3,https://www.union.health,1,0,1,1,0,0,1,IN,large_community,1,1,0,Union Hospital
+f-20be1f943519,https://www.unionmemorial.org,1,0,1,1,0,0,1,MD,academic,1,1,0,MedStar Union Memorial Hospital
+f-93f45bd7bbc5,https://www.universityhealth.com,1,0,1,1,1,1,1,TX,academic,1,1,0,University Health
+f-9aba221ec7ba,https://www.universityhealthkc.org,1,0,1,1,1,0,1,MO,academic,1,1,0,University Health - Truman Medical Center
+f-7e7a41e683c5,https://www.unm.edu,1,0,1,1,0,0,1,NM,nci,0,0,0,University of New Mexico Hospitals
+f-4e6c7093e9d4,https://www.uofmhealthsparrow.org,1,0,1,1,0,0,1,MI,academic,1,1,0,Sparrow Hospital
+f-39ab5a980d03,https://www.upstate.edu,1,0,1,1,1,0,1,NY,academic,0,0,0,Upstate University Hospital
+f-85949fb61095,https://www.urmc.rochester.edu,1,0,1,1,1,0,1,NY,nci,1,1,0,Strong Memorial Hospital of the University of Rochester
+f-e44241482f86,https://www.usahealthsystem.com,1,0,1,1,1,0,1,AL,large_community,1,1,0,USA Health Providence Hospital
+f-6bce79771bca,https://www.utmbhealth.com,1,0,1,1,1,0,1,TX,academic,1,1,0,University of Texas Medical Branch
+f-23c2bffb012b,https://www.utmedicalcenter.org,1,0,1,1,0,0,1,TN,academic,1,1,0,University of Tennessee Medical Center
+f-9adce6cbd8e3,https://www.uvahealth.com,1,0,1,1,0,0,1,VA,nci,1,1,0,University of Virginia Medical Center
+f-ff4f24d40110,https://www.valleyhealth.com,1,0,1,1,0,0,1,NJ,large_community,0,0,0,Valley Hospital
+f-112a7a3070c1,https://www.valleyhealthlink.com,1,0,1,1,0,0,1,VA,large_community,1,1,0,Valley Health - Winchester Medical Center
+f-e2ad9073eea7,https://www.valleymed.org,1,0,1,1,0,0,1,WA,large_community,1,1,0,UW Medicine/Valley Medical Center
+f-276d1ccda0c2,https://www.vhchealth.org,1,0,1,1,0,0,1,VA,academic,1,1,0,Virginia Hospital Center
+f-ea3e6ad12f02,https://www.virtua.org,1,0,1,1,0,0,1,NJ,large_community,0,0,0,Virtua Health
+f-4d3a6ef740b6,https://www.vumc.org,1,0,1,1,0,0,1,TN,nci,1,1,0,Vanderbilt University Medical Center
+f-731dfe5f5865,https://www.vvh.org,1,0,1,1,0,0,1,CO,small_community,1,1,0,Valley View Hospital
+f-55f2f5e8c8ff,https://www.waynehealthcare.org,1,0,1,1,0,0,1,OH,small_community,1,1,0,Wayne HealthCare
+f-e781e1cfe087,https://www.wesleymc.com,1,0,1,1,0,0,1,KS,large_community,1,1,0,Wesley Healthcare Center
+f-f1afd6b44360,https://www.whhs.com,1,0,1,1,0,0,1,CA,large_community,1,1,0,Washington Hospital
+f-bd1dc4b6e4df,https://www.whitememorial.com,1,0,1,1,0,0,1,CA,large_community,1,1,0,Adventist Health White Memorial
+f-fdde9ff57e1d,https://www.wilsonmedical.com,1,0,1,1,0,1,1,NC,small_community,1,1,0,Wilson Medical Center
+f-e2e7d264dc17,https://www.windhamhospital.org,1,0,1,1,0,0,1,CT,large_community,1,1,0,Windham Hospital
+f-485f304be62b,https://www.wkhs.com,1,0,1,1,0,0,1,LA,large_community,1,1,0,Willis-Knighton Medical Center
+f-531bb05947ac,https://www.wmchealth.org,1,0,1,1,1,0,1,NY,academic,1,1,0,Westchester Medical Center
+f-18f86c845060,https://www.womans.org,1,0,1,1,0,0,1,LA,large_community,1,1,0,Woman's Hospital
+f-f6727e99ccac,https://www.woosterhospital.org,1,0,1,1,0,0,1,OH,small_community,1,1,0,Wooster Community Hospital
+f-80159f75ef62,https://www.wphospital.org,1,0,1,1,0,0,1,NY,large_community,1,1,0,White Plains Hospital Center
+f-28a43e43f5cc,https://www.wth.org,1,0,1,1,0,0,1,TN,large_community,1,1,0,Jackson-Madison County General Hospital
+f-f0cfe08fe427,https://www.ynhh.org,1,0,1,1,0,0,1,CT,nci,1,1,0,Yale-New Haven Hospital
+f-14fc8cf83670,https://www.zuckerbergsanfranciscogeneral.org,1,0,1,1,0,0,1,CA,academic,1,1,0,Zuckerberg San Francisco General Hospital and Trauma Center
+f-155851966ad5,https://wwwhcafloridahealthcare.com,1,0,1,1,1,0,1,FL,academic,1,1,0,HCA Florida Blake Hospital

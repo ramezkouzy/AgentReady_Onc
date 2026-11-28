@@ -1,0 +1,48 @@
+component,reason,urls
+robots_present,retained origin robots response/rules unavailable or unaligned,429
+retrieval_allowed,retained origin robots response/rules unavailable or unaligned,429
+content_signal,"retained origin resource check incomplete, denied, timed out or unaligned",391
+sitemap,"retained origin resource check incomplete, denied, timed out or unaligned",514
+link_header,parent Cloudflare report unusable; individual saved check may still be informative,492
+link_header,check fetch inconclusive or requests a different document,117
+link_header,Cloudflare and technical final documents do not align,48
+markdown,parent Cloudflare report unusable; individual saved check may still be informative,492
+markdown,Cloudflare and technical final documents do not align,48
+markdown,check fetch inconclusive or requests a different document,28
+llms_within_ceiling,status_403,157
+llms_within_ceiling,no_status_resolved_archive,65
+llms_within_ceiling,status_None,42
+llms_within_ceiling,no matching origin evidence,211
+llms_within_ceiling,status_200,4
+protocol,at least one protocol option unresolved; no positively detected option,584
+ssr_ratio,standalone HTTP HTML not measurable: http_error,157
+ssr_ratio,standalone HTTP HTML not measurable: network_error,211
+ssr_ratio,standalone HTTP HTML not measurable: non_html,1
+ssr_ratio,standalone HTTP and browser final documents differ,18
+ssr_ratio,suppressed by >=50 rendered-token quality screen,31
+ssr_ratio,browser not measurable: browser_error,8
+ssr_ratio,standalone HTTP HTML not measurable: invalid_url,6
+ssr_ratio,browser not measurable: extraction_error,2
+ssr_ratio,browser not measurable: http_error,1
+html_efficiency,standalone HTTP HTML not measurable: http_error,157
+html_efficiency,standalone HTTP HTML not measurable: network_error,211
+html_efficiency,standalone HTTP HTML not measurable: non_html,1
+html_efficiency,standalone HTTP HTML not measurable: invalid_url,6
+healthcare_jsonld,browser-derived feature not measurable: http_error,56
+healthcare_jsonld,browser-derived feature not measurable: browser_error,212
+healthcare_jsonld,browser-derived feature not measurable: invalid_url,6
+healthcare_jsonld,browser-derived feature not measurable: extraction_error,2
+semantic_controls,browser-derived feature not measurable: http_error,56
+semantic_controls,browser-derived feature not measurable: browser_error,212
+semantic_controls,browser-derived feature not measurable: invalid_url,6
+semantic_controls,browser-derived feature not measurable: extraction_error,2
+canonical,browser-derived feature not measurable: http_error,56
+canonical,browser-derived feature not measurable: browser_error,212
+canonical,browser-derived feature not measurable: invalid_url,6
+canonical,browser-derived feature not measurable: extraction_error,2
+temporal,browser-derived feature not measurable: http_error,56
+temporal,browser-derived feature not measurable: browser_error,212
+temporal,browser-derived feature not measurable: invalid_url,6
+temporal,browser-derived feature not measurable: extraction_error,2
+access_http,no usable standalone HTTP response,211
+access_http,invalid target,6

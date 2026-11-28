@@ -1,0 +1,16 @@
+# Credentials and local dependencies
+.env
+.env.*
+*credentials*.json
+*.pem
+*.key
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+# New local runs and render/inspection artifacts
+reproduced_results/
+expanded_audit/runs/
+*.inspect.ndjson
+*.log

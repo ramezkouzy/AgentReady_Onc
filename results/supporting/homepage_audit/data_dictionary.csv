@@ -1,0 +1,201 @@
+field,definition,availability,domain
+origin_id,Stable source website-origin identifier,administrative,Observation metadata
+website,Requested source website origin,administrative,Observation metadata
+site_id,Original registrable domain (eTLD+1),administrative,Observation metadata
+n_hospitals,Number of source hospital/program records mapping to this target origin,administrative,Observation metadata
+tiers,Distinct source institutional tiers represented at this origin,administrative,Observation metadata
+new.scan_state,"completed, not_attempted, or no_mapped_website",administrative,Observation metadata
+new.started_utc,UTC start of the new observation,administrative,Observation metadata
+new.finished_utc,UTC end of the new observation,administrative,Observation metadata
+new.duration_ms,"Total observation duration in milliseconds, including both clients and extraction",administrative,Observation metadata
+new.collector_error,Unexpected collector exception; missing measurements must not be interpreted as negative features,administrative,Observation metadata
+new.warnings,Technical capture warnings; retained as a JSON array,administrative,Observation metadata
+new.http.state,"measured, http_error, challenge_signature, non_html, extraction_error, network_error, or browser_error",new_scan,Access and policy
+new.http.status,Final observed main-document HTTP status; null for no response,new_scan,Access and policy
+new.http.url,Final observed URL,new_scan,Access and policy
+new.http.duration_ms,Elapsed milliseconds for client retrieval stage,new_scan,Access and policy
+new.http.error,"Standalone HTTP client exception, if any",administrative,Observation metadata
+new.http.last_modified_header,Observed Last-Modified response header; not evidence of clinical content freshness,new_scan,Discovery and provenance
+new.http.x_robots_tag,Observed X-Robots-Tag header; search indexing directives are not equivalent to denial of all agent access,new_scan,Access and policy
+new.http.last_modified_header_present,"Nonempty observed header on a usable HTML observation; false means absent, null means unusable observation",derived_new_scan,Discovery and provenance
+new.http.x_robots_tag_present,"Nonempty observed header on a usable HTML observation; false means absent, null means unusable observation",derived_new_scan,Discovery and provenance
+new.http_final_host_outside_frame_domain,"Final HTTP(S) hostname is neither the original site_id nor a subdomain of it; an identity-review flag, not proof of a wrong site",derived_new_scan,Access and policy
+new.browser.state,"measured, http_error, challenge_signature, non_html, extraction_error, network_error, or browser_error",new_scan,Access and policy
+new.browser.status,Final observed main-document HTTP status; null for no response,new_scan,Access and policy
+new.browser.url,Final observed URL,new_scan,Access and policy
+new.browser.duration_ms,Elapsed milliseconds for client retrieval stage,new_scan,Access and policy
+new.browser.navigation_error,"Browser navigation exception, if any",administrative,Observation metadata
+new.browser.challenge_encountered,"Any main navigation status 401/403/429/503 or cf-mitigated challenge header; an encounter, not proven bot blocking",new_scan,Access and policy
+new.browser.challenge_resolved,Challenge encountered but final browser state is measured,new_scan,Access and policy
+new.browser.last_modified_header,Observed Last-Modified response header; not evidence of clinical content freshness,new_scan,Discovery and provenance
+new.browser.x_robots_tag,Observed X-Robots-Tag header; search indexing directives are not equivalent to denial of all agent access,new_scan,Access and policy
+new.browser.last_modified_header_present,"Nonempty observed header on a usable HTML observation; false means absent, null means unusable observation",derived_new_scan,Discovery and provenance
+new.browser.x_robots_tag_present,"Nonempty observed header on a usable HTML observation; false means absent, null means unusable observation",derived_new_scan,Discovery and provenance
+new.browser_final_host_outside_frame_domain,"Final HTTP(S) hostname is neither the original site_id nor a subdomain of it; an identity-review flag, not proof of a wrong site",derived_new_scan,Access and policy
+new.http_title,Whitespace-normalized HTML title; not a validation of hospital identity; representation: http,auxiliary_new_observation,Observation metadata
+new.http_main_tokens,Standalone HTTP response parsed offline; Unicode alphanumeric tokens in extracted main text,new_scan,Content exposure
+new.http_main_selector,Tag and optional ID of the main-text region selected by the extraction heuristic; representation: http,auxiliary_new_observation,Observation metadata
+new.http_language,"html lang attribute, or null when absent; representation: separate HTTP response",auxiliary_new_observation,Discovery and provenance
+new.http_anchor_count,"Number of a[href] elements; all schemes included, rendered profile restricted to visible elements; representation: http",auxiliary_new_observation,Observation metadata
+new.http_http_anchor_count,Number of a[href] resolving to HTTP(S); rendered view excludes hidden anchors; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_unique_http_destinations,Distinct resolved HTTP(S) anchor destinations; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_unnamed_http_anchor_count,"HTTP anchors without a DOM-name proxy: aria-labelledby, aria-label, text, image alt, title in that order; representation: separate HTTP response",auxiliary_new_observation,Machine-readable structure
+new.http_generic_named_http_anchor_count,"Names exactly matching fixed list: click here, here, read more, learn more, more, details, view more, see more, continue, next, previous, back, go, link; representation: separate HTTP response",auxiliary_new_observation,Machine-readable structure
+new.http_repeated_name_multiple_destinations_count,"Distinct nonempty names shared by anchors pointing to more than one distinct destination; descriptive, not necessarily an error; representation: separate HTTP response",auxiliary_new_observation,Machine-readable structure
+new.http_pdf_anchor_count,"Anchor href ends in .pdf, optionally followed by query or fragment; destination not fetched; representation: separate HTTP response",auxiliary_new_observation,Machine-readable structure
+new.http_telephone_anchor_count,Anchor href starts with tel:; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_email_anchor_count,Anchor href starts with mailto:; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_heading_count,"Number of h1-h6 elements, visible in rendered profile; representation: separate HTTP response",auxiliary_new_observation,Machine-readable structure
+new.http_h1_count,"Number of h1 elements, visible in rendered profile; representation: separate HTTP response",auxiliary_new_observation,Machine-readable structure
+new.http_empty_heading_count,Heading elements with empty normalized text; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_heading_level_jump_count,"Adjacent headings in DOM order jump upward numerically by >1, e.g. h2 to h4; not a conformance verdict; representation: separate HTTP response",auxiliary_new_observation,Machine-readable structure
+new.http_canonical_count,link elements whose rel token list contains canonical; representation: separate HTTP response,auxiliary_new_observation,Discovery and provenance
+new.http_canonical_valid_http_count,Canonical href values resolving syntactically to HTTP(S); not verified by visiting destination; representation: separate HTTP response,auxiliary_new_observation,Discovery and provenance
+new.http_canonical_distinct_valid_count,Number of distinct syntactically valid canonical targets; >1 is a conflicting-target signal; representation: separate HTTP response,auxiliary_new_observation,Discovery and provenance
+new.http_canonical_cross_origin,At least one canonical resolves outside observed page origin; descriptive only; representation: separate HTTP response,auxiliary_new_observation,Discovery and provenance
+new.http_jsonld_block_count,script[type=application/ld+json] count; includes invalid JSON; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_jsonld_parseable_count,JSON-LD blocks that parse as JSON; not full vocabulary validation; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_jsonld_invalid_count,JSON-LD blocks that fail JSON.parse; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_jsonld_schema_context_block_count,Parseable blocks containing explicit http(s)://schema.org context; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_schema_org_types,"Distinct @type names inside an explicit/inherited schema.org context, walking arrays and @graph; representation: separate HTTP response",auxiliary_new_observation,Machine-readable structure
+new.http_medical_schema_object_count,"Objects typed Hospital, MedicalClinic, Physician, MedicalOrganization or MedicalBusiness in schema.org context; representation: separate HTTP response",auxiliary_new_observation,Machine-readable structure
+new.http_medical_schema_name_count,Medical objects with nonempty name; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_medical_schema_telephone_count,Medical objects with nonempty telephone; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_medical_schema_address_count,Medical objects with nonempty address; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_medical_schema_name_telephone_address_count,Medical objects exposing all three fields; does not verify accuracy or which hospital they describe; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_schema_contactpoint_object_count,Objects explicitly typed ContactPoint in schema.org context; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_machine_date_evidence_count,datePublished/dateModified in schema.org JSON-LD; fixed date meta names; time datetime attributes; representation: separate HTTP response,auxiliary_new_observation,Discovery and provenance
+new.http_machine_date_iso_count,Those dates parse as ISO date/date-time with a real calendar date; representation: separate HTTP response,auxiliary_new_observation,Discovery and provenance
+new.http_machine_date_future_count,ISO dates >24 hours after observation; not an accuracy judgment; representation: separate HTTP response,auxiliary_new_observation,Discovery and provenance
+new.http_meta_robots_noindex,robots/googlebot/bingbot meta content contains noindex or none; representation: separate HTTP response,auxiliary_new_observation,Discovery and provenance
+new.http_meta_robots_nofollow,robots/googlebot/bingbot meta content contains nofollow or none; representation: separate HTTP response,auxiliary_new_observation,Discovery and provenance
+new.http_challenge_title_or_text,Predefined challenge-title/main-text pattern flag; failed-page features are suppressed in exported measurements; representation: http,auxiliary_new_observation,Observation metadata
+new.initial_title,Whitespace-normalized HTML title; not a validation of hospital identity; representation: initial,auxiliary_new_observation,Observation metadata
+new.initial_main_tokens,HTML payload of the final browser main navigation parsed offline; Unicode alphanumeric tokens in extracted main text,new_scan,Content exposure
+new.initial_main_selector,Tag and optional ID of the main-text region selected by the extraction heuristic; representation: initial,auxiliary_new_observation,Observation metadata
+new.initial_language,"html lang attribute, or null when absent",new_scan,Discovery and provenance
+new.initial_anchor_count,"Number of a[href] elements; all schemes included, rendered profile restricted to visible elements; representation: initial",auxiliary_new_observation,Observation metadata
+new.initial_http_anchor_count,Number of a[href] resolving to HTTP(S); rendered view excludes hidden anchors,new_scan,Machine-readable structure
+new.initial_unique_http_destinations,Distinct resolved HTTP(S) anchor destinations,new_scan,Machine-readable structure
+new.initial_unnamed_http_anchor_count,"HTTP anchors without a DOM-name proxy: aria-labelledby, aria-label, text, image alt, title in that order",new_scan,Machine-readable structure
+new.initial_generic_named_http_anchor_count,"Names exactly matching fixed list: click here, here, read more, learn more, more, details, view more, see more, continue, next, previous, back, go, link",new_scan,Machine-readable structure
+new.initial_repeated_name_multiple_destinations_count,"Distinct nonempty names shared by anchors pointing to more than one distinct destination; descriptive, not necessarily an error",new_scan,Machine-readable structure
+new.initial_pdf_anchor_count,"Anchor href ends in .pdf, optionally followed by query or fragment; destination not fetched",new_scan,Machine-readable structure
+new.initial_telephone_anchor_count,Anchor href starts with tel:,new_scan,Machine-readable structure
+new.initial_email_anchor_count,Anchor href starts with mailto:,new_scan,Machine-readable structure
+new.initial_heading_count,"Number of h1-h6 elements, visible in rendered profile",new_scan,Machine-readable structure
+new.initial_h1_count,"Number of h1 elements, visible in rendered profile",new_scan,Machine-readable structure
+new.initial_empty_heading_count,Heading elements with empty normalized text,new_scan,Machine-readable structure
+new.initial_heading_level_jump_count,"Adjacent headings in DOM order jump upward numerically by >1, e.g. h2 to h4; not a conformance verdict",new_scan,Machine-readable structure
+new.initial_canonical_count,link elements whose rel token list contains canonical,new_scan,Discovery and provenance
+new.initial_canonical_valid_http_count,Canonical href values resolving syntactically to HTTP(S); not verified by visiting destination,new_scan,Discovery and provenance
+new.initial_canonical_distinct_valid_count,Number of distinct syntactically valid canonical targets; >1 is a conflicting-target signal,new_scan,Discovery and provenance
+new.initial_canonical_cross_origin,At least one canonical resolves outside observed page origin; descriptive only,new_scan,Discovery and provenance
+new.initial_jsonld_block_count,script[type=application/ld+json] count; includes invalid JSON,new_scan,Machine-readable structure
+new.initial_jsonld_parseable_count,JSON-LD blocks that parse as JSON; not full vocabulary validation,new_scan,Machine-readable structure
+new.initial_jsonld_invalid_count,JSON-LD blocks that fail JSON.parse,new_scan,Machine-readable structure
+new.initial_jsonld_schema_context_block_count,Parseable blocks containing explicit http(s)://schema.org context,new_scan,Machine-readable structure
+new.initial_schema_org_types,"Distinct @type names inside an explicit/inherited schema.org context, walking arrays and @graph",new_scan,Machine-readable structure
+new.initial_medical_schema_object_count,"Objects typed Hospital, MedicalClinic, Physician, MedicalOrganization or MedicalBusiness in schema.org context",new_scan,Machine-readable structure
+new.initial_medical_schema_name_count,Medical objects with nonempty name,new_scan,Machine-readable structure
+new.initial_medical_schema_telephone_count,Medical objects with nonempty telephone,new_scan,Machine-readable structure
+new.initial_medical_schema_address_count,Medical objects with nonempty address,new_scan,Machine-readable structure
+new.initial_medical_schema_name_telephone_address_count,Medical objects exposing all three fields; does not verify accuracy or which hospital they describe,new_scan,Machine-readable structure
+new.initial_schema_contactpoint_object_count,Objects explicitly typed ContactPoint in schema.org context,new_scan,Machine-readable structure
+new.initial_machine_date_evidence_count,datePublished/dateModified in schema.org JSON-LD; fixed date meta names; time datetime attributes,new_scan,Discovery and provenance
+new.initial_machine_date_iso_count,Those dates parse as ISO date/date-time with a real calendar date,new_scan,Discovery and provenance
+new.initial_machine_date_future_count,ISO dates >24 hours after observation; not an accuracy judgment,new_scan,Discovery and provenance
+new.initial_meta_robots_noindex,robots/googlebot/bingbot meta content contains noindex or none,new_scan,Discovery and provenance
+new.initial_meta_robots_nofollow,robots/googlebot/bingbot meta content contains nofollow or none,new_scan,Discovery and provenance
+new.initial_challenge_title_or_text,Predefined challenge-title/main-text pattern flag; failed-page features are suppressed in exported measurements; representation: initial,auxiliary_new_observation,Observation metadata
+new.rendered_title,Whitespace-normalized HTML title; not a validation of hospital identity; representation: rendered,auxiliary_new_observation,Observation metadata
+new.rendered_main_tokens,Browser DOM four seconds after DOMContentLoaded or navigation timeout; Unicode alphanumeric tokens in extracted main text,new_scan,Content exposure
+new.rendered_main_selector,Tag and optional ID of the main-text region selected by the extraction heuristic; representation: rendered,auxiliary_new_observation,Observation metadata
+new.rendered_language,"html lang attribute, or null when absent",new_scan,Discovery and provenance
+new.rendered_anchor_count,"Number of a[href] elements; all schemes included, rendered profile restricted to visible elements; representation: rendered",auxiliary_new_observation,Observation metadata
+new.rendered_http_anchor_count,Number of a[href] resolving to HTTP(S); rendered view excludes hidden anchors,new_scan,Machine-readable structure
+new.rendered_unique_http_destinations,Distinct resolved HTTP(S) anchor destinations,new_scan,Machine-readable structure
+new.rendered_unnamed_http_anchor_count,"HTTP anchors without a DOM-name proxy: aria-labelledby, aria-label, text, image alt, title in that order",new_scan,Machine-readable structure
+new.rendered_generic_named_http_anchor_count,"Names exactly matching fixed list: click here, here, read more, learn more, more, details, view more, see more, continue, next, previous, back, go, link",new_scan,Machine-readable structure
+new.rendered_repeated_name_multiple_destinations_count,"Distinct nonempty names shared by anchors pointing to more than one distinct destination; descriptive, not necessarily an error",new_scan,Machine-readable structure
+new.rendered_pdf_anchor_count,"Anchor href ends in .pdf, optionally followed by query or fragment; destination not fetched",new_scan,Machine-readable structure
+new.rendered_telephone_anchor_count,Anchor href starts with tel:,new_scan,Machine-readable structure
+new.rendered_email_anchor_count,Anchor href starts with mailto:,new_scan,Machine-readable structure
+new.rendered_heading_count,"Number of h1-h6 elements, visible in rendered profile",new_scan,Machine-readable structure
+new.rendered_h1_count,"Number of h1 elements, visible in rendered profile",new_scan,Machine-readable structure
+new.rendered_empty_heading_count,Heading elements with empty normalized text,new_scan,Machine-readable structure
+new.rendered_heading_level_jump_count,"Adjacent headings in DOM order jump upward numerically by >1, e.g. h2 to h4; not a conformance verdict",new_scan,Machine-readable structure
+new.rendered_canonical_count,link elements whose rel token list contains canonical,new_scan,Discovery and provenance
+new.rendered_canonical_valid_http_count,Canonical href values resolving syntactically to HTTP(S); not verified by visiting destination,new_scan,Discovery and provenance
+new.rendered_canonical_distinct_valid_count,Number of distinct syntactically valid canonical targets; >1 is a conflicting-target signal,new_scan,Discovery and provenance
+new.rendered_canonical_cross_origin,At least one canonical resolves outside observed page origin; descriptive only,new_scan,Discovery and provenance
+new.rendered_jsonld_block_count,script[type=application/ld+json] count; includes invalid JSON,new_scan,Machine-readable structure
+new.rendered_jsonld_parseable_count,JSON-LD blocks that parse as JSON; not full vocabulary validation,new_scan,Machine-readable structure
+new.rendered_jsonld_invalid_count,JSON-LD blocks that fail JSON.parse,new_scan,Machine-readable structure
+new.rendered_jsonld_schema_context_block_count,Parseable blocks containing explicit http(s)://schema.org context,new_scan,Machine-readable structure
+new.rendered_schema_org_types,"Distinct @type names inside an explicit/inherited schema.org context, walking arrays and @graph",new_scan,Machine-readable structure
+new.rendered_medical_schema_object_count,"Objects typed Hospital, MedicalClinic, Physician, MedicalOrganization or MedicalBusiness in schema.org context",new_scan,Machine-readable structure
+new.rendered_medical_schema_name_count,Medical objects with nonempty name,new_scan,Machine-readable structure
+new.rendered_medical_schema_telephone_count,Medical objects with nonempty telephone,new_scan,Machine-readable structure
+new.rendered_medical_schema_address_count,Medical objects with nonempty address,new_scan,Machine-readable structure
+new.rendered_medical_schema_name_telephone_address_count,Medical objects exposing all three fields; does not verify accuracy or which hospital they describe,new_scan,Machine-readable structure
+new.rendered_schema_contactpoint_object_count,Objects explicitly typed ContactPoint in schema.org context,new_scan,Machine-readable structure
+new.rendered_machine_date_evidence_count,datePublished/dateModified in schema.org JSON-LD; fixed date meta names; time datetime attributes,new_scan,Discovery and provenance
+new.rendered_machine_date_iso_count,Those dates parse as ISO date/date-time with a real calendar date,new_scan,Discovery and provenance
+new.rendered_machine_date_future_count,ISO dates >24 hours after observation; not an accuracy judgment,new_scan,Discovery and provenance
+new.rendered_meta_robots_noindex,robots/googlebot/bingbot meta content contains noindex or none,new_scan,Discovery and provenance
+new.rendered_meta_robots_nofollow,robots/googlebot/bingbot meta content contains nofollow or none,new_scan,Discovery and provenance
+new.rendered_challenge_title_or_text,Predefined challenge-title/main-text pattern flag; failed-page features are suppressed in exported measurements; representation: rendered,auxiliary_new_observation,Observation metadata
+new.initial_html_token_coverage,"sum over tokens of min(count_initial, count_rendered) / rendered token count; lowercase Unicode alphanumeric tokenization; same browser navigation",new_scan,Content exposure
+new.initial_to_rendered_token_ratio,"initial extracted token count / rendered extracted token count, not capped at 1",new_scan,Content exposure
+new.initial_html_link_coverage,Distinct rendered visible HTTP anchor destinations also present in initial HTML / distinct rendered visible HTTP anchor destinations,new_scan,Content exposure
+new.http_to_rendered_token_coverage,Multiset coverage of rendered tokens by separate HTTP response; transport/cookie/timing differences remain,new_scan,Content exposure
+new.clients_same_final_url,Whether HTTP and browser final URLs are identical; needed when interpreting cross-client coverage,new_scan,Content exposure
+new.http_microdata_schema_scope_count,itemscope elements with an explicit schema.org itemtype URI; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_microdata_schema_types,Distinct schema.org types in microdata itemtype attributes; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_rdfa_schema_typed_element_count,"Elements with schema.org RDFa typeof resolved from a full URI, inherited vocab or declared prefix; representation: separate HTTP response",auxiliary_new_observation,Machine-readable structure
+new.http_rdfa_schema_types,Distinct resolved schema.org RDFa types; representation: separate HTTP response,auxiliary_new_observation,Machine-readable structure
+new.http_schema_any_format_present,"Parseable JSON-LD with explicit schema.org context or type, a schema.org microdata scope, or a schema.org RDFa typed element; representation: separate HTTP response",auxiliary_new_observation,Machine-readable structure
+new.initial_microdata_schema_scope_count,itemscope elements with an explicit schema.org itemtype URI,derived_new_scan,Machine-readable structure
+new.initial_microdata_schema_types,Distinct schema.org types in microdata itemtype attributes,derived_new_scan,Machine-readable structure
+new.initial_rdfa_schema_typed_element_count,"Elements with schema.org RDFa typeof resolved from a full URI, inherited vocab or declared prefix",derived_new_scan,Machine-readable structure
+new.initial_rdfa_schema_types,Distinct resolved schema.org RDFa types,derived_new_scan,Machine-readable structure
+new.initial_schema_any_format_present,"Parseable JSON-LD with explicit schema.org context or type, a schema.org microdata scope, or a schema.org RDFa typed element",derived_new_scan,Machine-readable structure
+new.rendered_microdata_schema_scope_count,itemscope elements with an explicit schema.org itemtype URI,derived_new_scan,Machine-readable structure
+new.rendered_microdata_schema_types,Distinct schema.org types in microdata itemtype attributes,derived_new_scan,Machine-readable structure
+new.rendered_rdfa_schema_typed_element_count,"Elements with schema.org RDFa typeof resolved from a full URI, inherited vocab or declared prefix",derived_new_scan,Machine-readable structure
+new.rendered_rdfa_schema_types,Distinct resolved schema.org RDFa types,derived_new_scan,Machine-readable structure
+new.rendered_schema_any_format_present,"Parseable JSON-LD with explicit schema.org context or type, a schema.org microdata scope, or a schema.org RDFa typed element",derived_new_scan,Machine-readable structure
+existing.cf_scan_status,"Study coding of attempt 1: ok (completed, possibly blocked) or scan_failed (Cloudflare could not load the page and no block rule applies; amendment A1)",existing,Original study
+existing.cf_scanner_blocked,True if attempt 1 is coded a scanner block (item 1 and amendment A3): scores missing; an H4(b) outcome only if it recurs at least 24 h later,existing,Original study
+existing.cf_block_kind,"First rule that made attempt 1 a block: page_status (401/403/429/503), homepage_checks_unable (robotsTxt, linkHeaders and markdownNegotiation all unableToCheck), checker_refusal (A3 only); blank if not blocked",existing,Original study
+existing.edge_block_confirmed,"H4(b): blocked on the first run and again at least 24 h later, by Cloudflare attempt 2 or the Lighthouse edge retry",existing,Original study
+existing.edge_block_tool,"Which tool confirmed it: cloudflare, lighthouse or cloudflare+lighthouse",existing,Original study
+existing.edge_block_cf_source,For a Cloudflare confirmation: cloudflare_page (page status or homepage checks) or cloudflare_checker (exists only under A3; item 24),existing,Original study
+existing.robots_determinate,"False if robots.txt could not be read: a 401/403/429/5xx response, a cut preview without Cloudflare's parse, or no usable response (item 2, amendment A4)",existing,Original study
+existing.robots_refuses_named_ai,"H4(a1): robots.txt disallows the whole site for at least one major AI-search or user-triggered token through a group naming it, or a Cloudflare managed block (config/bots.yaml)",existing,Original study
+existing.robots_refuses_star_only,"H4(a2): the same refusal, only through the * group (not AI-specific)",existing,Original study
+existing.robots_refuses_training_only,"robots.txt refuses only AI-training tokens (reported separately, not in H4)",existing,Original study
+existing.lh_outcome,"Base measurement outcome: measured, edge_blocked or error",existing,Original study
+existing.lh_challenge_passed,True if the base run was edge-blocked by a challenge that Chrome passed (the page then loaded with HTTP 200),existing,Original study
+existing.cf_content_site_score,"Content Site score: round(100 x pass / non-neutral) over robotsTxt, sitemap, linkHeaders, markdownNegotiation, robotsTxtAiRules, contentSignals, dnsAid",existing,Original study
+existing.lh_agentic_fraction,"Agentic pass fraction: audits with score >= 0.9 among applicable agentic-browsing audits (n/a, informative, error, unableToCheck and WebMCP excluded; CLS as the median with its repeats)",existing,Original study
+existing.lh_accessibility,Lighthouse accessibility category score (0-1): automated accessibility test results,existing,Original study
+existing.lh_timestamp_utc,When the base run finished (UTC),existing,Original study
+existing.cf_scan_time_utc,"When Cloudflare ran attempt 1 (UTC); the 24-h rule uses this, else the submission time (item 12)",existing,Original study
+new.initial_language_present,"Nonempty html lang attribute; false means absent, null means page unmeasurable",derived_new_scan,Discovery and provenance
+new.initial_unnamed_http_anchor_fraction,initial_unnamed_http_anchor_count / initial_http_anchor_count,derived_new_scan,Machine-readable structure
+new.initial_generic_named_http_anchor_fraction,initial_generic_named_http_anchor_count / initial_http_anchor_count,derived_new_scan,Machine-readable structure
+new.rendered_language_present,"Nonempty html lang attribute; false means absent, null means page unmeasurable",derived_new_scan,Discovery and provenance
+new.rendered_unnamed_http_anchor_fraction,rendered_unnamed_http_anchor_count / rendered_http_anchor_count,derived_new_scan,Machine-readable structure
+new.rendered_generic_named_http_anchor_fraction,rendered_generic_named_http_anchor_count / rendered_http_anchor_count,derived_new_scan,Machine-readable structure
+hospital_id,Stable id of the frame row,existing,Frame and covariates
+cluster_id,Cluster of rows sharing websites or registrable domains (the unit of the cluster-robust statistics),existing,Frame and covariates
+tier,"Study tier: nci; academic (an ACAD or NCI-designated CoC category not matched to a center, or an IPPS resident-to-bed ratio of 0.25 or more); large_community; small_community; missing (excluded and counted); descriptive (VA, pediatric, Puerto Rico)",existing,Frame and covariates
+state,State as listed,existing,Frame and covariates
+rural,True if the hospital's census tract (Census geocoder) has RUCA 2020 code 4-10; blank = no code,existing,Frame and covariates
+safety_net,True if DSH% is in the top quartile within the state among IPPS hospitals; blank outside IPPS,existing,Frame and covariates
+beds,Beds (CMS),existing,Frame and covariates
+ownership,Ownership (CMS),existing,Frame and covariates
+descriptive_only,"True for VA, pediatric and Puerto Rico rows (described, not compared)",existing,Frame and covariates
+in_h4_population,True if measured and in a modeled tier (items 6 and 22),existing,Frame and covariates

@@ -1,0 +1,24 @@
+{
+  "revised_utc": "2026-11-27T23:28:21.469019+00:00",
+  "reason": "Submit each normalized request URL once; share four hostname-case/root-slash equivalents, retaining all 1,204 listed targets.",
+  "cloudflare": {
+    "unique_new_requests": 720,
+    "shared_normalized_request_targets": 4,
+    "alias_page_ids": [
+      "p-71df66be3d517d57",
+      "p-c04fc87380ec8800",
+      "p-e3c4115514754135",
+      "p-fd42ce8fa2358a36"
+    ]
+  },
+  "lighthouse": {
+    "unique_new_requests": 685,
+    "shared_normalized_request_targets": 4,
+    "alias_page_ids": [
+      "p-71df66be3d517d57",
+      "p-c04fc87380ec8800",
+      "p-e3c4115514754135",
+      "p-fd42ce8fa2358a36"
+    ]
+  }
+}

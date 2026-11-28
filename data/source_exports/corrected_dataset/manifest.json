@@ -1,0 +1,109 @@
+{
+  "run_id": "T0-2026-11-18",
+  "rerun_id": "T0-2026-11-18r",
+  "edge_retry_id": "T0-2026-11-18e",
+  "radar_date": "2026-11-16",
+  "generated_utc": "2026-11-27T16:43:37Z",
+  "tools": {
+    "cloudflare": {
+      "api": "URL Scanner API v2, agent readiness on, visibility Public",
+      "check_sets": [
+        "checkset-f7e06c36e478"
+      ]
+    },
+    "lighthouse": [
+      "13.6.0"
+    ],
+    "chrome": [
+      "Chrome/158.0.8127.36"
+    ],
+    "node": [
+      "v24.22.3"
+    ],
+    "axe_core": [
+      "4.14.0"
+    ],
+    "radar_meta_dates": [
+      "2026-11-09",
+      "2026-11-16"
+    ],
+    "radar_last_updated": [
+      "2026-11-16"
+    ]
+  },
+  "python": {
+    "python": "3.13.13",
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "pandas": "3.1.1",
+      "numpy": "2.5.5",
+      "httpx": "0.28.1",
+      "tldextract": "5.4.0",
+      "rapidfuzz": "3.14.6",
+      "statsmodels": "0.15.0",
+      "wildboottest": "0.3.2",
+      "scipy": "1.18.1",
+      "duckdb": "2.0.0",
+      "pyarrow": "26.0.1",
+      "openpyxl": "3.1.5",
+      "pyyaml": "6.0.3"
+    }
+  },
+  "radar_ranking": {
+    "dataset": "ranking_top_200000",
+    "id": 3043,
+    "description": "Unordered top 200000 from 2026-11-09 to 2026-11-16",
+    "file": "data/raw/T0-2026-11-18/radar/ranking_top_200000.csv",
+    "sha256": "c95c9d6318745a44b49adee526a5768b02dc6a0879ab443a4f9c4f1ab7223e01"
+  },
+  "covariate_sources": "outputs/ccn_match_report.md (CMS POS Q3 2026, HGI Oct 2026, FY2027 IPPS impact file, HCRIS 2023-24, Open Payments PY2027 teaching list; RUCA 2020; ONC PI-CHPL)",
+  "config_sha256": {
+    "bots.yaml": "349cb465f258c980b268ef14b29c0e0b9afd0feb4de5fbb02da9ee3c1c1a60b4",
+    "cloudflare_colos.csv": "ba1e723e24419fb0c40836c0215109d74f7e30abd9d1cb89816c8767ebcf1df3",
+    "lighthouse_audits.tsv": "721188eec1c4089f08eb65aa7ef8fc5c480e08fc2d27e59a093f46acb8b0f52c",
+    "nci_sites.csv": "722e802c173f9ae0c67743f51a7e6145efadf275efa2dbbb11b15e648616be5a",
+    "study.yaml": "788dcdf64a32ddd328c0262f4b5a09984255d38562e6467d917f3c18a1440c9e",
+    "tiers.yaml": "18712a1a717a911a43f16a06c762c3e83387be10f4c051ef52a83bc66645ed83",
+    "url_fixes.csv": "c44ac8dcda214eb863f5f906f7b0c1ca7426eeeb25cef722e5fc0f42094927f8"
+  },
+  "protocol_sha256": {
+    "preregistration.md": "01673ed2a9ec09ab015124cba30e68e3f9cd4e1c53c8892c91cb68cdf62f51e2"
+  },
+  "results_sha256": {
+    "results.json": "d9df00f3353a9a4144f73462908ad20b12b273acdb94a6a14ad5192df9e0be37",
+    "hospital_level.csv": "834408f4324209fe60abe67c3a8e4fbc5e3549337429e6d9252568d4214c58f4"
+  },
+  "files": {
+    "websites.csv": {
+      "rows": 780,
+      "sha256": "5f60f317adb126bfccc624a9de97c51d36cfa8b8103d42e0ba7db0d726989246"
+    },
+    "hospitals.csv": {
+      "rows": 1374,
+      "sha256": "536beb6fe801c4226aaea2ad723c6e00ba8d94d96252c32a42946df23c4facff"
+    },
+    "reliability_pairs.csv": {
+      "rows": 100,
+      "sha256": "58c851ecf795bf9c18474dbaae92c9ddaf2749807548bb4cafbf4a7877a5cedd"
+    },
+    "radar_benchmark.csv": {
+      "rows": 92,
+      "sha256": "2110c01fec2c650b8f75beec0b9b94f51e6633c7538e75d8e404585eb078b4cf"
+    },
+    "checks_long.parquet": {
+      "rows": 159979,
+      "sha256": "94a861cb0ad64fcd8ce11c55005d4add6f25a7da805563e4fff16c4431398ec5"
+    },
+    "checks_long.csv.gz": {
+      "rows": 159979,
+      "sha256": "348e62607ad1e0486ead1836f3b98c307150ed155b576d652cab641c626da5a0"
+    },
+    "codebook.md": {
+      "sha256": "f94d5a02bd0df62fe14605713e43eee5b65205bf811cd9fa60d0b0c7d8954f65"
+    }
+  },
+  "exploratory": {
+    "wave": "AC-2026-11-25",
+    "note": "address-corrected copy; not pre-registered"
+  }
+}

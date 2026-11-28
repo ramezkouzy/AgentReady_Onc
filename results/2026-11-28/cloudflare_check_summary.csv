@@ -1,0 +1,24 @@
+check_id,scope,successful_reports,pass_n,fail_n,neutral_n,other_n,determinate_n,pass_rate,source
+a2aAgentCard,origin_or_domain,703,0,657,0,46,657,0.0,Successful exact-URL reports; origin checks are report context
+acp,origin_or_domain,703,0,1,642,60,1,0.0,Successful exact-URL reports; origin checks are report context
+agentSkills,origin_or_domain,703,0,672,0,31,672,0.0,Successful exact-URL reports; origin checks are report context
+ap2,origin_or_domain,703,0,1,656,46,1,0.0,Successful exact-URL reports; origin checks are report context
+apiCatalog,origin_or_domain,703,0,641,0,62,641,0.0,Successful exact-URL reports; origin checks are report context
+ard,origin_or_domain,703,0,673,0,30,673,0.0,Successful exact-URL reports; origin checks are report context
+authMd,origin_or_domain,703,0,661,0,42,661,0.0,Successful exact-URL reports; origin checks are report context
+contentSignals,origin_or_domain,703,12,691,0,0,703,0.017069701280227598,Successful exact-URL reports; origin checks are report context
+dnsAid,origin_or_domain,703,0,639,0,64,639,0.0,Successful exact-URL reports; origin checks are report context
+linkHeaders,page_document,703,56,592,0,55,648,0.08641975308641975,Successful exact-URL reports; origin checks are report context
+markdownNegotiation,page_document,703,41,633,0,29,674,0.06083086053412463,Successful exact-URL reports; origin checks are report context
+mcpServerCard,origin_or_domain,703,0,674,0,29,674,0.0,Successful exact-URL reports; origin checks are report context
+mpp,origin_or_domain,703,0,1,581,121,1,0.0,Successful exact-URL reports; origin checks are report context
+oauthDiscovery,origin_or_domain,703,30,644,0,29,674,0.04451038575667656,Successful exact-URL reports; origin checks are report context
+oauthProtectedResource,mixed_or_unspecified,703,1,673,0,29,674,0.001483679525222552,Successful exact-URL reports; origin checks are report context
+personalAgentProtocol,origin_or_domain,703,0,662,0,41,662,0.0,Successful exact-URL reports; origin checks are report context
+robotsTxt,origin_or_domain,703,622,70,0,11,692,0.8988439306358381,Successful exact-URL reports; origin checks are report context
+robotsTxtAiRules,origin_or_domain,703,609,94,0,0,703,0.8662873399715505,Successful exact-URL reports; origin checks are report context
+sitemap,origin_or_domain,703,519,155,0,29,674,0.7700296735905044,Successful exact-URL reports; origin checks are report context
+ucp,origin_or_domain,703,0,1,638,64,1,0.0,Successful exact-URL reports; origin checks are report context
+webBotAuth,origin_or_domain,703,0,0,671,32,0,,Successful exact-URL reports; origin checks are report context
+webMcp,page_document,703,1,671,0,31,672,0.001488095238095238,Successful exact-URL reports; origin checks are report context
+x402,mixed_or_unspecified,703,0,1,618,84,1,0.0,Successful exact-URL reports; origin checks are report context

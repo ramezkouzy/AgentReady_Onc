@@ -1,0 +1,8 @@
+archetype,listed_url_n
+Unclassified: incomplete or uncovered criteria,726
+"SEO-Solid, Agent-Passive",154
+Access/policy-blocked (plan WAF-Walled),107
+Agent-Ready,82
+JS-Opaque,66
+Other observed HTTP failure,54
+Unclassified: preceding criteria unknown,15

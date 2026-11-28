@@ -1,0 +1,20 @@
+{
+  "source_directory": "/Volumes/Kouzy/AnalysisAgentReady/agent_ready_oncology_data/corrected_dataset",
+  "source_sha256": {
+    "hospitals.csv": "536beb6fe801c4226aaea2ad723c6e00ba8d94d96252c32a42946df23c4facff",
+    "websites.csv": "5f60f317adb126bfccc624a9de97c51d36cfa8b8103d42e0ba7db0d726989246"
+  },
+  "unique_listed_url_targets": 1204,
+  "program_records": 1374,
+  "records_with_listed_url": 1367,
+  "records_without_listed_url": 7,
+  "listed_targets_without_corrected_domain_mapping": 6,
+  "targets_with_path_or_query": 357,
+  "eligible_url_targets": 1198,
+  "invalid_url_targets": 6,
+  "normalizations": {
+    "none": 1204
+  },
+  "homepage_run": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/expanded_audit/runs/full_v1",
+  "pilot_targets": 14
+}

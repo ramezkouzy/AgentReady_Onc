@@ -1,0 +1,1806 @@
+{
+  "generated_utc": "2026-11-28T18:00:05.484138+00:00",
+  "analysis_date_chicago": "2026-11-28",
+  "random_seed": 20261128,
+  "bootstrap_repetitions": 2000,
+  "cohort": {
+    "program_records": 1374,
+    "coc_records": 1366,
+    "nci_only_records": 8,
+    "modeled_tier_records": 1287,
+    "listed_urls": 1204,
+    "program_records_with_listed_url": 1367,
+    "program_records_without_listed_url": 7,
+    "normalized_valid_urls": 1180,
+    "invalid_urls": 6,
+    "mapped_origins": 690,
+    "mapped_registrable_domains": 668,
+    "program_clusters": 681,
+    "tier_counts": {
+      "large_community": 802,
+      "academic": 261,
+      "small_community": 157,
+      "nci": 67,
+      "missing": 46,
+      "descriptive": 41
+    },
+    "source_kind_counts": {
+      "lighthouse": {
+        "new_delta_scan": 685,
+        "original_project": 473,
+        "current_session_completed": 36,
+        "invalid_url": 6,
+        "shared_exact_url_delta": 4
+      },
+      "cloudflare": {
+        "new_delta_scan": 720,
+        "original_project": 473,
+        "invalid_url": 6,
+        "shared_exact_url_delta": 4,
+        "current_session_completed": 1
+      }
+    },
+    "collection_dates_utc": {
+      "technical": [
+        "2026-11-27T22:52:12.383Z",
+        "2026-11-27T23:23:24.590Z"
+      ],
+      "lighthouse": [
+        "2026-11-18T18:37:55.898Z",
+        "2026-11-28T00:00:15.513Z"
+      ],
+      "cloudflare": [
+        "2026-11-18T18:29:02.080Z",
+        "2026-11-28T01:57:19.852Z"
+      ]
+    }
+  },
+  "score_summary": [
+    {
+      "unit": "Listed URL",
+      "metric": "Lighthouse agentic category (0\u2013100)",
+      "frame_n": 1204,
+      "missing_n": 279,
+      "n": 925,
+      "mean": 63.40864864864865,
+      "median": 50.0,
+      "q1": 49.0,
+      "q3": 100.0,
+      "median_ci_low": 50.0,
+      "median_ci_high": 56.00000000000001,
+      "ci_method": "2,000 cluster bootstrap replicates"
+    },
+    {
+      "unit": "Listed URL",
+      "metric": "Lighthouse accessibility (0\u2013100)",
+      "frame_n": 1204,
+      "missing_n": 279,
+      "n": 925,
+      "mean": 92.75783783783784,
+      "median": 95.0,
+      "q1": 89.0,
+      "q3": 99.0,
+      "median_ci_low": 94.5,
+      "median_ci_high": 96.0,
+      "ci_method": "2,000 cluster bootstrap replicates"
+    },
+    {
+      "unit": "Listed URL",
+      "metric": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "frame_n": 1204,
+      "missing_n": 584,
+      "n": 620,
+      "mean": 38.920967741935485,
+      "median": 43.0,
+      "q1": 43.0,
+      "q3": 43.0,
+      "median_ci_low": 43.0,
+      "median_ci_high": 43.0,
+      "ci_method": "2,000 cluster bootstrap replicates"
+    },
+    {
+      "unit": "Listed URL",
+      "metric": "Same-navigation initial HTML token coverage (%)",
+      "frame_n": 1204,
+      "missing_n": 308,
+      "n": 896,
+      "mean": 88.01082195601884,
+      "median": 99.0018528480067,
+      "q1": 86.70653242211607,
+      "q3": 100.0,
+      "median_ci_low": 98.40182648401826,
+      "median_ci_high": 99.54737477368741,
+      "ci_method": "2,000 cluster bootstrap replicates"
+    },
+    {
+      "unit": "Listed URL",
+      "metric": "Separate HTTP rendered-token coverage (%)",
+      "frame_n": 1204,
+      "missing_n": 417,
+      "n": 787,
+      "mean": 86.11562769407017,
+      "median": 98.49124924562463,
+      "q1": 85.50499697153239,
+      "q3": 100.0,
+      "median_ci_low": 97.63313609467455,
+      "median_ci_high": 99.1451090136019,
+      "ci_method": "2,000 cluster bootstrap replicates"
+    },
+    {
+      "unit": "Normalized submitted URL",
+      "metric": "Lighthouse agentic category (0\u2013100)",
+      "frame_n": 1180,
+      "missing_n": 271,
+      "n": 909,
+      "mean": 63.22882288228823,
+      "median": 50.0,
+      "q1": 49.0,
+      "q3": 100.0,
+      "median_ci_low": null,
+      "median_ci_high": null,
+      "ci_method": "not calculated"
+    },
+    {
+      "unit": "Normalized submitted URL",
+      "metric": "Lighthouse accessibility (0\u2013100)",
+      "frame_n": 1180,
+      "missing_n": 271,
+      "n": 909,
+      "mean": 92.6897689768977,
+      "median": 95.0,
+      "q1": 89.0,
+      "q3": 99.0,
+      "median_ci_low": null,
+      "median_ci_high": null,
+      "ci_method": "not calculated"
+    },
+    {
+      "unit": "Normalized submitted URL",
+      "metric": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "frame_n": 1180,
+      "missing_n": 567,
+      "n": 613,
+      "mean": 38.80587275693311,
+      "median": 43.0,
+      "q1": 43.0,
+      "q3": 43.0,
+      "median_ci_low": null,
+      "median_ci_high": null,
+      "ci_method": "not calculated"
+    },
+    {
+      "unit": "Normalized submitted URL",
+      "metric": "Same-navigation initial HTML token coverage (%)",
+      "frame_n": 1180,
+      "missing_n": 300,
+      "n": 880,
+      "mean": 88.02542476822536,
+      "median": 98.959753572691,
+      "q1": 86.70653242211607,
+      "q3": 100.0,
+      "median_ci_low": null,
+      "median_ci_high": null,
+      "ci_method": "not calculated"
+    },
+    {
+      "unit": "Normalized submitted URL",
+      "metric": "Separate HTTP rendered-token coverage (%)",
+      "frame_n": 1180,
+      "missing_n": 408,
+      "n": 772,
+      "mean": 85.99133407573179,
+      "median": 98.45027952340924,
+      "q1": 85.42488164254193,
+      "q3": 100.0,
+      "median_ci_low": null,
+      "median_ci_high": null,
+      "ci_method": "not calculated"
+    },
+    {
+      "unit": "Program record",
+      "metric": "Lighthouse agentic category (0\u2013100)",
+      "frame_n": 1374,
+      "missing_n": 308,
+      "n": 1066,
+      "mean": 64.07223264540337,
+      "median": 50.0,
+      "q1": 50.0,
+      "q3": 100.0,
+      "median_ci_low": null,
+      "median_ci_high": null,
+      "ci_method": "not calculated"
+    },
+    {
+      "unit": "Program record",
+      "metric": "Lighthouse accessibility (0\u2013100)",
+      "frame_n": 1374,
+      "missing_n": 308,
+      "n": 1066,
+      "mean": 93.10975609756098,
+      "median": 95.0,
+      "q1": 89.25,
+      "q3": 99.0,
+      "median_ci_low": null,
+      "median_ci_high": null,
+      "ci_method": "not calculated"
+    },
+    {
+      "unit": "Program record",
+      "metric": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "frame_n": 1374,
+      "missing_n": 662,
+      "n": 712,
+      "mean": 39.00140449438202,
+      "median": 43.0,
+      "q1": 43.0,
+      "q3": 43.0,
+      "median_ci_low": null,
+      "median_ci_high": null,
+      "ci_method": "not calculated"
+    },
+    {
+      "unit": "Program record",
+      "metric": "Same-navigation initial HTML token coverage (%)",
+      "frame_n": 1374,
+      "missing_n": 339,
+      "n": 1035,
+      "mean": 88.19342211848638,
+      "median": 98.9648033126294,
+      "q1": 86.58318425760287,
+      "q3": 100.0,
+      "median_ci_low": null,
+      "median_ci_high": null,
+      "ci_method": "not calculated"
+    },
+    {
+      "unit": "Program record",
+      "metric": "Separate HTTP rendered-token coverage (%)",
+      "frame_n": 1374,
+      "missing_n": 459,
+      "n": 915,
+      "mean": 86.47217525440097,
+      "median": 98.44961240310076,
+      "q1": 85.43307086614173,
+      "q3": 100.0,
+      "median_ci_low": null,
+      "median_ci_high": null,
+      "ci_method": "not calculated"
+    }
+  ],
+  "page_components": [
+    {
+      "scope": "page",
+      "stratum": "All listed URLs",
+      "measure": "Any schema.org markup",
+      "frame_n": 1204,
+      "positive_n": 652,
+      "observed_n": 928,
+      "missing_n": 276,
+      "rate": 0.7025862068965517
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed path/query",
+      "measure": "Any schema.org markup",
+      "frame_n": 357,
+      "positive_n": 215,
+      "observed_n": 282,
+      "missing_n": 75,
+      "rate": 0.7624113475177305
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed root",
+      "measure": "Any schema.org markup",
+      "frame_n": 847,
+      "positive_n": 437,
+      "observed_n": 646,
+      "missing_n": 201,
+      "rate": 0.6764705882352942
+    },
+    {
+      "scope": "page",
+      "stratum": "All listed URLs",
+      "measure": "Medical entity in JSON-LD",
+      "frame_n": 1204,
+      "positive_n": 331,
+      "observed_n": 928,
+      "missing_n": 276,
+      "rate": 0.3566810344827586
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed path/query",
+      "measure": "Medical entity in JSON-LD",
+      "frame_n": 357,
+      "positive_n": 129,
+      "observed_n": 282,
+      "missing_n": 75,
+      "rate": 0.4574468085106383
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed root",
+      "measure": "Medical entity in JSON-LD",
+      "frame_n": 847,
+      "positive_n": 202,
+      "observed_n": 646,
+      "missing_n": 201,
+      "rate": 0.3126934984520124
+    },
+    {
+      "scope": "page",
+      "stratum": "All listed URLs",
+      "measure": "Medical JSON-LD with name, telephone and address",
+      "frame_n": 1204,
+      "positive_n": 172,
+      "observed_n": 928,
+      "missing_n": 276,
+      "rate": 0.1853448275862069
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed path/query",
+      "measure": "Medical JSON-LD with name, telephone and address",
+      "frame_n": 357,
+      "positive_n": 71,
+      "observed_n": 282,
+      "missing_n": 75,
+      "rate": 0.25177304964539005
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed root",
+      "measure": "Medical JSON-LD with name, telephone and address",
+      "frame_n": 847,
+      "positive_n": 101,
+      "observed_n": 646,
+      "missing_n": 201,
+      "rate": 0.1563467492260062
+    },
+    {
+      "scope": "page",
+      "stratum": "All listed URLs",
+      "measure": "Invalid JSON-LD block",
+      "frame_n": 1204,
+      "positive_n": 18,
+      "observed_n": 928,
+      "missing_n": 276,
+      "rate": 0.01939655172413793
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed path/query",
+      "measure": "Invalid JSON-LD block",
+      "frame_n": 357,
+      "positive_n": 6,
+      "observed_n": 282,
+      "missing_n": 75,
+      "rate": 0.02127659574468085
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed root",
+      "measure": "Invalid JSON-LD block",
+      "frame_n": 847,
+      "positive_n": 12,
+      "observed_n": 646,
+      "missing_n": 201,
+      "rate": 0.018575851393188854
+    },
+    {
+      "scope": "page",
+      "stratum": "All listed URLs",
+      "measure": "Valid canonical URL syntax",
+      "frame_n": 1204,
+      "positive_n": 813,
+      "observed_n": 928,
+      "missing_n": 276,
+      "rate": 0.8760775862068966
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed path/query",
+      "measure": "Valid canonical URL syntax",
+      "frame_n": 357,
+      "positive_n": 253,
+      "observed_n": 282,
+      "missing_n": 75,
+      "rate": 0.8971631205673759
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed root",
+      "measure": "Valid canonical URL syntax",
+      "frame_n": 847,
+      "positive_n": 560,
+      "observed_n": 646,
+      "missing_n": 201,
+      "rate": 0.8668730650154799
+    },
+    {
+      "scope": "page",
+      "stratum": "All listed URLs",
+      "measure": "Parseable machine-readable date",
+      "frame_n": 1204,
+      "positive_n": 166,
+      "observed_n": 928,
+      "missing_n": 276,
+      "rate": 0.1788793103448276
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed path/query",
+      "measure": "Parseable machine-readable date",
+      "frame_n": 357,
+      "positive_n": 36,
+      "observed_n": 282,
+      "missing_n": 75,
+      "rate": 0.1276595744680851
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed root",
+      "measure": "Parseable machine-readable date",
+      "frame_n": 847,
+      "positive_n": 130,
+      "observed_n": 646,
+      "missing_n": 201,
+      "rate": 0.20123839009287925
+    },
+    {
+      "scope": "page",
+      "stratum": "All listed URLs",
+      "measure": "Unnamed visible HTTP link",
+      "frame_n": 1204,
+      "positive_n": 162,
+      "observed_n": 928,
+      "missing_n": 276,
+      "rate": 0.17456896551724138
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed path/query",
+      "measure": "Unnamed visible HTTP link",
+      "frame_n": 357,
+      "positive_n": 33,
+      "observed_n": 282,
+      "missing_n": 75,
+      "rate": 0.11702127659574468
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed root",
+      "measure": "Unnamed visible HTTP link",
+      "frame_n": 847,
+      "positive_n": 129,
+      "observed_n": 646,
+      "missing_n": 201,
+      "rate": 0.1996904024767802
+    },
+    {
+      "scope": "page",
+      "stratum": "All listed URLs",
+      "measure": "Generic visible HTTP link name",
+      "frame_n": 1204,
+      "positive_n": 421,
+      "observed_n": 928,
+      "missing_n": 276,
+      "rate": 0.4536637931034483
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed path/query",
+      "measure": "Generic visible HTTP link name",
+      "frame_n": 357,
+      "positive_n": 101,
+      "observed_n": 282,
+      "missing_n": 75,
+      "rate": 0.35815602836879434
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed root",
+      "measure": "Generic visible HTTP link name",
+      "frame_n": 847,
+      "positive_n": 320,
+      "observed_n": 646,
+      "missing_n": 201,
+      "rate": 0.4953560371517028
+    },
+    {
+      "scope": "page",
+      "stratum": "All listed URLs",
+      "measure": "Exactly one visible H1",
+      "frame_n": 1204,
+      "positive_n": 641,
+      "observed_n": 928,
+      "missing_n": 276,
+      "rate": 0.6907327586206896
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed path/query",
+      "measure": "Exactly one visible H1",
+      "frame_n": 357,
+      "positive_n": 235,
+      "observed_n": 282,
+      "missing_n": 75,
+      "rate": 0.8333333333333334
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed root",
+      "measure": "Exactly one visible H1",
+      "frame_n": 847,
+      "positive_n": 406,
+      "observed_n": 646,
+      "missing_n": 201,
+      "rate": 0.628482972136223
+    },
+    {
+      "scope": "page",
+      "stratum": "All listed URLs",
+      "measure": "Main text in initial HTML at least 50%",
+      "frame_n": 1204,
+      "positive_n": 818,
+      "observed_n": 896,
+      "missing_n": 308,
+      "rate": 0.9129464285714286
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed path/query",
+      "measure": "Main text in initial HTML at least 50%",
+      "frame_n": 357,
+      "positive_n": 252,
+      "observed_n": 272,
+      "missing_n": 85,
+      "rate": 0.9264705882352942
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed root",
+      "measure": "Main text in initial HTML at least 50%",
+      "frame_n": 847,
+      "positive_n": 566,
+      "observed_n": 624,
+      "missing_n": 223,
+      "rate": 0.907051282051282
+    },
+    {
+      "scope": "page",
+      "stratum": "All listed URLs",
+      "measure": "HTTP + text exposure proxy (not full functional endpoint)",
+      "frame_n": 1204,
+      "positive_n": 697,
+      "observed_n": 933,
+      "missing_n": 271,
+      "rate": 0.7470525187566989
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed path/query",
+      "measure": "HTTP + text exposure proxy (not full functional endpoint)",
+      "frame_n": 357,
+      "positive_n": 216,
+      "observed_n": 308,
+      "missing_n": 49,
+      "rate": 0.7012987012987013
+    },
+    {
+      "scope": "page",
+      "stratum": "Listed root",
+      "measure": "HTTP + text exposure proxy (not full functional endpoint)",
+      "frame_n": 847,
+      "positive_n": 481,
+      "observed_n": 625,
+      "missing_n": 222,
+      "rate": 0.7696
+    }
+  ],
+  "correlations": [
+    {
+      "analysis": "All waves",
+      "x": "Lighthouse agentic category (0\u2013100)",
+      "y": "Lighthouse accessibility (0\u2013100)",
+      "n": 909,
+      "clusters": 575,
+      "rho": 0.5728358026713761,
+      "ci_low": 0.4987010215705354,
+      "ci_high": 0.6375730867809063,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "All waves",
+      "x": "Lighthouse agentic category (0\u2013100)",
+      "y": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "n": 603,
+      "clusters": 419,
+      "rho": 0.15166818069411775,
+      "ci_low": 0.06171200462735097,
+      "ci_high": 0.23802389589054154,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "All waves",
+      "x": "Lighthouse accessibility (0\u2013100)",
+      "y": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "n": 603,
+      "clusters": 419,
+      "rho": 0.05503647250250784,
+      "ci_low": -0.04010567922037819,
+      "ci_high": 0.145411569197717,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "All waves",
+      "x": "Same-navigation initial HTML token coverage (%)",
+      "y": "Lighthouse agentic category (0\u2013100)",
+      "n": 866,
+      "clusters": 549,
+      "rho": 0.08174441968486425,
+      "ci_low": -0.0071601330464409,
+      "ci_high": 0.17795248978389602,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "Both vendor reports current wave",
+      "x": "Lighthouse agentic category (0\u2013100)",
+      "y": "Lighthouse accessibility (0\u2013100)",
+      "n": 565,
+      "clusters": 304,
+      "rho": 0.5648924677392615,
+      "ci_low": 0.4604643982077039,
+      "ci_high": 0.6475092966408053,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "Both vendor reports current wave",
+      "x": "Lighthouse agentic category (0\u2013100)",
+      "y": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "n": 358,
+      "clusters": 217,
+      "rho": 0.153697307634605,
+      "ci_low": 0.033612756854351944,
+      "ci_high": 0.26966835478019574,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "Both vendor reports current wave",
+      "x": "Lighthouse accessibility (0\u2013100)",
+      "y": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "n": 358,
+      "clusters": 217,
+      "rho": 0.011598636505569217,
+      "ci_low": -0.11162595973898506,
+      "ci_high": 0.12402304391491265,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "Both vendor reports current wave",
+      "x": "Same-navigation initial HTML token coverage (%)",
+      "y": "Lighthouse agentic category (0\u2013100)",
+      "n": 534,
+      "clusters": 287,
+      "rho": 0.05174662784266837,
+      "ci_low": -0.07456638327979423,
+      "ci_high": 0.18299912588920425,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "Matching vendor final URL",
+      "x": "Lighthouse agentic category (0\u2013100)",
+      "y": "Lighthouse accessibility (0\u2013100)",
+      "n": 735,
+      "clusters": 506,
+      "rho": 0.5646045726305242,
+      "ci_low": 0.48581352600175176,
+      "ci_high": 0.631892001700033,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "Matching vendor final URL",
+      "x": "Lighthouse agentic category (0\u2013100)",
+      "y": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "n": 593,
+      "clusters": 414,
+      "rho": 0.14323357912344714,
+      "ci_low": 0.0546742254090334,
+      "ci_high": 0.23486981006970328,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "Matching vendor final URL",
+      "x": "Lighthouse accessibility (0\u2013100)",
+      "y": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "n": 593,
+      "clusters": 414,
+      "rho": 0.047039478354735764,
+      "ci_low": -0.04922252681465171,
+      "ci_high": 0.14037919261760598,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "Matching vendor final URL",
+      "x": "Same-navigation initial HTML token coverage (%)",
+      "y": "Lighthouse agentic category (0\u2013100)",
+      "n": 710,
+      "clusters": 486,
+      "rho": 0.057601489326495135,
+      "ci_low": -0.03748948117570551,
+      "ci_high": 0.1510466303898347,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "No automated identity review flag",
+      "x": "Lighthouse agentic category (0\u2013100)",
+      "y": "Lighthouse accessibility (0\u2013100)",
+      "n": 845,
+      "clusters": 530,
+      "rho": 0.5820889540496014,
+      "ci_low": 0.5121661714573179,
+      "ci_high": 0.6425854395056694,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "No automated identity review flag",
+      "x": "Lighthouse agentic category (0\u2013100)",
+      "y": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "n": 562,
+      "clusters": 388,
+      "rho": 0.14075757149551626,
+      "ci_low": 0.04572310839477732,
+      "ci_high": 0.22728407833809838,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "No automated identity review flag",
+      "x": "Lighthouse accessibility (0\u2013100)",
+      "y": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "n": 562,
+      "clusters": 388,
+      "rho": 0.03537293670580599,
+      "ci_low": -0.06587652308252592,
+      "ci_high": 0.12757996417555037,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    },
+    {
+      "analysis": "No automated identity review flag",
+      "x": "Same-navigation initial HTML token coverage (%)",
+      "y": "Lighthouse agentic category (0\u2013100)",
+      "n": 807,
+      "clusters": 507,
+      "rho": 0.06678186464164815,
+      "ci_low": -0.02940324788549727,
+      "ci_high": 0.1644694929921775,
+      "method": "Spearman; cluster bootstrap percentile 95% CI; normalized submitted URLs"
+    }
+  ],
+  "equal_domain_summary": [
+    {
+      "unit": "Mapped registrable domain, mean of its linked program observations",
+      "metric": "Lighthouse agentic category (0\u2013100)",
+      "n": 575,
+      "mean": 61.363306485620384,
+      "median": 50.0,
+      "q1": 48.0,
+      "q3": 96.5
+    },
+    {
+      "unit": "Mapped registrable domain, mean of its linked program observations",
+      "metric": "Lighthouse accessibility (0\u2013100)",
+      "n": 575,
+      "mean": 92.16963638539112,
+      "median": 95.0,
+      "q1": 88.0,
+      "q3": 98.16666666666666
+    },
+    {
+      "unit": "Mapped registrable domain, mean of its linked program observations",
+      "metric": "Cloudflare seven-check Content Site profile (0\u2013100)",
+      "n": 424,
+      "mean": 38.25082904516867,
+      "median": 43.0,
+      "q1": 43.0,
+      "q3": 43.0
+    },
+    {
+      "unit": "Mapped registrable domain, mean of its linked program observations",
+      "metric": "Same-navigation initial HTML token coverage (%)",
+      "n": 557,
+      "mean": 89.03810665505965,
+      "median": 99.0178209801539,
+      "q1": 88.75584112149534,
+      "q3": 100.0
+    },
+    {
+      "unit": "Mapped registrable domain, mean of its linked program observations",
+      "metric": "Separate HTTP rendered-token coverage (%)",
+      "n": 476,
+      "mean": 86.01200589843916,
+      "median": 98.59891053638907,
+      "q1": 86.60554561717353,
+      "q3": 100.0
+    }
+  ],
+  "endpoint_status": [
+    {
+      "endpoint": "Proposed four-domain composite index",
+      "status": "Added: exploratory strict and coverage-qualified scores",
+      "reason": "Four domains x 25 points; strict n=332, qualified n=436. Scaling, estimated token ceiling and semantic weights are explicit post-collection assumptions."
+    },
+    {
+      "endpoint": "Functional Agent Accessibility",
+      "status": "Added: operationalized archived-evidence endpoint",
+      "reason": "HTTP 200 without recorded challenge + path-specific archived policy for the three plan tokens + raw/rendered character ratio >=0.50. Missing prerequisites remain unknown; no live commercial-agent task test."
+    },
+    {
+      "endpoint": "Accidental versus intentional AI blocking",
+      "status": "Declared policy categories added; intent not inferred",
+      "reason": "Path-specific named/wildcard refusal and training/retrieval policy categories are described. These do not establish institutional intent or actual commercial-agent access."
+    },
+    {
+      "endpoint": "Domain versus landing-page divergence",
+      "status": "Partial descriptive analysis",
+      "reason": "Current listed-page content paired with historical origin policy. Listed pages are not manually verified cancer landing pages."
+    },
+    {
+      "endpoint": "Cross-sector readiness gap",
+      "status": "Not estimable",
+      "reason": "No identical-pipeline 50-site external benchmark cohort was collected. Archived Radar component rates are contextual only."
+    },
+    {
+      "endpoint": "Accessibility\u2013agent readiness alignment",
+      "status": "Added: composite/vendor correlations",
+      "reason": "Strict composite versus Lighthouse accessibility n=329; cluster-bootstrap correlation intervals. Lighthouse is an automated accessibility proxy, not a standalone axe severity count."
+    },
+    {
+      "endpoint": "Institutional and geographic associations",
+      "status": "Added composite and functional-accessibility models",
+      "reason": "Four study tiers, RUCA, safety-net, address topology and server-header signal. RUCC/SVI and verified WAF categories remain unavailable."
+    },
+    {
+      "endpoint": "Mutually exclusive four archetypes",
+      "status": "Added: partial classification with explicit residuals",
+      "reason": "Precedence resolves overlaps. Unknown prerequisites, uncovered criteria and other HTTP errors retain separate residual categories."
+    },
+    {
+      "endpoint": "RUCC and SVI gradient",
+      "status": "Not estimable",
+      "reason": "No county/ZIP/FIPS linkage or SVI variables in supplied cohort. Available rural variable is tract RUCA 2020 codes 4\u201310."
+    },
+    {
+      "endpoint": "Random-intercept composite model",
+      "status": "Added: converged REML random-intercept model",
+      "reason": "306 complete programs across 174 mapped registrable domains, plus clustered OLS and functional-accessibility GLM. Mapping must match observed origin."
+    },
+    {
+      "endpoint": "Manual validation agreement",
+      "status": "Not estimable",
+      "reason": "No independently labeled 30-program manual validation sample; no kappa or validation accuracy claimed."
+    }
+  ],
+  "model_inventory": [
+    {
+      "outcome": "lh_agentic",
+      "model": "OLS",
+      "analysis": "Adjusted",
+      "candidate_program_n": 1287,
+      "complete_case_n": 820,
+      "excluded_n": 467,
+      "clusters": 481,
+      "formula": "lh_agentic ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(lh_wave)",
+      "missing_by_variable": {
+        "lh_agentic": 267,
+        "rural_indicator": 7,
+        "safety_net_indicator": 249,
+        "path_or_query": 6,
+        "institutional_subdomain": 12
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.92533952888009,
+      "condition_number": 14.549632860352743,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "lh_agentic",
+      "model": "OLS",
+      "analysis": "Add beds and ownership",
+      "candidate_program_n": 1287,
+      "complete_case_n": 820,
+      "excluded_n": 467,
+      "clusters": 481,
+      "formula": "lh_agentic ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(lh_wave) + log_beds + C(ownership_group)",
+      "missing_by_variable": {
+        "lh_agentic": 267,
+        "rural_indicator": 7,
+        "safety_net_indicator": 249,
+        "path_or_query": 6,
+        "institutional_subdomain": 12,
+        "log_beds": 224,
+        "ownership_group": 224
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.9164213837235741,
+      "condition_number": 93.40220206180594,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "lh_agentic",
+      "model": "OLS",
+      "analysis": "Current wave only",
+      "candidate_program_n": 723,
+      "complete_case_n": 481,
+      "excluded_n": 242,
+      "clusters": 259,
+      "formula": "lh_agentic ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain",
+      "missing_by_variable": {
+        "lh_agentic": 135,
+        "rural_indicator": 6,
+        "safety_net_indicator": 133,
+        "path_or_query": 0,
+        "institutional_subdomain": 6
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.16025166964739004,
+      "condition_number": 13.254250381115208,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "lh_agentic",
+      "model": "OLS",
+      "analysis": "Exclude identity review flags",
+      "candidate_program_n": 1206,
+      "complete_case_n": 764,
+      "excluded_n": 442,
+      "clusters": 441,
+      "formula": "lh_agentic ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(lh_wave)",
+      "missing_by_variable": {
+        "lh_agentic": 253,
+        "rural_indicator": 4,
+        "safety_net_indicator": 233,
+        "path_or_query": 0,
+        "institutional_subdomain": 2
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.9101428779092938,
+      "condition_number": 14.310324725116562,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "cf_content",
+      "model": "OLS",
+      "analysis": "Adjusted",
+      "candidate_program_n": 1287,
+      "complete_case_n": 555,
+      "excluded_n": 732,
+      "clusters": 357,
+      "formula": "cf_content ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(cf_wave)",
+      "missing_by_variable": {
+        "cf_content": 610,
+        "rural_indicator": 7,
+        "safety_net_indicator": 249,
+        "path_or_query": 6,
+        "institutional_subdomain": 12
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.11729128137769282,
+      "condition_number": 14.368862361778458,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "cf_content",
+      "model": "OLS",
+      "analysis": "Add beds and ownership",
+      "candidate_program_n": 1287,
+      "complete_case_n": 555,
+      "excluded_n": 732,
+      "clusters": 357,
+      "formula": "cf_content ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(cf_wave) + log_beds + C(ownership_group)",
+      "missing_by_variable": {
+        "cf_content": 610,
+        "rural_indicator": 7,
+        "safety_net_indicator": 249,
+        "path_or_query": 6,
+        "institutional_subdomain": 12,
+        "log_beds": 224,
+        "ownership_group": 224
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.10643566996492504,
+      "condition_number": 94.34974320685126,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "cf_content",
+      "model": "OLS",
+      "analysis": "Current wave only",
+      "candidate_program_n": 723,
+      "complete_case_n": 308,
+      "excluded_n": 415,
+      "clusters": 186,
+      "formula": "cf_content ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain",
+      "missing_by_variable": {
+        "cf_content": 347,
+        "rural_indicator": 6,
+        "safety_net_indicator": 133,
+        "path_or_query": 0,
+        "institutional_subdomain": 6
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.4560393601714584,
+      "condition_number": 12.109821537447834,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "cf_content",
+      "model": "OLS",
+      "analysis": "Exclude identity review flags",
+      "candidate_program_n": 1206,
+      "complete_case_n": 519,
+      "excluded_n": 687,
+      "clusters": 330,
+      "formula": "cf_content ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(cf_wave)",
+      "missing_by_variable": {
+        "cf_content": 573,
+        "rural_indicator": 4,
+        "safety_net_indicator": 233,
+        "path_or_query": 0,
+        "institutional_subdomain": 2
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.01782019390299418,
+      "condition_number": 14.28535650998939,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "browser_measured",
+      "model": "Binomial GLM",
+      "analysis": "Adjusted",
+      "candidate_program_n": 1287,
+      "complete_case_n": 1030,
+      "excluded_n": 257,
+      "clusters": 559,
+      "formula": "browser_measured ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain",
+      "missing_by_variable": {
+        "browser_measured": 0,
+        "rural_indicator": 7,
+        "safety_net_indicator": 249,
+        "path_or_query": 6,
+        "institutional_subdomain": 12
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.43993344159538317,
+      "condition_number": 14.226892395269768,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "browser_measured",
+      "model": "Binomial GLM",
+      "analysis": "Add beds and ownership",
+      "candidate_program_n": 1287,
+      "complete_case_n": 1030,
+      "excluded_n": 257,
+      "clusters": 559,
+      "formula": "browser_measured ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + log_beds + C(ownership_group)",
+      "missing_by_variable": {
+        "browser_measured": 0,
+        "rural_indicator": 7,
+        "safety_net_indicator": 249,
+        "path_or_query": 6,
+        "institutional_subdomain": 12,
+        "log_beds": 224,
+        "ownership_group": 224
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.5763597527486723,
+      "condition_number": 91.58822710928288,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "browser_measured",
+      "model": "Binomial GLM",
+      "analysis": "Exclude identity review flags",
+      "candidate_program_n": 1206,
+      "complete_case_n": 971,
+      "excluded_n": 235,
+      "clusters": 516,
+      "formula": "browser_measured ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain",
+      "missing_by_variable": {
+        "browser_measured": 0,
+        "rural_indicator": 4,
+        "safety_net_indicator": 233,
+        "path_or_query": 0,
+        "institutional_subdomain": 2
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.43397546662649,
+      "condition_number": 14.05779569785809,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "http_content_proxy",
+      "model": "Binomial GLM",
+      "analysis": "Adjusted",
+      "candidate_program_n": 1287,
+      "complete_case_n": 823,
+      "excluded_n": 464,
+      "clusters": 470,
+      "formula": "http_content_proxy ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain",
+      "missing_by_variable": {
+        "http_content_proxy": 263,
+        "rural_indicator": 7,
+        "safety_net_indicator": 249,
+        "path_or_query": 6,
+        "institutional_subdomain": 12
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.07240253158647925,
+      "condition_number": 14.01692913729915,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "http_content_proxy",
+      "model": "Binomial GLM",
+      "analysis": "Add beds and ownership",
+      "candidate_program_n": 1287,
+      "complete_case_n": 823,
+      "excluded_n": 464,
+      "clusters": 470,
+      "formula": "http_content_proxy ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + log_beds + C(ownership_group)",
+      "missing_by_variable": {
+        "http_content_proxy": 263,
+        "rural_indicator": 7,
+        "safety_net_indicator": 249,
+        "path_or_query": 6,
+        "institutional_subdomain": 12,
+        "log_beds": 224,
+        "ownership_group": 224
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.09453666596807037,
+      "condition_number": 91.87969496160268,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    },
+    {
+      "outcome": "http_content_proxy",
+      "model": "Binomial GLM",
+      "analysis": "Exclude identity review flags",
+      "candidate_program_n": 1206,
+      "complete_case_n": 780,
+      "excluded_n": 426,
+      "clusters": 440,
+      "formula": "http_content_proxy ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain",
+      "missing_by_variable": {
+        "http_content_proxy": 233,
+        "rural_indicator": 4,
+        "safety_net_indicator": 233,
+        "path_or_query": 0,
+        "institutional_subdomain": 2
+      },
+      "warnings": [],
+      "status": "estimated",
+      "joint_tier_p": 0.14831097014307737,
+      "condition_number": 13.935431804936975,
+      "covariance": "cluster robust by supplied health-system/domain cluster_id"
+    }
+  ],
+  "software": {
+    "python": "3.10.4",
+    "numpy": "1.26.3",
+    "pandas": "2.2.0",
+    "scipy": "1.12.0",
+    "statsmodels": "0.14.5"
+  },
+  "analysis_code_sha256": "023801d4e3ad301593591512a9075f0bd62098803800b54d3a307a88b48e220c",
+  "composite_analysis": {
+    "summary": [
+      {
+        "unit": "Listed URL",
+        "metric": "strict_composite",
+        "frame_n": 1204,
+        "missing_n": 872,
+        "n": 332,
+        "median": 51.75097998358569,
+        "q1": 47.07672030673599,
+        "q3": 55.25878302694282,
+        "mean": 51.77214614475559,
+        "median_ci_low": 51.49558984309558,
+        "median_ci_high": 52.32182188424949
+      },
+      {
+        "unit": "Listed URL",
+        "metric": "coverage_qualified_composite",
+        "frame_n": 1204,
+        "missing_n": 768,
+        "n": 436,
+        "median": 52.013364972265165,
+        "q1": 47.77099031560089,
+        "q3": 55.25878302694282,
+        "mean": 51.74228766098962,
+        "median_ci_low": 51.495731174240234,
+        "median_ci_high": 53.06260460515853
+      },
+      {
+        "unit": "Listed URL",
+        "metric": "access_governance_score",
+        "frame_n": 1204,
+        "missing_n": 444,
+        "n": 760,
+        "median": 20.0,
+        "q1": 20.0,
+        "q3": 20.0,
+        "mean": 18.611842105263158,
+        "median_ci_low": 20.0,
+        "median_ci_high": 20.0
+      },
+      {
+        "unit": "Listed URL",
+        "metric": "machine_delivery_score",
+        "frame_n": 1204,
+        "missing_n": 793,
+        "n": 411,
+        "median": 5.0,
+        "q1": 5.0,
+        "q3": 5.0,
+        "mean": 5.97323600973236,
+        "median_ci_low": 5.0,
+        "median_ci_high": 5.0
+      },
+      {
+        "unit": "Listed URL",
+        "metric": "semantic_js_score",
+        "frame_n": 1204,
+        "missing_n": 435,
+        "n": 769,
+        "median": 19.27309996846421,
+        "q1": 15.833333333333334,
+        "q3": 23.40268830152327,
+        "mean": 19.382425929591378,
+        "median_ci_low": 17.0,
+        "median_ci_high": 21.35616321776248
+      },
+      {
+        "unit": "Listed URL",
+        "metric": "protocols_trust_score",
+        "frame_n": 1204,
+        "missing_n": 601,
+        "n": 603,
+        "median": 5.229389141596548,
+        "q1": 5.070613518499709,
+        "q3": 10.086362949856575,
+        "mean": 7.00132907442984,
+        "median_ci_low": 5.147399957194287,
+        "median_ci_high": 5.400170314424199
+      },
+      {
+        "unit": "Program record",
+        "metric": "strict_composite",
+        "frame_n": 1374,
+        "missing_n": 974,
+        "n": 400,
+        "median": 51.7291467549269,
+        "q1": 47.154561022698765,
+        "q3": 55.10148326961393,
+        "mean": 51.65889826650532,
+        "median_ci_low": null,
+        "median_ci_high": null
+      },
+      {
+        "unit": "Program record",
+        "metric": "coverage_qualified_composite",
+        "frame_n": 1374,
+        "missing_n": 856,
+        "n": 518,
+        "median": 51.80856428443032,
+        "q1": 47.94266903776095,
+        "q3": 55.08164094232331,
+        "mean": 51.61836535954595,
+        "median_ci_low": null,
+        "median_ci_high": null
+      },
+      {
+        "unit": "Program record",
+        "metric": "access_governance_score",
+        "frame_n": 1374,
+        "missing_n": 506,
+        "n": 868,
+        "median": 20.0,
+        "q1": 20.0,
+        "q3": 20.0,
+        "mean": 18.67511520737327,
+        "median_ci_low": null,
+        "median_ci_high": null
+      },
+      {
+        "unit": "Program record",
+        "metric": "machine_delivery_score",
+        "frame_n": 1374,
+        "missing_n": 880,
+        "n": 494,
+        "median": 5.0,
+        "q1": 5.0,
+        "q3": 5.0,
+        "mean": 5.941295546558704,
+        "median_ci_low": null,
+        "median_ci_high": null
+      },
+      {
+        "unit": "Program record",
+        "metric": "semantic_js_score",
+        "frame_n": 1374,
+        "missing_n": 479,
+        "n": 895,
+        "median": 19.363317757009344,
+        "q1": 15.624921334172434,
+        "q3": 23.25,
+        "mean": 19.352873608906595,
+        "median_ci_low": null,
+        "median_ci_high": null
+      },
+      {
+        "unit": "Program record",
+        "metric": "protocols_trust_score",
+        "frame_n": 1374,
+        "missing_n": 670,
+        "n": 704,
+        "median": 5.184505312808908,
+        "q1": 5.066528913451061,
+        "q3": 10.076736611172342,
+        "mean": 6.949062099454287,
+        "median_ci_low": null,
+        "median_ci_high": null
+      }
+    ],
+    "component_coverage": [
+      {
+        "component": "access_http",
+        "domain": "Access and bot governance",
+        "max_points": 10,
+        "observed_n": 987,
+        "unavailable_n": 217,
+        "mean_fraction": 0.8409321175278622,
+        "fully_met_n": 830,
+        "zero_n": 157
+      },
+      {
+        "component": "robots_present",
+        "domain": "Access and bot governance",
+        "max_points": 5,
+        "observed_n": 775,
+        "unavailable_n": 429,
+        "mean_fraction": 0.9625806451612903,
+        "fully_met_n": 746,
+        "zero_n": 29
+      },
+      {
+        "component": "retrieval_allowed",
+        "domain": "Access and bot governance",
+        "max_points": 5,
+        "observed_n": 775,
+        "unavailable_n": 429,
+        "mean_fraction": 0.9625806451612903,
+        "fully_met_n": 746,
+        "zero_n": 29
+      },
+      {
+        "component": "content_signal",
+        "domain": "Access and bot governance",
+        "max_points": 5,
+        "observed_n": 813,
+        "unavailable_n": 391,
+        "mean_fraction": 0.01845018450184502,
+        "fully_met_n": 15,
+        "zero_n": 798
+      },
+      {
+        "component": "sitemap",
+        "domain": "Machine-readable delivery",
+        "max_points": 5,
+        "observed_n": 690,
+        "unavailable_n": 514,
+        "mean_fraction": 0.9130434782608695,
+        "fully_met_n": 630,
+        "zero_n": 60
+      },
+      {
+        "component": "link_header",
+        "domain": "Machine-readable delivery",
+        "max_points": 5,
+        "observed_n": 547,
+        "unavailable_n": 657,
+        "mean_fraction": 0.10603290676416818,
+        "fully_met_n": 58,
+        "zero_n": 489
+      },
+      {
+        "component": "markdown",
+        "domain": "Machine-readable delivery",
+        "max_points": 10,
+        "observed_n": 636,
+        "unavailable_n": 568,
+        "mean_fraction": 0.06132075471698113,
+        "fully_met_n": 39,
+        "zero_n": 597
+      },
+      {
+        "component": "llms_within_ceiling",
+        "domain": "Machine-readable delivery",
+        "max_points": 5,
+        "observed_n": 725,
+        "unavailable_n": 479,
+        "mean_fraction": 0.09793103448275862,
+        "fully_met_n": 71,
+        "zero_n": 654
+      },
+      {
+        "component": "ssr_ratio",
+        "domain": "Semantic and JS interpretability",
+        "max_points": 10,
+        "observed_n": 769,
+        "unavailable_n": 435,
+        "mean_fraction": 0.9111116038429514,
+        "fully_met_n": 538,
+        "zero_n": 7
+      },
+      {
+        "component": "healthcare_jsonld",
+        "domain": "Semantic and JS interpretability",
+        "max_points": 8,
+        "observed_n": 928,
+        "unavailable_n": 276,
+        "mean_fraction": 0.5344827586206896,
+        "fully_met_n": 496,
+        "zero_n": 432
+      },
+      {
+        "component": "semantic_controls",
+        "domain": "Semantic and JS interpretability",
+        "max_points": 7,
+        "observed_n": 928,
+        "unavailable_n": 276,
+        "mean_fraction": 0.8300390582368163,
+        "fully_met_n": 340,
+        "zero_n": 3
+      },
+      {
+        "component": "canonical",
+        "domain": "Protocols and trust signals",
+        "max_points": 5,
+        "observed_n": 928,
+        "unavailable_n": 276,
+        "mean_fraction": 0.8760775862068966,
+        "fully_met_n": 813,
+        "zero_n": 115
+      },
+      {
+        "component": "temporal",
+        "domain": "Protocols and trust signals",
+        "max_points": 5,
+        "observed_n": 928,
+        "unavailable_n": 276,
+        "mean_fraction": 0.3459051724137931,
+        "fully_met_n": 321,
+        "zero_n": 607
+      },
+      {
+        "component": "protocol",
+        "domain": "Protocols and trust signals",
+        "max_points": 10,
+        "observed_n": 620,
+        "unavailable_n": 584,
+        "mean_fraction": 0.0532258064516129,
+        "fully_met_n": 33,
+        "zero_n": 587
+      },
+      {
+        "component": "html_efficiency",
+        "domain": "Protocols and trust signals",
+        "max_points": 5,
+        "observed_n": 829,
+        "unavailable_n": 375,
+        "mean_fraction": 0.03148029200760903,
+        "fully_met_n": 0,
+        "zero_n": 29
+      }
+    ],
+    "functional": [
+      {
+        "unit": "Listed URL",
+        "endpoint": "functional_accessibility",
+        "frame_n": 1204,
+        "observed_n": 808,
+        "pass_n": 562,
+        "unknown_n": 396,
+        "pass_rate": 0.6955445544554455
+      },
+      {
+        "unit": "Listed URL",
+        "endpoint": "functional_user_fetcher_sensitivity",
+        "frame_n": 1204,
+        "observed_n": 807,
+        "pass_n": 572,
+        "unknown_n": 397,
+        "pass_rate": 0.7087980173482032
+      },
+      {
+        "unit": "Program record",
+        "endpoint": "functional_accessibility",
+        "frame_n": 1374,
+        "observed_n": 919,
+        "pass_n": 652,
+        "unknown_n": 455,
+        "pass_rate": 0.7094668117519043
+      },
+      {
+        "unit": "Program record",
+        "endpoint": "functional_user_fetcher_sensitivity",
+        "frame_n": 1374,
+        "observed_n": 918,
+        "pass_n": 662,
+        "unknown_n": 456,
+        "pass_rate": 0.7211328976034859
+      }
+    ],
+    "correlations": [
+      {
+        "x": "strict_composite",
+        "y": "lh_accessibility",
+        "n": 329,
+        "clusters": 210,
+        "rho": 0.13472068127994705,
+        "ci_low": 0.011252780683961742,
+        "ci_high": 0.26507480641097075
+      },
+      {
+        "x": "strict_composite",
+        "y": "lh_agentic",
+        "n": 329,
+        "clusters": 210,
+        "rho": 0.10535447952241359,
+        "ci_low": -0.024121967230290607,
+        "ci_high": 0.237379883119387
+      },
+      {
+        "x": "strict_composite",
+        "y": "cf_content",
+        "n": 313,
+        "clusters": 205,
+        "rho": 0.5700631402998897,
+        "ci_low": 0.4703421040876469,
+        "ci_high": 0.6600571273484082
+      },
+      {
+        "x": "coverage_qualified_composite",
+        "y": "lh_accessibility",
+        "n": 431,
+        "clusters": 273,
+        "rho": 0.1538835317646224,
+        "ci_low": 0.042880680104703806,
+        "ci_high": 0.26294340892989027
+      },
+      {
+        "x": "strict_composite",
+        "y": "no_protocol_manifest_composite",
+        "n": 329,
+        "clusters": 210,
+        "rho": 0.9381423323480664,
+        "ci_low": 0.9044231005746538,
+        "ci_high": 0.9617205026785923
+      },
+      {
+        "x": "strict_composite",
+        "y": "all_semantics_required_composite",
+        "n": 329,
+        "clusters": 210,
+        "rho": 0.9285462154107027,
+        "ci_low": 0.9016402432948729,
+        "ci_high": 0.949055405785235
+      },
+      {
+        "x": "strict_composite",
+        "y": "same_navigation_composite",
+        "n": 329,
+        "clusters": 210,
+        "rho": 0.9953271287856718,
+        "ci_low": 0.9836857370710442,
+        "ci_high": 1.0
+      }
+    ],
+    "sensitivities": [
+      {
+        "analysis": "strict_composite",
+        "n": 332,
+        "median": 51.75097998358569,
+        "q1": 47.07672030673599,
+        "q3": 55.25878302694282,
+        "mean": 51.77214614475559,
+        "mean_change_vs_strict": 0.0,
+        "max_absolute_change": 0.0
+      },
+      {
+        "analysis": "no_protocol_manifest_composite",
+        "n": 332,
+        "median": 56.758994791798656,
+        "q1": 50.46120051122665,
+        "q3": 59.05232776317983,
+        "mean": 55.45164645674954,
+        "mean_change_vs_strict": 3.6795003119939613,
+        "max_absolute_change": 9.929617299463274
+      },
+      {
+        "analysis": "all_semantics_required_composite",
+        "n": 332,
+        "median": 48.12918810163772,
+        "q1": 44.89499723361834,
+        "q3": 53.35198557075061,
+        "mean": 48.68598098372631,
+        "mean_change_vs_strict": -3.0861651610292697,
+        "max_absolute_change": 6.987499999999997
+      },
+      {
+        "analysis": "same_navigation_composite",
+        "n": 332,
+        "median": 51.80856428443032,
+        "q1": 47.07672030673599,
+        "q3": 55.27246439299885,
+        "mean": 51.801474587507826,
+        "mean_change_vs_strict": 0.029328442752250064,
+        "max_absolute_change": 9.274785801713584
+      },
+      {
+        "analysis": "llms_estimated_token_ceiling_8192",
+        "n": 332,
+        "median": 51.72366795429973,
+        "q1": 47.07672030673599,
+        "q3": 55.25702903604373,
+        "mean": 51.72696542186402,
+        "mean_change_vs_strict": -0.045180722891566265,
+        "max_absolute_change": 5.0
+      },
+      {
+        "analysis": "llms_estimated_token_ceiling_32768",
+        "n": 332,
+        "median": 51.75097998358569,
+        "q1": 47.07672030673599,
+        "q3": 55.25878302694282,
+        "mean": 51.77214614475559,
+        "mean_change_vs_strict": 0.0,
+        "max_absolute_change": 0.0
+      },
+      {
+        "analysis": "llms_estimated_token_ceiling_131072",
+        "n": 332,
+        "median": 51.75097998358569,
+        "q1": 47.08627665132869,
+        "q3": 55.25878302694282,
+        "mean": 51.8022666266833,
+        "mean_change_vs_strict": 0.030120481927710843,
+        "max_absolute_change": 5.0
+      }
+    ],
+    "model_inventory": [
+      {
+        "outcome": "strict_composite",
+        "model": "Clustered OLS",
+        "program_n": 309,
+        "clusters": 176,
+        "formula": "strict_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+        "status": "estimated",
+        "warnings": []
+      },
+      {
+        "outcome": "strict_composite",
+        "model": "MixedLM",
+        "program_n": 306,
+        "clusters": 174,
+        "formula": "strict_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+        "random_intercept_variance": 72.55016192266332,
+        "residual_variance": 5.956342661458958,
+        "converged": true,
+        "status": "estimated",
+        "warnings": []
+      },
+      {
+        "outcome": "coverage_qualified_composite",
+        "model": "Clustered OLS",
+        "program_n": 399,
+        "clusters": 228,
+        "formula": "coverage_qualified_composite ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+        "status": "estimated",
+        "warnings": []
+      },
+      {
+        "outcome": "functional_accessibility",
+        "model": "Binomial GLM",
+        "program_n": 710,
+        "clusters": 408,
+        "formula": "functional_accessibility ~ C(tier_group, Treatment(reference=\"nci\")) + rural_indicator + safety_net_indicator + path_or_query + institutional_subdomain + C(edge_group)",
+        "status": "estimated",
+        "warnings": []
+      }
+    ],
+    "equal_domain_summary": [
+      {
+        "metric": "strict_composite",
+        "n": 210,
+        "median": 51.707669463651,
+        "q1": 46.205643539152994,
+        "q3": 56.25966661049456,
+        "mean": 51.560529931201145
+      },
+      {
+        "metric": "coverage_qualified_composite",
+        "n": 274,
+        "median": 51.99914667182762,
+        "q1": 47.098302977464286,
+        "q3": 56.19804901891554,
+        "mean": 51.499737560832436
+      },
+      {
+        "metric": "functional_accessibility",
+        "n": 489,
+        "median": 1.0,
+        "q1": 0.0,
+        "q3": 1.0,
+        "mean": 0.6783032017580631
+      }
+    ],
+    "archetypes": [
+      {
+        "archetype": "Unclassified: incomplete or uncovered criteria",
+        "listed_url_n": 726
+      },
+      {
+        "archetype": "SEO-Solid, Agent-Passive",
+        "listed_url_n": 154
+      },
+      {
+        "archetype": "Access/policy-blocked (plan WAF-Walled)",
+        "listed_url_n": 107
+      },
+      {
+        "archetype": "Agent-Ready",
+        "listed_url_n": 82
+      },
+      {
+        "archetype": "JS-Opaque",
+        "listed_url_n": 66
+      },
+      {
+        "archetype": "Other observed HTTP failure",
+        "listed_url_n": 54
+      },
+      {
+        "archetype": "Unclassified: preceding criteria unknown",
+        "listed_url_n": 15
+      }
+    ],
+    "bounds": {
+      "mean_observed_points": 65.68936877076412,
+      "median_observed_points": 85.0,
+      "median_lower": 42.50068549730287,
+      "median_upper": 67.0
+    },
+    "bootstrap_repetitions": 2000,
+    "seed": 20261128,
+    "status": "Exploratory post-collection operationalization",
+    "measurement_sha256": "e953f1938826b06a291181d4125cf25b92ea325b2dc24d7ff5116427426f2f7b",
+    "analysis_sha256": "67feb32b71e7f2daa04bc0cc731a40c6a157ea22ca2e0d1323d69df2a45d9391"
+  },
+  "analysis_includes_composite": true
+}

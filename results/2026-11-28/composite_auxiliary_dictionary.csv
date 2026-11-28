@@ -1,0 +1,28 @@
+field,definition
+strict_composite,Sum of the 15 weighted observed fractions. Missing unless all 100 possible points were observed.
+coverage_qualified_composite,Sum of four observed-domain fractions rescaled to 25 each. Requires >=20/25 observed possible points in every domain; changes effective weights.
+observed_points,"Sum of maximum weights for components whose measurement is determinate, including measured zeros. Information coverage, not earned points."
+lower_bound,"Known earned points with all unknown components at zero. Missing-data identification bound, not an imputed score or confidence interval."
+upper_bound,"Known earned points plus maximum weights for all unknown components. Missing-data identification bound, not a confidence interval."
+main_landmarks,Count of main/role=main elements in archived rendered HTML after attribute/inline-style hiding checks. External CSS cannot be reconstructed.
+nav_landmarks,Count of nav/role=navigation elements under the same structural hiding checks.
+eligible_controls,"Non-hidden input, button, select and textarea elements in archived rendered HTML; input type=hidden excluded."
+labeled_controls,"Eligible controls with structural aria-label/aria-labelledby, associated or wrapping label, or native button/input naming evidence."
+control_label_fraction,Structurally labeled / eligible controls; defined as 1 if no eligible controls exist. Not the full accessible-name algorithm.
+raw_main_text_characters,Unicode character count of clean main text from the standalone HTTP archive.
+rendered_main_text_characters,Unicode character count of archived visible main text from the browser navigation.
+same_navigation_ssr_ratio,"Capped initial-browser-response / rendered main-text character ratio; sensitivity, separate from the primary HTTP/rendered ratio and token overlap."
+page_html_kb,"Standalone raw HTTP HTML body bytes / 1024, when HTTP HTML measurement is usable."
+estimated_html_tokens,"ceil(raw HTML bytes / 4), an approximate size proxy, not tokenizer output."
+llms_estimated_tokens,ceil(recorded original fetch-check content_length / 4); approximate and unavailable without status/length-resolved archived text evidence.
+cms_signatures,"Nonexclusive WordPress, Drupal, Sitecore, Adobe AEM and Next.js markup/path signatures. A heuristic, not verified CMS identification."
+edge_signal,"Vendor token detected in the archived HTTP Server header, or not_detected. No detection does not establish the absence of a CDN/WAF."
+policy_class,Precise path-specific categories for the three plan tokens and three training tokens. These do not classify whole-site bans or institutional intent.
+all_retrieval_blocked,All three exact plan tokens denied by archived rules at the observed path/query; missing if the rules are indeterminate.
+functional_accessibility,HTTP 200 without recorded challenge AND all plan tokens permitted by archived path rules AND HTTP/rendered character ratio >=0.50. Three-valued logic preserves unknowns.
+functional_user_fetcher_sensitivity,"Same criterion with ChatGPT-User, Claude-User and Perplexity-User instead of the plan token set."
+root_resource_alignment,An archived origin source record exists for the observed origin. Individual resource checks are additionally filtered to actual resource-request origin.
+vendor_page_alignment,The selected usable Cloudflare report final document matches the observed HTTP page document; individual page-check evidence is also checked where available.
+origin_source_file,"Path of the fixed retained original base-origin report, or first selected page report only when no base-origin record exists. Full archive hash is in composite_evidence_manifest.json."
+origin_observation_time,Timestamp of that archived origin report. It can precede the current page observation; this is not a same-day snapshot.
+archetype,Exclusive plan-inspired classification with explicitly added precedence. Unknown criteria and uncovered cases retain residual categories.

@@ -1,0 +1,86 @@
+{
+  "completed_origins": 690,
+  "target_origins": 690,
+  "http_states": {
+    "measured": 573,
+    "http_error": 83,
+    "network_error": 34
+  },
+  "browser_states": {
+    "measured": 648,
+    "non_html": 1,
+    "http_error": 12,
+    "browser_error": 29
+  },
+  "mapped_hospitals_at_measured_browser_origins": 1315,
+  "same_navigation_text_coverage": {
+    "n": 621,
+    "median": 0.9916267942583732,
+    "below_25_percent": 23,
+    "below_75_percent": 97,
+    "rendered_pages_below_50_tokens": 27,
+    "note": "Descriptive cut points only; no validated ready/not-ready threshold"
+  },
+  "headline_components": [
+    {
+      "measure": "Explicit schema.org JSON-LD context",
+      "n": 384,
+      "denominator": 648,
+      "percent": 59.25925925925926
+    },
+    {
+      "measure": "Schema.org markup in JSON-LD, microdata or RDFa",
+      "n": 425,
+      "denominator": 648,
+      "percent": 65.58641975308642
+    },
+    {
+      "measure": "Medical entity in schema.org JSON-LD",
+      "n": 184,
+      "denominator": 648,
+      "percent": 28.395061728395063
+    },
+    {
+      "measure": "Medical entity exposing name, telephone and address",
+      "n": 83,
+      "denominator": 648,
+      "percent": 12.808641975308642
+    },
+    {
+      "measure": "At least one invalid JSON-LD block",
+      "n": 10,
+      "denominator": 648,
+      "percent": 1.5432098765432098
+    },
+    {
+      "measure": "Syntactically valid HTTP(S) canonical",
+      "n": 551,
+      "denominator": 648,
+      "percent": 85.03086419753086
+    },
+    {
+      "measure": "More than one distinct canonical target",
+      "n": 0,
+      "denominator": 648,
+      "percent": 0.0
+    },
+    {
+      "measure": "At least one parseable machine-readable date",
+      "n": 141,
+      "denominator": 648,
+      "percent": 21.75925925925926
+    },
+    {
+      "measure": "At least one unnamed visible HTTP anchor (DOM proxy)",
+      "n": 146,
+      "denominator": 648,
+      "percent": 22.530864197530864
+    },
+    {
+      "measure": "At least one generic visible HTTP anchor name",
+      "n": 318,
+      "denominator": 648,
+      "percent": 49.074074074074076
+    }
+  ]
+}

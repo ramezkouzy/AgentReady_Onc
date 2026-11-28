@@ -1,0 +1,1452 @@
+[
+  {
+    "domain": "Access and policy",
+    "variable": "cf_scanner_blocked",
+    "availability": "existing",
+    "exact_definition": "Original study flag, with cf_block_kind retained; not all agent clients are necessarily blocked",
+    "denominator": "All mapped origins; report indeterminate/missing separately",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "edge_block_confirmed",
+    "availability": "existing",
+    "exact_definition": "Original study repeat-confirmed composite, retain edge_block_tool and edge_block_cf_source",
+    "denominator": "All mapped origins; report indeterminate/missing separately",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "robots_refuses_named_ai",
+    "availability": "existing",
+    "exact_definition": "Original parsed whole-site refusal naming an AI-search or user-directed token",
+    "denominator": "All mapped origins; report indeterminate/missing separately",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "robots_refuses_star_only",
+    "availability": "existing",
+    "exact_definition": "Original whole-site refusal inherited only through wildcard user-agent",
+    "denominator": "All mapped origins; report indeterminate/missing separately",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "robots_refuses_training_only",
+    "availability": "existing",
+    "exact_definition": "Original restriction limited to training crawlers; separate from patient-facing restrictions",
+    "denominator": "All mapped origins; report indeterminate/missing separately",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "robots_determinate",
+    "availability": "existing",
+    "exact_definition": "Original study ability to parse or otherwise determine robots policy",
+    "denominator": "All mapped origins; report indeterminate/missing separately",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "lh_challenge_passed",
+    "availability": "existing",
+    "exact_definition": "Original worker challenge flag followed by final HTTP 200; distinguish from sustained denial",
+    "denominator": "All mapped origins; report indeterminate/missing separately",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "cf_h1_robotsTxt",
+    "availability": "existing",
+    "exact_definition": "Original usable robots.txt check",
+    "denominator": "Original eligible origins; H1 aggregates within registrable domain",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "cf_h1_sitemap",
+    "availability": "existing",
+    "exact_definition": "Original valid sitemap check",
+    "denominator": "Original eligible origins; H1 aggregates within registrable domain",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "cf_h1_linkHeaders",
+    "availability": "existing",
+    "exact_definition": "Original qualifying Link header check",
+    "denominator": "Original eligible origins; H1 aggregates within registrable domain",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "cf_h1_markdownNegotiation",
+    "availability": "existing",
+    "exact_definition": "Original Markdown negotiation check",
+    "denominator": "Original eligible origins; H1 aggregates within registrable domain",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Reference summaries",
+    "variable": "cf_content_site_score",
+    "availability": "existing",
+    "exact_definition": "Study-derived rounded pass/non-neutral fraction over its seven Content Site checks, times 100",
+    "denominator": "Original nonmissing eligible results",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Reference summaries",
+    "variable": "lh_agentic_fraction",
+    "availability": "existing",
+    "exact_definition": "Study-derived pass fraction (score >=0.9), excluding n/a, informational, error, unableToCheck and WebMCP; CLS median",
+    "denominator": "Original nonmissing eligible results",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Reference summaries",
+    "variable": "lh_accessibility",
+    "availability": "existing",
+    "exact_definition": "Original Lighthouse automated accessibility category score",
+    "denominator": "Original nonmissing eligible results",
+    "source": "corrected_dataset/websites.csv",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:agent-accessibility-tree",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:link-name",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:button-name",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:label",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:heading-order",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:aria-roles",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:aria-required-children",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:aria-required-parent",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:aria-valid-attr-value",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:aria-hidden-focus",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:label-content-name-mismatch",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "lighthouse:cumulative-layout-shift",
+    "availability": "existing",
+    "exact_definition": "Pinned Lighthouse audit; preserve pass/fail/n/a/error and original score; do not double-count summary and constituent audits",
+    "denominator": "Applicable measured pages; failures and n/a separate",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Optional agent conventions",
+    "variable": "lighthouse:llms-txt",
+    "availability": "existing",
+    "exact_definition": "Original audit including missing/fetch-error/n/a status; absence is not proven inability to use site",
+    "denominator": "Measured pages, explicitly separating presence and validity denominators",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Optional agent conventions",
+    "variable": "lighthouse:ard-schema",
+    "availability": "existing",
+    "exact_definition": "Original audit including missing/fetch-error/n/a status; absence is not proven inability to use site",
+    "denominator": "Measured pages, explicitly separating presence and validity denominators",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Optional agent conventions",
+    "variable": "lighthouse:webmcp-registered-tools",
+    "availability": "existing",
+    "exact_definition": "Original audit including missing/fetch-error/n/a status; absence is not proven inability to use site",
+    "denominator": "Measured pages, explicitly separating presence and validity denominators",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Optional agent conventions",
+    "variable": "lighthouse:webmcp-form-coverage",
+    "availability": "existing",
+    "exact_definition": "Original audit including missing/fetch-error/n/a status; absence is not proven inability to use site",
+    "denominator": "Measured pages, explicitly separating presence and validity denominators",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Optional agent conventions",
+    "variable": "lighthouse:webmcp-schema-validity",
+    "availability": "existing",
+    "exact_definition": "Original audit including missing/fetch-error/n/a status; absence is not proven inability to use site",
+    "denominator": "Measured pages, explicitly separating presence and validity denominators",
+    "source": "corrected_dataset/checks_long.csv.gz",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "http.status",
+    "availability": "new_scan",
+    "exact_definition": "Final observed main-document HTTP status; null for no response",
+    "denominator": "All 690 directed targets",
+    "source": "new site JSON: http",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "http.state",
+    "availability": "new_scan",
+    "exact_definition": "measured, http_error, challenge_signature, non_html, extraction_error, network_error, or browser_error",
+    "denominator": "All 690 directed targets",
+    "source": "new site JSON: http",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "http.url",
+    "availability": "new_scan",
+    "exact_definition": "Final observed URL",
+    "denominator": "All 690 directed targets",
+    "source": "new site JSON: http",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "http.duration_ms",
+    "availability": "new_scan",
+    "exact_definition": "Elapsed milliseconds for client retrieval stage",
+    "denominator": "All 690 directed targets",
+    "source": "new site JSON: http",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "browser.status",
+    "availability": "new_scan",
+    "exact_definition": "Final observed main-document HTTP status; null for no response",
+    "denominator": "All 690 directed targets",
+    "source": "new site JSON: browser",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "browser.state",
+    "availability": "new_scan",
+    "exact_definition": "measured, http_error, challenge_signature, non_html, extraction_error, network_error, or browser_error",
+    "denominator": "All 690 directed targets",
+    "source": "new site JSON: browser",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "browser.url",
+    "availability": "new_scan",
+    "exact_definition": "Final observed URL",
+    "denominator": "All 690 directed targets",
+    "source": "new site JSON: browser",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "browser.duration_ms",
+    "availability": "new_scan",
+    "exact_definition": "Elapsed milliseconds for client retrieval stage",
+    "denominator": "All 690 directed targets",
+    "source": "new site JSON: browser",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "browser.challenge_encountered",
+    "availability": "new_scan",
+    "exact_definition": "Any main navigation status 401/403/429/503 or cf-mitigated challenge header; an encounter, not proven bot blocking",
+    "denominator": "All attempted browser targets",
+    "source": "new site JSON",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "browser.challenge_resolved",
+    "availability": "new_scan",
+    "exact_definition": "Challenge encountered but final browser state is measured",
+    "denominator": "All attempted browser targets",
+    "source": "new site JSON",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "http.last_modified_header",
+    "availability": "new_scan",
+    "exact_definition": "Observed Last-Modified response header; not evidence of clinical content freshness",
+    "denominator": "Responses with a header; absence reported separately",
+    "source": "new site JSON: http.headers",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "http.x_robots_tag",
+    "availability": "new_scan",
+    "exact_definition": "Observed X-Robots-Tag header; search indexing directives are not equivalent to denial of all agent access",
+    "denominator": "Responses with a header; absence reported separately",
+    "source": "new site JSON: http.headers",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "http.last_modified_header_present",
+    "availability": "derived_new_scan",
+    "exact_definition": "Nonempty observed header on a usable HTML observation; false means absent, null means unusable observation",
+    "denominator": "Usable HTML observations for this client",
+    "source": "derived from new response headers",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "http.x_robots_tag_present",
+    "availability": "derived_new_scan",
+    "exact_definition": "Nonempty observed header on a usable HTML observation; false means absent, null means unusable observation",
+    "denominator": "Usable HTML observations for this client",
+    "source": "derived from new response headers",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "http_final_host_outside_frame_domain",
+    "availability": "derived_new_scan",
+    "exact_definition": "Final HTTP(S) hostname is neither the original site_id nor a subdomain of it; an identity-review flag, not proof of a wrong site",
+    "denominator": "Observations with a syntactically valid final HTTP(S) URL",
+    "source": "derived from final URL and original registrable domain",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "browser.last_modified_header",
+    "availability": "new_scan",
+    "exact_definition": "Observed Last-Modified response header; not evidence of clinical content freshness",
+    "denominator": "Responses with a header; absence reported separately",
+    "source": "new site JSON: browser.headers",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "browser.x_robots_tag",
+    "availability": "new_scan",
+    "exact_definition": "Observed X-Robots-Tag header; search indexing directives are not equivalent to denial of all agent access",
+    "denominator": "Responses with a header; absence reported separately",
+    "source": "new site JSON: browser.headers",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "browser.last_modified_header_present",
+    "availability": "derived_new_scan",
+    "exact_definition": "Nonempty observed header on a usable HTML observation; false means absent, null means unusable observation",
+    "denominator": "Usable HTML observations for this client",
+    "source": "derived from new response headers",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "browser.x_robots_tag_present",
+    "availability": "derived_new_scan",
+    "exact_definition": "Nonempty observed header on a usable HTML observation; false means absent, null means unusable observation",
+    "denominator": "Usable HTML observations for this client",
+    "source": "derived from new response headers",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Access and policy",
+    "variable": "browser_final_host_outside_frame_domain",
+    "availability": "derived_new_scan",
+    "exact_definition": "Final HTTP(S) hostname is neither the original site_id nor a subdomain of it; an identity-review flag, not proof of a wrong site",
+    "denominator": "Observations with a syntactically valid final HTTP(S) URL",
+    "source": "derived from final URL and original registrable domain",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Content exposure",
+    "variable": "http_main_tokens",
+    "availability": "new_scan",
+    "exact_definition": "Standalone HTTP response parsed offline; Unicode alphanumeric tokens in extracted main text",
+    "denominator": "Usable HTML observations for this profile; missing on failures",
+    "source": "metrics and compressed text evidence",
+    "unit": "page observation",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Content exposure",
+    "variable": "initial_main_tokens",
+    "availability": "new_scan",
+    "exact_definition": "HTML payload of the final browser main navigation parsed offline; Unicode alphanumeric tokens in extracted main text",
+    "denominator": "Usable HTML observations for this profile; missing on failures",
+    "source": "metrics and compressed text evidence",
+    "unit": "page observation",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Content exposure",
+    "variable": "rendered_main_tokens",
+    "availability": "new_scan",
+    "exact_definition": "Browser DOM four seconds after DOMContentLoaded or navigation timeout; Unicode alphanumeric tokens in extracted main text",
+    "denominator": "Usable HTML observations for this profile; missing on failures",
+    "source": "metrics and compressed text evidence",
+    "unit": "page observation",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Content exposure",
+    "variable": "initial_html_token_coverage",
+    "availability": "new_scan",
+    "exact_definition": "sum over tokens of min(count_initial, count_rendered) / rendered token count; lowercase Unicode alphanumeric tokenization; same browser navigation",
+    "denominator": "Required usable pair; token measures require >=50 rendered tokens; link measure >=1 rendered destination",
+    "source": "metrics",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Content exposure",
+    "variable": "initial_to_rendered_token_ratio",
+    "availability": "new_scan",
+    "exact_definition": "initial extracted token count / rendered extracted token count, not capped at 1",
+    "denominator": "Required usable pair; token measures require >=50 rendered tokens; link measure >=1 rendered destination",
+    "source": "metrics",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Content exposure",
+    "variable": "http_to_rendered_token_coverage",
+    "availability": "new_scan",
+    "exact_definition": "Multiset coverage of rendered tokens by separate HTTP response; transport/cookie/timing differences remain",
+    "denominator": "Required usable pair; token measures require >=50 rendered tokens; link measure >=1 rendered destination",
+    "source": "metrics",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Content exposure",
+    "variable": "initial_html_link_coverage",
+    "availability": "new_scan",
+    "exact_definition": "Distinct rendered visible HTTP anchor destinations also present in initial HTML / distinct rendered visible HTTP anchor destinations",
+    "denominator": "Required usable pair; token measures require >=50 rendered tokens; link measure >=1 rendered destination",
+    "source": "metrics",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Content exposure",
+    "variable": "clients_same_final_url",
+    "availability": "new_scan",
+    "exact_definition": "Whether HTTP and browser final URLs are identical; needed when interpreting cross-client coverage",
+    "denominator": "Required usable pair; token measures require >=50 rendered tokens; link measure >=1 rendered destination",
+    "source": "metrics",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_unnamed_http_anchor_fraction",
+    "availability": "derived_new_scan",
+    "exact_definition": "initial_unnamed_http_anchor_count / initial_http_anchor_count",
+    "denominator": "Usable observations with >=1 HTTP(S) anchor",
+    "source": "derived from new DOM measurements",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_generic_named_http_anchor_fraction",
+    "availability": "derived_new_scan",
+    "exact_definition": "initial_generic_named_http_anchor_count / initial_http_anchor_count",
+    "denominator": "Usable observations with >=1 HTTP(S) anchor",
+    "source": "derived from new DOM measurements",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_unnamed_http_anchor_fraction",
+    "availability": "derived_new_scan",
+    "exact_definition": "rendered_unnamed_http_anchor_count / rendered_http_anchor_count",
+    "denominator": "Usable observations with >=1 HTTP(S) anchor",
+    "source": "derived from new DOM measurements",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_generic_named_http_anchor_fraction",
+    "availability": "derived_new_scan",
+    "exact_definition": "rendered_generic_named_http_anchor_count / rendered_http_anchor_count",
+    "denominator": "Usable observations with >=1 HTTP(S) anchor",
+    "source": "derived from new DOM measurements",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_http_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "Number of a[href] resolving to HTTP(S); rendered view excludes hidden anchors",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_unique_http_destinations",
+    "availability": "new_scan",
+    "exact_definition": "Distinct resolved HTTP(S) anchor destinations",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_unnamed_http_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "HTTP anchors without a DOM-name proxy: aria-labelledby, aria-label, text, image alt, title in that order",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_generic_named_http_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "Names exactly matching fixed list: click here, here, read more, learn more, more, details, view more, see more, continue, next, previous, back, go, link",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_repeated_name_multiple_destinations_count",
+    "availability": "new_scan",
+    "exact_definition": "Distinct nonempty names shared by anchors pointing to more than one distinct destination; descriptive, not necessarily an error",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_pdf_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "Anchor href ends in .pdf, optionally followed by query or fragment; destination not fetched",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_telephone_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "Anchor href starts with tel:",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_email_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "Anchor href starts with mailto:",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_heading_count",
+    "availability": "new_scan",
+    "exact_definition": "Number of h1-h6 elements, visible in rendered profile",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_h1_count",
+    "availability": "new_scan",
+    "exact_definition": "Number of h1 elements, visible in rendered profile",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_empty_heading_count",
+    "availability": "new_scan",
+    "exact_definition": "Heading elements with empty normalized text",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_heading_level_jump_count",
+    "availability": "new_scan",
+    "exact_definition": "Adjacent headings in DOM order jump upward numerically by >1, e.g. h2 to h4; not a conformance verdict",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_jsonld_block_count",
+    "availability": "new_scan",
+    "exact_definition": "script[type=application/ld+json] count; includes invalid JSON",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_jsonld_parseable_count",
+    "availability": "new_scan",
+    "exact_definition": "JSON-LD blocks that parse as JSON; not full vocabulary validation",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_jsonld_invalid_count",
+    "availability": "new_scan",
+    "exact_definition": "JSON-LD blocks that fail JSON.parse",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_jsonld_schema_context_block_count",
+    "availability": "new_scan",
+    "exact_definition": "Parseable blocks containing explicit http(s)://schema.org context",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_schema_org_types",
+    "availability": "new_scan",
+    "exact_definition": "Distinct @type names inside an explicit/inherited schema.org context, walking arrays and @graph",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_medical_schema_object_count",
+    "availability": "new_scan",
+    "exact_definition": "Objects typed Hospital, MedicalClinic, Physician, MedicalOrganization or MedicalBusiness in schema.org context",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_medical_schema_name_count",
+    "availability": "new_scan",
+    "exact_definition": "Medical objects with nonempty name",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_medical_schema_telephone_count",
+    "availability": "new_scan",
+    "exact_definition": "Medical objects with nonempty telephone",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_medical_schema_address_count",
+    "availability": "new_scan",
+    "exact_definition": "Medical objects with nonempty address",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_medical_schema_name_telephone_address_count",
+    "availability": "new_scan",
+    "exact_definition": "Medical objects exposing all three fields; does not verify accuracy or which hospital they describe",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_schema_contactpoint_object_count",
+    "availability": "new_scan",
+    "exact_definition": "Objects explicitly typed ContactPoint in schema.org context",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_microdata_schema_scope_count",
+    "availability": "derived_new_scan",
+    "exact_definition": "itemscope elements with an explicit schema.org itemtype URI",
+    "denominator": "Usable HTML pages; remote contexts are not fetched or guessed",
+    "source": "offline metadata.py applied to archived initial HTML/rendered DOM",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_microdata_schema_types",
+    "availability": "derived_new_scan",
+    "exact_definition": "Distinct schema.org types in microdata itemtype attributes",
+    "denominator": "Usable HTML pages; remote contexts are not fetched or guessed",
+    "source": "offline metadata.py applied to archived initial HTML/rendered DOM",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_rdfa_schema_typed_element_count",
+    "availability": "derived_new_scan",
+    "exact_definition": "Elements with schema.org RDFa typeof resolved from a full URI, inherited vocab or declared prefix",
+    "denominator": "Usable HTML pages; remote contexts are not fetched or guessed",
+    "source": "offline metadata.py applied to archived initial HTML/rendered DOM",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_rdfa_schema_types",
+    "availability": "derived_new_scan",
+    "exact_definition": "Distinct resolved schema.org RDFa types",
+    "denominator": "Usable HTML pages; remote contexts are not fetched or guessed",
+    "source": "offline metadata.py applied to archived initial HTML/rendered DOM",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "initial_schema_any_format_present",
+    "availability": "derived_new_scan",
+    "exact_definition": "Parseable JSON-LD with explicit schema.org context or type, a schema.org microdata scope, or a schema.org RDFa typed element",
+    "denominator": "Usable HTML pages; remote contexts are not fetched or guessed",
+    "source": "offline metadata.py applied to archived initial HTML/rendered DOM",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "initial_language_present",
+    "availability": "derived_new_scan",
+    "exact_definition": "Nonempty html lang attribute; false means absent, null means page unmeasurable",
+    "denominator": "Usable HTML pages",
+    "source": "derived from new markup extraction",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "initial_language",
+    "availability": "new_scan",
+    "exact_definition": "html lang attribute, or null when absent",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "initial_canonical_count",
+    "availability": "new_scan",
+    "exact_definition": "link elements whose rel token list contains canonical",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "initial_canonical_valid_http_count",
+    "availability": "new_scan",
+    "exact_definition": "Canonical href values resolving syntactically to HTTP(S); not verified by visiting destination",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "initial_canonical_distinct_valid_count",
+    "availability": "new_scan",
+    "exact_definition": "Number of distinct syntactically valid canonical targets; >1 is a conflicting-target signal",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "initial_canonical_cross_origin",
+    "availability": "new_scan",
+    "exact_definition": "At least one canonical resolves outside observed page origin; descriptive only",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "initial_machine_date_evidence_count",
+    "availability": "new_scan",
+    "exact_definition": "datePublished/dateModified in schema.org JSON-LD; fixed date meta names; time datetime attributes",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "initial_machine_date_iso_count",
+    "availability": "new_scan",
+    "exact_definition": "Those dates parse as ISO date/date-time with a real calendar date",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "initial_machine_date_future_count",
+    "availability": "new_scan",
+    "exact_definition": "ISO dates >24 hours after observation; not an accuracy judgment",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "initial_meta_robots_noindex",
+    "availability": "new_scan",
+    "exact_definition": "robots/googlebot/bingbot meta content contains noindex or none",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "initial_meta_robots_nofollow",
+    "availability": "new_scan",
+    "exact_definition": "robots/googlebot/bingbot meta content contains nofollow or none",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_http_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "Number of a[href] resolving to HTTP(S); rendered view excludes hidden anchors",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_unique_http_destinations",
+    "availability": "new_scan",
+    "exact_definition": "Distinct resolved HTTP(S) anchor destinations",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_unnamed_http_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "HTTP anchors without a DOM-name proxy: aria-labelledby, aria-label, text, image alt, title in that order",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_generic_named_http_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "Names exactly matching fixed list: click here, here, read more, learn more, more, details, view more, see more, continue, next, previous, back, go, link",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_repeated_name_multiple_destinations_count",
+    "availability": "new_scan",
+    "exact_definition": "Distinct nonempty names shared by anchors pointing to more than one distinct destination; descriptive, not necessarily an error",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_pdf_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "Anchor href ends in .pdf, optionally followed by query or fragment; destination not fetched",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_telephone_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "Anchor href starts with tel:",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_email_anchor_count",
+    "availability": "new_scan",
+    "exact_definition": "Anchor href starts with mailto:",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_heading_count",
+    "availability": "new_scan",
+    "exact_definition": "Number of h1-h6 elements, visible in rendered profile",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_h1_count",
+    "availability": "new_scan",
+    "exact_definition": "Number of h1 elements, visible in rendered profile",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_empty_heading_count",
+    "availability": "new_scan",
+    "exact_definition": "Heading elements with empty normalized text",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_heading_level_jump_count",
+    "availability": "new_scan",
+    "exact_definition": "Adjacent headings in DOM order jump upward numerically by >1, e.g. h2 to h4; not a conformance verdict",
+    "denominator": "Usable HTML pages; fractions derived only with nonzero relevant element counts",
+    "source": "metrics and links evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_jsonld_block_count",
+    "availability": "new_scan",
+    "exact_definition": "script[type=application/ld+json] count; includes invalid JSON",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_jsonld_parseable_count",
+    "availability": "new_scan",
+    "exact_definition": "JSON-LD blocks that parse as JSON; not full vocabulary validation",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_jsonld_invalid_count",
+    "availability": "new_scan",
+    "exact_definition": "JSON-LD blocks that fail JSON.parse",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_jsonld_schema_context_block_count",
+    "availability": "new_scan",
+    "exact_definition": "Parseable blocks containing explicit http(s)://schema.org context",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_schema_org_types",
+    "availability": "new_scan",
+    "exact_definition": "Distinct @type names inside an explicit/inherited schema.org context, walking arrays and @graph",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_medical_schema_object_count",
+    "availability": "new_scan",
+    "exact_definition": "Objects typed Hospital, MedicalClinic, Physician, MedicalOrganization or MedicalBusiness in schema.org context",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_medical_schema_name_count",
+    "availability": "new_scan",
+    "exact_definition": "Medical objects with nonempty name",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_medical_schema_telephone_count",
+    "availability": "new_scan",
+    "exact_definition": "Medical objects with nonempty telephone",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_medical_schema_address_count",
+    "availability": "new_scan",
+    "exact_definition": "Medical objects with nonempty address",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_medical_schema_name_telephone_address_count",
+    "availability": "new_scan",
+    "exact_definition": "Medical objects exposing all three fields; does not verify accuracy or which hospital they describe",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_schema_contactpoint_object_count",
+    "availability": "new_scan",
+    "exact_definition": "Objects explicitly typed ContactPoint in schema.org context",
+    "denominator": "Usable HTML pages; medical completeness conditional on >=1 medical object",
+    "source": "offline metadata.py and archived HTML; collection-time values retained for traceability",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_microdata_schema_scope_count",
+    "availability": "derived_new_scan",
+    "exact_definition": "itemscope elements with an explicit schema.org itemtype URI",
+    "denominator": "Usable HTML pages; remote contexts are not fetched or guessed",
+    "source": "offline metadata.py applied to archived initial HTML/rendered DOM",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_microdata_schema_types",
+    "availability": "derived_new_scan",
+    "exact_definition": "Distinct schema.org types in microdata itemtype attributes",
+    "denominator": "Usable HTML pages; remote contexts are not fetched or guessed",
+    "source": "offline metadata.py applied to archived initial HTML/rendered DOM",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_rdfa_schema_typed_element_count",
+    "availability": "derived_new_scan",
+    "exact_definition": "Elements with schema.org RDFa typeof resolved from a full URI, inherited vocab or declared prefix",
+    "denominator": "Usable HTML pages; remote contexts are not fetched or guessed",
+    "source": "offline metadata.py applied to archived initial HTML/rendered DOM",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_rdfa_schema_types",
+    "availability": "derived_new_scan",
+    "exact_definition": "Distinct resolved schema.org RDFa types",
+    "denominator": "Usable HTML pages; remote contexts are not fetched or guessed",
+    "source": "offline metadata.py applied to archived initial HTML/rendered DOM",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Machine-readable structure",
+    "variable": "rendered_schema_any_format_present",
+    "availability": "derived_new_scan",
+    "exact_definition": "Parseable JSON-LD with explicit schema.org context or type, a schema.org microdata scope, or a schema.org RDFa typed element",
+    "denominator": "Usable HTML pages; remote contexts are not fetched or guessed",
+    "source": "offline metadata.py applied to archived initial HTML/rendered DOM",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "rendered_language_present",
+    "availability": "derived_new_scan",
+    "exact_definition": "Nonempty html lang attribute; false means absent, null means page unmeasurable",
+    "denominator": "Usable HTML pages",
+    "source": "derived from new markup extraction",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "rendered_language",
+    "availability": "new_scan",
+    "exact_definition": "html lang attribute, or null when absent",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "rendered_canonical_count",
+    "availability": "new_scan",
+    "exact_definition": "link elements whose rel token list contains canonical",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "rendered_canonical_valid_http_count",
+    "availability": "new_scan",
+    "exact_definition": "Canonical href values resolving syntactically to HTTP(S); not verified by visiting destination",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "rendered_canonical_distinct_valid_count",
+    "availability": "new_scan",
+    "exact_definition": "Number of distinct syntactically valid canonical targets; >1 is a conflicting-target signal",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "rendered_canonical_cross_origin",
+    "availability": "new_scan",
+    "exact_definition": "At least one canonical resolves outside observed page origin; descriptive only",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "rendered_machine_date_evidence_count",
+    "availability": "new_scan",
+    "exact_definition": "datePublished/dateModified in schema.org JSON-LD; fixed date meta names; time datetime attributes",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "rendered_machine_date_iso_count",
+    "availability": "new_scan",
+    "exact_definition": "Those dates parse as ISO date/date-time with a real calendar date",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "rendered_machine_date_future_count",
+    "availability": "new_scan",
+    "exact_definition": "ISO dates >24 hours after observation; not an accuracy judgment",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "rendered_meta_robots_noindex",
+    "availability": "new_scan",
+    "exact_definition": "robots/googlebot/bingbot meta content contains noindex or none",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Discovery and provenance",
+    "variable": "rendered_meta_robots_nofollow",
+    "availability": "new_scan",
+    "exact_definition": "robots/googlebot/bingbot meta content contains nofollow or none",
+    "denominator": "Usable HTML pages; absent feature is a negative, inaccessible page is missing",
+    "source": "metrics and date/canonical/meta evidence",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Outside Paper 1",
+    "variable": "navigation_depth_to_patient_tasks",
+    "availability": "deferred",
+    "exact_definition": "Requires task destination discovery; reserved for sequel",
+    "denominator": "Not applicable",
+    "source": "not collected",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Outside Paper 1",
+    "variable": "appointment_second_opinion_records_pathways",
+    "availability": "deferred",
+    "exact_definition": "Requires patient-task discovery; reserved for sequel",
+    "denominator": "Not applicable",
+    "source": "not collected",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Outside Paper 1",
+    "variable": "agent_task_success",
+    "availability": "deferred",
+    "exact_definition": "Requires actual agent trials and outcome criteria; reserved for sequel",
+    "denominator": "Not applicable",
+    "source": "not collected",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  },
+  {
+    "domain": "Outside Paper 1",
+    "variable": "clinical_accuracy_or_freshness",
+    "availability": "deferred",
+    "exact_definition": "Not inferred from dates, metadata or structured data",
+    "denominator": "Not applicable",
+    "source": "not collected",
+    "unit": "website origin",
+    "interpretation": "Observed technical signal; not task completion"
+  }
+]

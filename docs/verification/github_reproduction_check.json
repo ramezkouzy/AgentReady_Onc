@@ -1,0 +1,14 @@
+{
+  "tables_compared": [
+    "score_summary.csv",
+    "correlations.csv",
+    "clustered_models.csv",
+    "composite_summary.csv",
+    "composite_models.csv",
+    "composite_correlations.csv",
+    "composite_component_coverage.csv"
+  ],
+  "numerical_tolerance": 1e-10,
+  "matches_frozen_results": true,
+  "website_requests": 0
+}

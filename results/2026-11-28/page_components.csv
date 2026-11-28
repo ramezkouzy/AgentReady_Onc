@@ -1,0 +1,34 @@
+scope,stratum,measure,frame_n,positive_n,observed_n,missing_n,rate
+page,All listed URLs,Any schema.org markup,1204,652,928,276,0.7025862068965517
+page,Listed path/query,Any schema.org markup,357,215,282,75,0.7624113475177305
+page,Listed root,Any schema.org markup,847,437,646,201,0.6764705882352942
+page,All listed URLs,Medical entity in JSON-LD,1204,331,928,276,0.3566810344827586
+page,Listed path/query,Medical entity in JSON-LD,357,129,282,75,0.4574468085106383
+page,Listed root,Medical entity in JSON-LD,847,202,646,201,0.3126934984520124
+page,All listed URLs,"Medical JSON-LD with name, telephone and address",1204,172,928,276,0.1853448275862069
+page,Listed path/query,"Medical JSON-LD with name, telephone and address",357,71,282,75,0.25177304964539005
+page,Listed root,"Medical JSON-LD with name, telephone and address",847,101,646,201,0.1563467492260062
+page,All listed URLs,Invalid JSON-LD block,1204,18,928,276,0.01939655172413793
+page,Listed path/query,Invalid JSON-LD block,357,6,282,75,0.02127659574468085
+page,Listed root,Invalid JSON-LD block,847,12,646,201,0.018575851393188854
+page,All listed URLs,Valid canonical URL syntax,1204,813,928,276,0.8760775862068966
+page,Listed path/query,Valid canonical URL syntax,357,253,282,75,0.8971631205673759
+page,Listed root,Valid canonical URL syntax,847,560,646,201,0.8668730650154799
+page,All listed URLs,Parseable machine-readable date,1204,166,928,276,0.1788793103448276
+page,Listed path/query,Parseable machine-readable date,357,36,282,75,0.1276595744680851
+page,Listed root,Parseable machine-readable date,847,130,646,201,0.20123839009287925
+page,All listed URLs,Unnamed visible HTTP link,1204,162,928,276,0.17456896551724138
+page,Listed path/query,Unnamed visible HTTP link,357,33,282,75,0.11702127659574468
+page,Listed root,Unnamed visible HTTP link,847,129,646,201,0.1996904024767802
+page,All listed URLs,Generic visible HTTP link name,1204,421,928,276,0.4536637931034483
+page,Listed path/query,Generic visible HTTP link name,357,101,282,75,0.35815602836879434
+page,Listed root,Generic visible HTTP link name,847,320,646,201,0.4953560371517028
+page,All listed URLs,Exactly one visible H1,1204,641,928,276,0.6907327586206896
+page,Listed path/query,Exactly one visible H1,357,235,282,75,0.8333333333333334
+page,Listed root,Exactly one visible H1,847,406,646,201,0.628482972136223
+page,All listed URLs,Main text in initial HTML at least 50%,1204,818,896,308,0.9129464285714286
+page,Listed path/query,Main text in initial HTML at least 50%,357,252,272,85,0.9264705882352942
+page,Listed root,Main text in initial HTML at least 50%,847,566,624,223,0.907051282051282
+page,All listed URLs,HTTP + text exposure proxy (not full functional endpoint),1204,697,933,271,0.7470525187566989
+page,Listed path/query,HTTP + text exposure proxy (not full functional endpoint),357,216,308,49,0.7012987012987013
+page,Listed root,HTTP + text exposure proxy (not full functional endpoint),847,481,625,222,0.7696

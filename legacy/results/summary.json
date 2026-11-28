@@ -1,0 +1,2487 @@
+{
+  "AC-2026-11-25": {
+    "lighthouse_sites": 28,
+    "cloudflare_sites": 28,
+    "matched": 28,
+    "lighthouse_attempts": {
+      "1": 24,
+      "3": 4
+    },
+    "cloudflare_attempts": {
+      "1": 24,
+      "2": 4
+    },
+    "lh_outcomes": {
+      "measured": 28
+    },
+    "lh_status": {
+      "200": 28
+    },
+    "cf_status": {
+      "200": 25,
+      "403": 2,
+      "": 1
+    },
+    "lh_requested_nonroot": 0,
+    "lh_final_nonroot": 1,
+    "lh_edge_blocked": 0,
+    "cf_levels": {
+      "1: Basic Web Presence": 18,
+      "0: Not Ready": 9,
+      "2: Bot-Aware": 1
+    },
+    "lh_agentic_all": {
+      "n": 28,
+      "mean": 0.5239285714285714,
+      "sd": 0.26228821136319835,
+      "median": 0.5,
+      "q1": 0.4375,
+      "q3": 0.535,
+      "min": 0.01,
+      "max": 1.0
+    },
+    "lh_agentic_measured": {
+      "n": 28,
+      "mean": 0.5239285714285714,
+      "sd": 0.26228821136319835,
+      "median": 0.5,
+      "q1": 0.4375,
+      "q3": 0.535,
+      "min": 0.01,
+      "max": 1.0
+    },
+    "lh_accessibility_measured": {
+      "n": 28,
+      "mean": 0.8975,
+      "sd": 0.07386800038908241,
+      "median": 0.9,
+      "q1": 0.8374999999999999,
+      "q3": 0.95,
+      "min": 0.74,
+      "max": 1.0
+    },
+    "lh_tree_score": {
+      "n": 28,
+      "mean": 0.25,
+      "sd": 0.44095855184409843,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.25,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "cf_pass_count": {
+      "n": 28,
+      "mean": 2.607142857142857,
+      "sd": 1.4488638132020377,
+      "median": 3.0,
+      "q1": 2.0,
+      "q3": 3.25,
+      "min": 0.0,
+      "max": 5.0
+    },
+    "agentic_accessibility": {
+      "n": 28,
+      "rho": 0.5270467752927488,
+      "p": 0.003955162797564528
+    },
+    "agentic_cls": {
+      "n": 28,
+      "rho": -0.42082668965534636,
+      "p": 0.02574805741459155
+    },
+    "cf_lh_pass_correlation": {
+      "n": 28,
+      "rho": 0.3712826886849984,
+      "p": 0.051745439249412904
+    },
+    "cf_lh_level_correlation": {
+      "n": 28,
+      "rho": 0.3254814733449833,
+      "p": 0.09100137010199662
+    },
+    "cf_check_status": {
+      "a2aAgentCard": {
+        "fail": 27,
+        "unableToCheck": 1
+      },
+      "acp": {
+        "neutral": 26,
+        "unableToCheck": 2
+      },
+      "agentSkills": {
+        "fail": 27,
+        "unableToCheck": 1
+      },
+      "ap2": {
+        "neutral": 27,
+        "unableToCheck": 1
+      },
+      "apiCatalog": {
+        "fail": 26,
+        "unableToCheck": 2
+      },
+      "ard": {
+        "fail": 27,
+        "unableToCheck": 1
+      },
+      "authMd": {
+        "fail": 27,
+        "unableToCheck": 1
+      },
+      "contentSignals": {
+        "fail": 27,
+        "pass": 1
+      },
+      "dnsAid": {
+        "fail": 27,
+        "unableToCheck": 1
+      },
+      "linkHeaders": {
+        "pass": 4,
+        "fail": 22,
+        "unableToCheck": 2
+      },
+      "markdownNegotiation": {
+        "fail": 26,
+        "unableToCheck": 1,
+        "pass": 1
+      },
+      "mcpServerCard": {
+        "fail": 27,
+        "unableToCheck": 1
+      },
+      "mpp": {
+        "neutral": 23,
+        "unableToCheck": 5
+      },
+      "oauthDiscovery": {
+        "pass": 3,
+        "fail": 24,
+        "unableToCheck": 1
+      },
+      "oauthProtectedResource": {
+        "fail": 27,
+        "unableToCheck": 1
+      },
+      "personalAgentProtocol": {
+        "fail": 27,
+        "unableToCheck": 1
+      },
+      "robotsTxt": {
+        "pass": 22,
+        "fail": 6
+      },
+      "robotsTxtAiRules": {
+        "pass": 22,
+        "fail": 6
+      },
+      "sitemap": {
+        "pass": 20,
+        "fail": 7,
+        "unableToCheck": 1
+      },
+      "ucp": {
+        "neutral": 26,
+        "unableToCheck": 2
+      },
+      "webBotAuth": {
+        "neutral": 27,
+        "unableToCheck": 1
+      },
+      "webMcp": {
+        "fail": 27,
+        "unableToCheck": 1
+      },
+      "x402": {
+        "neutral": 24,
+        "unableToCheck": 4
+      }
+    },
+    "bot_access": {
+      "amazonbot": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "anthropic-ai": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "applebot-extended": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "bytespider": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "ccbot": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "chatgpt-user": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "claude-searchbot": {
+        "allowed": 27,
+        "disallowed": 1
+      },
+      "claude-user": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "claude-web": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "claudebot": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "cohere-ai": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "diffbot": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "facebookbot": {
+        "allowed": 27,
+        "disallowed": 1
+      },
+      "google-extended": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "gptbot": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "meta-externalagent": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "oai-searchbot": {
+        "allowed": 27,
+        "disallowed": 1
+      },
+      "omgilibot": {
+        "allowed": 27,
+        "disallowed": 1
+      },
+      "perplexity-user": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "perplexitybot": {
+        "allowed": 27,
+        "disallowed": 1
+      }
+    },
+    "bot_groups": {
+      "user_fetchers": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "training_subset": {
+        "allowed": 26,
+        "disallowed": 2
+      },
+      "ai_search": {
+        "allowed": 27,
+        "disallowed": 1
+      }
+    },
+    "lh_audits": {
+      "accesskeys": {
+        "notApplicable": 27,
+        "pass": 1
+      },
+      "agent-accessibility-tree": {
+        "pass": 7,
+        "fail": 21
+      },
+      "ard-schema": {
+        "notApplicable": 24,
+        "fail": 4
+      },
+      "aria-allowed-attr": {
+        "pass": 23,
+        "fail": 4,
+        "notApplicable": 1
+      },
+      "aria-allowed-role": {
+        "informative": 7,
+        "notApplicable": 21
+      },
+      "aria-command-name": {
+        "notApplicable": 18,
+        "pass": 8,
+        "fail": 2
+      },
+      "aria-conditional-attr": {
+        "pass": 27,
+        "notApplicable": 1
+      },
+      "aria-deprecated-role": {
+        "notApplicable": 3,
+        "pass": 25
+      },
+      "aria-dialog-name": {
+        "notApplicable": 24,
+        "pass": 4
+      },
+      "aria-hidden-body": {
+        "pass": 28
+      },
+      "aria-hidden-focus": {
+        "pass": 25,
+        "notApplicable": 1,
+        "fail": 2
+      },
+      "aria-input-field-name": {
+        "notApplicable": 27,
+        "fail": 1
+      },
+      "aria-meter-name": {
+        "notApplicable": 28
+      },
+      "aria-progressbar-name": {
+        "notApplicable": 28
+      },
+      "aria-prohibited-attr": {
+        "pass": 27,
+        "notApplicable": 1
+      },
+      "aria-required-attr": {
+        "notApplicable": 3,
+        "pass": 25
+      },
+      "aria-required-children": {
+        "notApplicable": 18,
+        "pass": 5,
+        "fail": 5
+      },
+      "aria-required-parent": {
+        "notApplicable": 18,
+        "pass": 7,
+        "fail": 3
+      },
+      "aria-roles": {
+        "notApplicable": 3,
+        "pass": 25
+      },
+      "aria-text": {
+        "notApplicable": 28
+      },
+      "aria-toggle-field-name": {
+        "notApplicable": 27,
+        "pass": 1
+      },
+      "aria-tooltip-name": {
+        "notApplicable": 28
+      },
+      "aria-treeitem-name": {
+        "notApplicable": 28
+      },
+      "aria-valid-attr": {
+        "pass": 27,
+        "notApplicable": 1
+      },
+      "aria-valid-attr-value": {
+        "pass": 27,
+        "notApplicable": 1
+      },
+      "autocomplete-valid": {
+        "notApplicable": 24,
+        "pass": 4
+      },
+      "button-name": {
+        "notApplicable": 4,
+        "pass": 23,
+        "fail": 1
+      },
+      "bypass": {
+        "notApplicable": 28
+      },
+      "color-contrast": {
+        "pass": 14,
+        "fail": 14
+      },
+      "cumulative-layout-shift": {
+        "pass": 21,
+        "partial": 7
+      },
+      "custom-controls-labels": {
+        "manual": 28
+      },
+      "custom-controls-roles": {
+        "manual": 28
+      },
+      "definition-list": {
+        "notApplicable": 28
+      },
+      "dlitem": {
+        "notApplicable": 28
+      },
+      "document-title": {
+        "pass": 28
+      },
+      "duplicate-id-aria": {
+        "notApplicable": 24,
+        "informative": 4
+      },
+      "empty-heading": {
+        "notApplicable": 26,
+        "informative": 2
+      },
+      "focus-traps": {
+        "manual": 28
+      },
+      "focusable-controls": {
+        "manual": 28
+      },
+      "form-field-multiple-labels": {
+        "notApplicable": 28
+      },
+      "frame-title": {
+        "notApplicable": 21,
+        "pass": 7
+      },
+      "heading-order": {
+        "fail": 15,
+        "pass": 13
+      },
+      "html-has-lang": {
+        "pass": 28
+      },
+      "html-lang-valid": {
+        "pass": 28
+      },
+      "html-xml-lang-mismatch": {
+        "notApplicable": 26,
+        "pass": 2
+      },
+      "identical-links-same-purpose": {
+        "notApplicable": 3,
+        "informative": 25
+      },
+      "image-alt": {
+        "pass": 26,
+        "fail": 2
+      },
+      "image-redundant-alt": {
+        "notApplicable": 23,
+        "informative": 5
+      },
+      "input-button-name": {
+        "notApplicable": 26,
+        "fail": 2
+      },
+      "input-image-alt": {
+        "notApplicable": 28
+      },
+      "interactive-element-affordance": {
+        "manual": 28
+      },
+      "label": {
+        "notApplicable": 9,
+        "pass": 18,
+        "fail": 1
+      },
+      "label-content-name-mismatch": {
+        "pass": 8,
+        "fail": 10,
+        "notApplicable": 10
+      },
+      "landmark-one-main": {
+        "pass": 18,
+        "fail": 10
+      },
+      "link-in-text-block": {
+        "notApplicable": 12,
+        "pass": 14,
+        "fail": 2
+      },
+      "link-name": {
+        "pass": 17,
+        "fail": 11
+      },
+      "list": {
+        "pass": 25,
+        "fail": 3
+      },
+      "listitem": {
+        "pass": 25,
+        "fail": 3
+      },
+      "llms-txt": {
+        "notApplicable": 22,
+        "fail": 4,
+        "pass": 2
+      },
+      "logical-tab-order": {
+        "manual": 28
+      },
+      "managed-focus": {
+        "manual": 28
+      },
+      "meta-refresh": {
+        "notApplicable": 28
+      },
+      "meta-viewport": {
+        "pass": 26,
+        "fail": 2
+      },
+      "object-alt": {
+        "notApplicable": 28
+      },
+      "offscreen-content-hidden": {
+        "manual": 28
+      },
+      "presentation-role-conflict": {
+        "pass": 22,
+        "notApplicable": 5,
+        "fail": 1
+      },
+      "select-name": {
+        "pass": 5,
+        "notApplicable": 23
+      },
+      "skip-link": {
+        "pass": 7,
+        "notApplicable": 20,
+        "fail": 1
+      },
+      "svg-img-alt": {
+        "notApplicable": 26,
+        "pass": 2
+      },
+      "tabindex": {
+        "notApplicable": 8,
+        "pass": 19,
+        "fail": 1
+      },
+      "table-duplicate-name": {
+        "notApplicable": 28
+      },
+      "table-fake-caption": {
+        "notApplicable": 28
+      },
+      "target-size": {
+        "pass": 22,
+        "fail": 6
+      },
+      "td-has-header": {
+        "notApplicable": 28
+      },
+      "td-headers-attr": {
+        "notApplicable": 27,
+        "pass": 1
+      },
+      "th-has-data-cells": {
+        "notApplicable": 28
+      },
+      "use-landmarks": {
+        "manual": 28
+      },
+      "valid-lang": {
+        "notApplicable": 25,
+        "pass": 3
+      },
+      "video-caption": {
+        "notApplicable": 28
+      },
+      "visual-order-follows-dom": {
+        "manual": 28
+      },
+      "webmcp-form-coverage": {
+        "notApplicable": 28
+      },
+      "webmcp-registered-tools": {
+        "notApplicable": 28
+      },
+      "webmcp-schema-validity": {
+        "notApplicable": 28
+      }
+    },
+    "agentic_weights": {
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 0, \"cumulative-layout-shift\": 1, \"llms-txt\": 0, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 22,
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 1, \"cumulative-layout-shift\": 1, \"llms-txt\": 1, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 4,
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 0, \"cumulative-layout-shift\": 1, \"llms-txt\": 1, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 2
+    },
+    "versions": {
+      "13.6.0": 28
+    }
+  },
+  "T0-2026-11-18": {
+    "lighthouse_sites": 752,
+    "cloudflare_sites": 752,
+    "matched": 752,
+    "lighthouse_attempts": {
+      "1": 567,
+      "3": 130,
+      "2": 55
+    },
+    "cloudflare_attempts": {
+      "1": 533,
+      "2": 219
+    },
+    "lh_outcomes": {
+      "measured": 613,
+      "error": 131,
+      "edge_blocked": 8
+    },
+    "lh_status": {
+      "200": 620,
+      "None": 110,
+      "522": 4,
+      "307": 7,
+      "526": 1,
+      "302": 2,
+      "301": 1,
+      "403": 3,
+      "521": 1,
+      "404": 1,
+      "503": 2
+    },
+    "cf_status": {
+      "200": 560,
+      "403": 44,
+      "": 87,
+      "None": 50,
+      "307": 1,
+      "522": 4,
+      "526": 1,
+      "521": 1,
+      "429": 2,
+      "404": 1,
+      "503": 1
+    },
+    "lh_requested_nonroot": 0,
+    "lh_final_nonroot": 40,
+    "lh_edge_blocked": 8,
+    "cf_levels": {
+      "1: Basic Web Presence": 383,
+      "0: Not Ready": 312,
+      "None: None": 50,
+      "2: Bot-Aware": 7
+    },
+    "lh_agentic_all": {
+      "n": 617,
+      "mean": 0.6175850891410047,
+      "sd": 0.29656666806718884,
+      "median": 0.5,
+      "q1": 0.48,
+      "q3": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "lh_agentic_measured": {
+      "n": 613,
+      "mean": 0.615089722675367,
+      "sd": 0.29591312115217366,
+      "median": 0.5,
+      "q1": 0.48,
+      "q3": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "lh_accessibility_measured": {
+      "n": 613,
+      "mean": 0.9230016313213705,
+      "sd": 0.08299418239286373,
+      "median": 0.95,
+      "q1": 0.88,
+      "q3": 0.99,
+      "min": 0.37,
+      "max": 1.0
+    },
+    "lh_tree_score": {
+      "n": 613,
+      "mean": 0.4257748776508972,
+      "sd": 0.49486374458804877,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "cf_pass_count": {
+      "n": 702,
+      "mean": 2.150997150997151,
+      "sd": 1.430259047989931,
+      "median": 3.0,
+      "q1": 0.0,
+      "q3": 3.0,
+      "min": 0.0,
+      "max": 5.0
+    },
+    "agentic_accessibility": {
+      "n": 613,
+      "rho": 0.5826006145680123,
+      "p": 5.352055212717321e-57
+    },
+    "agentic_cls": {
+      "n": 613,
+      "rho": -0.39529846711078914,
+      "p": 2.3156488453916314e-24
+    },
+    "cf_lh_pass_correlation": {
+      "n": 610,
+      "rho": 0.09694154207149157,
+      "p": 0.016619835908954314
+    },
+    "cf_lh_level_correlation": {
+      "n": 610,
+      "rho": 0.10768534874846752,
+      "p": 0.007769610405007079
+    },
+    "cf_check_status": {
+      "a2aAgentCard": {
+        "unableToCheck": 81,
+        "fail": 621,
+        "missing": 50
+      },
+      "acp": {
+        "neutral": 604,
+        "missing": 50,
+        "unableToCheck": 98
+      },
+      "agentSkills": {
+        "fail": 640,
+        "missing": 50,
+        "unableToCheck": 62
+      },
+      "ap2": {
+        "unableToCheck": 81,
+        "neutral": 620,
+        "missing": 50,
+        "fail": 1
+      },
+      "apiCatalog": {
+        "fail": 602,
+        "missing": 50,
+        "unableToCheck": 100
+      },
+      "ard": {
+        "fail": 639,
+        "missing": 50,
+        "unableToCheck": 63
+      },
+      "authMd": {
+        "fail": 628,
+        "missing": 50,
+        "unableToCheck": 74
+      },
+      "contentSignals": {
+        "fail": 687,
+        "missing": 50,
+        "pass": 15
+      },
+      "dnsAid": {
+        "fail": 612,
+        "missing": 50,
+        "unableToCheck": 90
+      },
+      "linkHeaders": {
+        "unableToCheck": 85,
+        "fail": 553,
+        "missing": 50,
+        "pass": 64
+      },
+      "markdownNegotiation": {
+        "fail": 606,
+        "pass": 32,
+        "missing": 50,
+        "unableToCheck": 64
+      },
+      "mcpServerCard": {
+        "fail": 641,
+        "missing": 50,
+        "unableToCheck": 61
+      },
+      "mpp": {
+        "neutral": 527,
+        "unableToCheck": 175,
+        "missing": 50
+      },
+      "oauthDiscovery": {
+        "fail": 617,
+        "missing": 50,
+        "unableToCheck": 61,
+        "pass": 24
+      },
+      "oauthProtectedResource": {
+        "fail": 641,
+        "missing": 50,
+        "unableToCheck": 61
+      },
+      "personalAgentProtocol": {
+        "fail": 628,
+        "missing": 50,
+        "unableToCheck": 74
+      },
+      "robotsTxt": {
+        "pass": 489,
+        "fail": 162,
+        "missing": 50,
+        "unableToCheck": 51
+      },
+      "robotsTxtAiRules": {
+        "pass": 477,
+        "fail": 225,
+        "missing": 50
+      },
+      "sitemap": {
+        "pass": 409,
+        "fail": 232,
+        "missing": 50,
+        "unableToCheck": 61
+      },
+      "ucp": {
+        "neutral": 601,
+        "missing": 50,
+        "unableToCheck": 101
+      },
+      "webBotAuth": {
+        "neutral": 636,
+        "missing": 50,
+        "unableToCheck": 66
+      },
+      "webMcp": {
+        "fail": 641,
+        "missing": 50,
+        "unableToCheck": 61
+      },
+      "x402": {
+        "neutral": 569,
+        "unableToCheck": 133,
+        "missing": 50
+      }
+    },
+    "bot_access": {
+      "amazonbot": {
+        "allowed": 584,
+        "disallowed": 118,
+        "missing": 50
+      },
+      "anthropic-ai": {
+        "allowed": 588,
+        "disallowed": 114,
+        "missing": 50
+      },
+      "applebot-extended": {
+        "allowed": 591,
+        "disallowed": 111,
+        "missing": 50
+      },
+      "bytespider": {
+        "allowed": 578,
+        "disallowed": 124,
+        "missing": 50
+      },
+      "ccbot": {
+        "allowed": 587,
+        "disallowed": 115,
+        "missing": 50
+      },
+      "chatgpt-user": {
+        "allowed": 601,
+        "disallowed": 101,
+        "missing": 50
+      },
+      "claude-searchbot": {
+        "allowed": 606,
+        "disallowed": 96,
+        "missing": 50
+      },
+      "claude-user": {
+        "allowed": 603,
+        "disallowed": 99,
+        "missing": 50
+      },
+      "claude-web": {
+        "allowed": 591,
+        "disallowed": 111,
+        "missing": 50
+      },
+      "claudebot": {
+        "allowed": 576,
+        "disallowed": 126,
+        "missing": 50
+      },
+      "cohere-ai": {
+        "allowed": 591,
+        "disallowed": 111,
+        "missing": 50
+      },
+      "diffbot": {
+        "allowed": 589,
+        "disallowed": 113,
+        "missing": 50
+      },
+      "facebookbot": {
+        "allowed": 603,
+        "disallowed": 99,
+        "missing": 50
+      },
+      "google-extended": {
+        "allowed": 580,
+        "disallowed": 122,
+        "missing": 50
+      },
+      "gptbot": {
+        "allowed": 573,
+        "disallowed": 129,
+        "missing": 50
+      },
+      "meta-externalagent": {
+        "allowed": 577,
+        "disallowed": 125,
+        "missing": 50
+      },
+      "oai-searchbot": {
+        "allowed": 605,
+        "disallowed": 97,
+        "missing": 50
+      },
+      "omgilibot": {
+        "allowed": 603,
+        "disallowed": 99,
+        "missing": 50
+      },
+      "perplexity-user": {
+        "allowed": 603,
+        "disallowed": 99,
+        "missing": 50
+      },
+      "perplexitybot": {
+        "allowed": 595,
+        "disallowed": 107,
+        "missing": 50
+      }
+    },
+    "bot_groups": {
+      "user_fetchers": {
+        "allowed": 599,
+        "disallowed": 103,
+        "unknown": 50
+      },
+      "training_subset": {
+        "allowed": 568,
+        "disallowed": 134,
+        "unknown": 50
+      },
+      "ai_search": {
+        "allowed": 592,
+        "disallowed": 110,
+        "unknown": 50
+      }
+    },
+    "lh_audits": {
+      "accesskeys": {
+        "notApplicable": 610,
+        "pass": 3
+      },
+      "agent-accessibility-tree": {
+        "pass": 261,
+        "fail": 352
+      },
+      "ard-schema": {
+        "notApplicable": 555,
+        "fail": 58
+      },
+      "aria-allowed-attr": {
+        "pass": 542,
+        "notApplicable": 17,
+        "fail": 54
+      },
+      "aria-allowed-role": {
+        "notApplicable": 464,
+        "informative": 149
+      },
+      "aria-command-name": {
+        "notApplicable": 385,
+        "pass": 218,
+        "fail": 10
+      },
+      "aria-conditional-attr": {
+        "pass": 595,
+        "notApplicable": 17,
+        "fail": 1
+      },
+      "aria-deprecated-role": {
+        "pass": 566,
+        "notApplicable": 47
+      },
+      "aria-dialog-name": {
+        "notApplicable": 453,
+        "pass": 157,
+        "fail": 3
+      },
+      "aria-hidden-body": {
+        "pass": 613
+      },
+      "aria-hidden-focus": {
+        "pass": 529,
+        "notApplicable": 48,
+        "fail": 36
+      },
+      "aria-input-field-name": {
+        "notApplicable": 567,
+        "pass": 33,
+        "fail": 13
+      },
+      "aria-meter-name": {
+        "notApplicable": 613
+      },
+      "aria-progressbar-name": {
+        "notApplicable": 612,
+        "pass": 1
+      },
+      "aria-prohibited-attr": {
+        "pass": 579,
+        "notApplicable": 17,
+        "fail": 17
+      },
+      "aria-required-attr": {
+        "pass": 558,
+        "notApplicable": 47,
+        "fail": 8
+      },
+      "aria-required-children": {
+        "notApplicable": 398,
+        "pass": 154,
+        "fail": 61
+      },
+      "aria-required-parent": {
+        "notApplicable": 420,
+        "pass": 162,
+        "fail": 31
+      },
+      "aria-roles": {
+        "pass": 564,
+        "notApplicable": 47,
+        "fail": 2
+      },
+      "aria-text": {
+        "notApplicable": 612,
+        "pass": 1
+      },
+      "aria-toggle-field-name": {
+        "notApplicable": 604,
+        "pass": 7,
+        "fail": 2
+      },
+      "aria-tooltip-name": {
+        "pass": 2,
+        "notApplicable": 611
+      },
+      "aria-treeitem-name": {
+        "notApplicable": 612,
+        "pass": 1
+      },
+      "aria-valid-attr": {
+        "pass": 593,
+        "notApplicable": 17,
+        "fail": 3
+      },
+      "aria-valid-attr-value": {
+        "pass": 575,
+        "notApplicable": 17,
+        "fail": 21
+      },
+      "autocomplete-valid": {
+        "pass": 217,
+        "notApplicable": 395,
+        "fail": 1
+      },
+      "button-name": {
+        "pass": 520,
+        "fail": 42,
+        "notApplicable": 51
+      },
+      "bypass": {
+        "notApplicable": 609,
+        "informative": 4
+      },
+      "color-contrast": {
+        "pass": 402,
+        "fail": 208,
+        "notApplicable": 3
+      },
+      "cumulative-layout-shift": {
+        "partial": 230,
+        "pass": 382,
+        "fail": 1
+      },
+      "custom-controls-labels": {
+        "manual": 613
+      },
+      "custom-controls-roles": {
+        "manual": 613
+      },
+      "definition-list": {
+        "notApplicable": 609,
+        "fail": 1,
+        "pass": 3
+      },
+      "dlitem": {
+        "notApplicable": 609,
+        "pass": 4
+      },
+      "document-title": {
+        "pass": 609,
+        "fail": 4
+      },
+      "duplicate-id-aria": {
+        "notApplicable": 532,
+        "informative": 81
+      },
+      "empty-heading": {
+        "notApplicable": 579,
+        "informative": 34
+      },
+      "focus-traps": {
+        "manual": 613
+      },
+      "focusable-controls": {
+        "manual": 613
+      },
+      "form-field-multiple-labels": {
+        "notApplicable": 610,
+        "informative": 3
+      },
+      "frame-title": {
+        "notApplicable": 485,
+        "pass": 106,
+        "fail": 22
+      },
+      "heading-order": {
+        "pass": 350,
+        "fail": 254,
+        "notApplicable": 9
+      },
+      "html-has-lang": {
+        "pass": 603,
+        "fail": 10
+      },
+      "html-lang-valid": {
+        "pass": 602,
+        "notApplicable": 10,
+        "fail": 1
+      },
+      "html-xml-lang-mismatch": {
+        "notApplicable": 580,
+        "pass": 33
+      },
+      "identical-links-same-purpose": {
+        "informative": 377,
+        "notApplicable": 236
+      },
+      "image-alt": {
+        "pass": 559,
+        "notApplicable": 8,
+        "fail": 46
+      },
+      "image-redundant-alt": {
+        "notApplicable": 562,
+        "informative": 51
+      },
+      "input-button-name": {
+        "pass": 61,
+        "notApplicable": 543,
+        "fail": 9
+      },
+      "input-image-alt": {
+        "notApplicable": 596,
+        "fail": 3,
+        "pass": 14
+      },
+      "interactive-element-affordance": {
+        "manual": 613
+      },
+      "label": {
+        "pass": 377,
+        "notApplicable": 222,
+        "fail": 14
+      },
+      "label-content-name-mismatch": {
+        "pass": 238,
+        "fail": 146,
+        "notApplicable": 229
+      },
+      "landmark-one-main": {
+        "pass": 522,
+        "fail": 91
+      },
+      "link-in-text-block": {
+        "pass": 301,
+        "notApplicable": 291,
+        "fail": 21
+      },
+      "link-name": {
+        "pass": 458,
+        "notApplicable": 4,
+        "fail": 151
+      },
+      "list": {
+        "pass": 554,
+        "fail": 35,
+        "notApplicable": 24
+      },
+      "listitem": {
+        "pass": 546,
+        "fail": 46,
+        "notApplicable": 21
+      },
+      "llms-txt": {
+        "notApplicable": 516,
+        "fail": 60,
+        "pass": 37
+      },
+      "logical-tab-order": {
+        "manual": 613
+      },
+      "managed-focus": {
+        "manual": 613
+      },
+      "meta-refresh": {
+        "notApplicable": 613
+      },
+      "meta-viewport": {
+        "pass": 587,
+        "notApplicable": 6,
+        "fail": 20
+      },
+      "object-alt": {
+        "notApplicable": 612,
+        "pass": 1
+      },
+      "offscreen-content-hidden": {
+        "manual": 613
+      },
+      "presentation-role-conflict": {
+        "notApplicable": 180,
+        "pass": 420,
+        "fail": 13
+      },
+      "select-name": {
+        "notApplicable": 539,
+        "pass": 56,
+        "fail": 18
+      },
+      "skip-link": {
+        "notApplicable": 395,
+        "pass": 205,
+        "fail": 13
+      },
+      "svg-img-alt": {
+        "notApplicable": 542,
+        "pass": 69,
+        "fail": 2
+      },
+      "tabindex": {
+        "pass": 483,
+        "notApplicable": 116,
+        "fail": 14
+      },
+      "table-duplicate-name": {
+        "notApplicable": 613
+      },
+      "table-fake-caption": {
+        "notApplicable": 607,
+        "pass": 5,
+        "fail": 1
+      },
+      "target-size": {
+        "pass": 511,
+        "fail": 99,
+        "notApplicable": 3
+      },
+      "td-has-header": {
+        "notApplicable": 612,
+        "pass": 1
+      },
+      "td-headers-attr": {
+        "notApplicable": 590,
+        "pass": 23
+      },
+      "th-has-data-cells": {
+        "notApplicable": 612,
+        "informative": 1
+      },
+      "use-landmarks": {
+        "manual": 613
+      },
+      "valid-lang": {
+        "pass": 62,
+        "notApplicable": 550,
+        "fail": 1
+      },
+      "video-caption": {
+        "notApplicable": 559,
+        "informative": 54
+      },
+      "visual-order-follows-dom": {
+        "manual": 613
+      },
+      "webmcp-form-coverage": {
+        "notApplicable": 613
+      },
+      "webmcp-registered-tools": {
+        "notApplicable": 613
+      },
+      "webmcp-schema-validity": {
+        "notApplicable": 613
+      }
+    },
+    "agentic_weights": {
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 0, \"cumulative-layout-shift\": 1, \"llms-txt\": 0, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 504,
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 1, \"cumulative-layout-shift\": 1, \"llms-txt\": 1, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 42,
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 1, \"cumulative-layout-shift\": 1, \"llms-txt\": 0, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 16,
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 0, \"cumulative-layout-shift\": 1, \"llms-txt\": 1, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 55,
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 1, \"cumulative-layout-shift\": 1, \"llms-txt\": 1, \"webmcp-form-coverage\": 1, \"webmcp-registered-tools\": 1, \"webmcp-schema-validity\": 1}": 135
+    },
+    "versions": {
+      "13.6.0": 752
+    }
+  },
+  "T0-2026-11-18e": {
+    "lighthouse_sites": 8,
+    "cloudflare_sites": 0,
+    "matched": 0,
+    "lighthouse_attempts": {
+      "1": 8
+    },
+    "cloudflare_attempts": {},
+    "lh_outcomes": {
+      "edge_blocked": 7,
+      "measured": 1
+    },
+    "lh_status": {
+      "200": 5,
+      "403": 2,
+      "503": 1
+    },
+    "cf_status": {},
+    "lh_requested_nonroot": 0,
+    "lh_final_nonroot": 0,
+    "lh_edge_blocked": 7,
+    "cf_levels": {},
+    "lh_agentic_all": {
+      "n": 5,
+      "mean": 0.9,
+      "sd": 0.22360679774997896,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "min": 0.5,
+      "max": 1.0
+    },
+    "lh_agentic_measured": {
+      "n": 1,
+      "mean": 0.5,
+      "sd": null,
+      "median": 0.5,
+      "q1": 0.5,
+      "q3": 0.5,
+      "min": 0.5,
+      "max": 0.5
+    },
+    "lh_accessibility_measured": {
+      "n": 1,
+      "mean": 0.96,
+      "sd": null,
+      "median": 0.96,
+      "q1": 0.96,
+      "q3": 0.96,
+      "min": 0.96,
+      "max": 0.96
+    },
+    "lh_tree_score": {
+      "n": 1,
+      "mean": 0.0,
+      "sd": null,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "cf_pass_count": {
+      "n": 0
+    },
+    "agentic_accessibility": {
+      "n": 1
+    },
+    "agentic_cls": {
+      "n": 1
+    },
+    "cf_lh_pass_correlation": {
+      "n": 0
+    },
+    "cf_lh_level_correlation": {
+      "n": 0
+    },
+    "cf_check_status": {},
+    "bot_access": {},
+    "bot_groups": {
+      "user_fetchers": {},
+      "training_subset": {},
+      "ai_search": {}
+    },
+    "lh_audits": {
+      "accesskeys": {
+        "notApplicable": 1
+      },
+      "agent-accessibility-tree": {
+        "fail": 1
+      },
+      "ard-schema": {
+        "notApplicable": 1
+      },
+      "aria-allowed-attr": {
+        "pass": 1
+      },
+      "aria-allowed-role": {
+        "informative": 1
+      },
+      "aria-command-name": {
+        "pass": 1
+      },
+      "aria-conditional-attr": {
+        "pass": 1
+      },
+      "aria-deprecated-role": {
+        "pass": 1
+      },
+      "aria-dialog-name": {
+        "pass": 1
+      },
+      "aria-hidden-body": {
+        "pass": 1
+      },
+      "aria-hidden-focus": {
+        "pass": 1
+      },
+      "aria-input-field-name": {
+        "notApplicable": 1
+      },
+      "aria-meter-name": {
+        "notApplicable": 1
+      },
+      "aria-progressbar-name": {
+        "notApplicable": 1
+      },
+      "aria-prohibited-attr": {
+        "pass": 1
+      },
+      "aria-required-attr": {
+        "pass": 1
+      },
+      "aria-required-children": {
+        "fail": 1
+      },
+      "aria-required-parent": {
+        "pass": 1
+      },
+      "aria-roles": {
+        "pass": 1
+      },
+      "aria-text": {
+        "notApplicable": 1
+      },
+      "aria-toggle-field-name": {
+        "notApplicable": 1
+      },
+      "aria-tooltip-name": {
+        "notApplicable": 1
+      },
+      "aria-treeitem-name": {
+        "notApplicable": 1
+      },
+      "aria-valid-attr": {
+        "pass": 1
+      },
+      "aria-valid-attr-value": {
+        "pass": 1
+      },
+      "autocomplete-valid": {
+        "pass": 1
+      },
+      "button-name": {
+        "pass": 1
+      },
+      "bypass": {
+        "notApplicable": 1
+      },
+      "color-contrast": {
+        "pass": 1
+      },
+      "cumulative-layout-shift": {
+        "pass": 1
+      },
+      "custom-controls-labels": {
+        "manual": 1
+      },
+      "custom-controls-roles": {
+        "manual": 1
+      },
+      "definition-list": {
+        "notApplicable": 1
+      },
+      "dlitem": {
+        "notApplicable": 1
+      },
+      "document-title": {
+        "pass": 1
+      },
+      "duplicate-id-aria": {
+        "informative": 1
+      },
+      "empty-heading": {
+        "notApplicable": 1
+      },
+      "focus-traps": {
+        "manual": 1
+      },
+      "focusable-controls": {
+        "manual": 1
+      },
+      "form-field-multiple-labels": {
+        "notApplicable": 1
+      },
+      "frame-title": {
+        "notApplicable": 1
+      },
+      "heading-order": {
+        "pass": 1
+      },
+      "html-has-lang": {
+        "pass": 1
+      },
+      "html-lang-valid": {
+        "pass": 1
+      },
+      "html-xml-lang-mismatch": {
+        "notApplicable": 1
+      },
+      "identical-links-same-purpose": {
+        "notApplicable": 1
+      },
+      "image-alt": {
+        "pass": 1
+      },
+      "image-redundant-alt": {
+        "notApplicable": 1
+      },
+      "input-button-name": {
+        "pass": 1
+      },
+      "input-image-alt": {
+        "notApplicable": 1
+      },
+      "interactive-element-affordance": {
+        "manual": 1
+      },
+      "label": {
+        "pass": 1
+      },
+      "label-content-name-mismatch": {
+        "pass": 1
+      },
+      "landmark-one-main": {
+        "pass": 1
+      },
+      "link-in-text-block": {
+        "pass": 1
+      },
+      "link-name": {
+        "pass": 1
+      },
+      "list": {
+        "pass": 1
+      },
+      "listitem": {
+        "pass": 1
+      },
+      "llms-txt": {
+        "notApplicable": 1
+      },
+      "logical-tab-order": {
+        "manual": 1
+      },
+      "managed-focus": {
+        "manual": 1
+      },
+      "meta-refresh": {
+        "notApplicable": 1
+      },
+      "meta-viewport": {
+        "pass": 1
+      },
+      "object-alt": {
+        "notApplicable": 1
+      },
+      "offscreen-content-hidden": {
+        "manual": 1
+      },
+      "presentation-role-conflict": {
+        "notApplicable": 1
+      },
+      "select-name": {
+        "notApplicable": 1
+      },
+      "skip-link": {
+        "pass": 1
+      },
+      "svg-img-alt": {
+        "notApplicable": 1
+      },
+      "tabindex": {
+        "pass": 1
+      },
+      "table-duplicate-name": {
+        "notApplicable": 1
+      },
+      "table-fake-caption": {
+        "notApplicable": 1
+      },
+      "target-size": {
+        "pass": 1
+      },
+      "td-has-header": {
+        "notApplicable": 1
+      },
+      "td-headers-attr": {
+        "notApplicable": 1
+      },
+      "th-has-data-cells": {
+        "notApplicable": 1
+      },
+      "use-landmarks": {
+        "manual": 1
+      },
+      "valid-lang": {
+        "notApplicable": 1
+      },
+      "video-caption": {
+        "notApplicable": 1
+      },
+      "visual-order-follows-dom": {
+        "manual": 1
+      },
+      "webmcp-form-coverage": {
+        "notApplicable": 1
+      },
+      "webmcp-registered-tools": {
+        "notApplicable": 1
+      },
+      "webmcp-schema-validity": {
+        "notApplicable": 1
+      }
+    },
+    "agentic_weights": {
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 0, \"cumulative-layout-shift\": 1, \"llms-txt\": 0, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 5,
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 1, \"cumulative-layout-shift\": 1, \"llms-txt\": 1, \"webmcp-form-coverage\": 1, \"webmcp-registered-tools\": 1, \"webmcp-schema-validity\": 1}": 3
+    },
+    "versions": {
+      "13.6.0": 8
+    }
+  },
+  "T0-2026-11-18r": {
+    "lighthouse_sites": 100,
+    "cloudflare_sites": 100,
+    "matched": 100,
+    "lighthouse_attempts": {
+      "1": 74,
+      "3": 26
+    },
+    "cloudflare_attempts": {
+      "1": 100
+    },
+    "lh_outcomes": {
+      "measured": 99,
+      "error": 1
+    },
+    "lh_status": {
+      "200": 99,
+      "500": 1
+    },
+    "cf_status": {
+      "200": 97,
+      "403": 1,
+      "500": 1,
+      "406": 1
+    },
+    "lh_requested_nonroot": 0,
+    "lh_final_nonroot": 4,
+    "lh_edge_blocked": 0,
+    "cf_levels": {
+      "0: Not Ready": 22,
+      "1: Basic Web Presence": 78
+    },
+    "lh_agentic_all": {
+      "n": 99,
+      "mean": 0.594949494949495,
+      "sd": 0.296711134646497,
+      "median": 0.5,
+      "q1": 0.47,
+      "q3": 0.995,
+      "min": 0.01,
+      "max": 1.0
+    },
+    "lh_agentic_measured": {
+      "n": 99,
+      "mean": 0.594949494949495,
+      "sd": 0.296711134646497,
+      "median": 0.5,
+      "q1": 0.47,
+      "q3": 0.995,
+      "min": 0.01,
+      "max": 1.0
+    },
+    "lh_accessibility_measured": {
+      "n": 99,
+      "mean": 0.9163636363636364,
+      "sd": 0.09530246742265391,
+      "median": 0.95,
+      "q1": 0.88,
+      "q3": 0.99,
+      "min": 0.43,
+      "max": 1.0
+    },
+    "lh_tree_score": {
+      "n": 99,
+      "mean": 0.3838383838383838,
+      "sd": 0.4887942413208054,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "cf_pass_count": {
+      "n": 100,
+      "mean": 3.03,
+      "sd": 0.7581876316905234,
+      "median": 3.0,
+      "q1": 3.0,
+      "q3": 3.0,
+      "min": 0.0,
+      "max": 5.0
+    },
+    "agentic_accessibility": {
+      "n": 99,
+      "rho": 0.4610716797027436,
+      "p": 1.5649938722798792e-06
+    },
+    "agentic_cls": {
+      "n": 99,
+      "rho": -0.542931885083846,
+      "p": 6.406854494008585e-09
+    },
+    "cf_lh_pass_correlation": {
+      "n": 99,
+      "rho": 0.28658766178180534,
+      "p": 0.00402903838663352
+    },
+    "cf_lh_level_correlation": {
+      "n": 99,
+      "rho": 0.15498455541131045,
+      "p": 0.12558080484076878
+    },
+    "cf_check_status": {
+      "a2aAgentCard": {
+        "fail": 96,
+        "unableToCheck": 4
+      },
+      "acp": {
+        "neutral": 96,
+        "unableToCheck": 4
+      },
+      "agentSkills": {
+        "fail": 100
+      },
+      "ap2": {
+        "neutral": 96,
+        "unableToCheck": 4
+      },
+      "apiCatalog": {
+        "fail": 96,
+        "unableToCheck": 4
+      },
+      "ard": {
+        "fail": 98,
+        "unableToCheck": 2
+      },
+      "authMd": {
+        "fail": 100
+      },
+      "contentSignals": {
+        "fail": 98,
+        "pass": 2
+      },
+      "dnsAid": {
+        "fail": 100
+      },
+      "linkHeaders": {
+        "fail": 83,
+        "pass": 14,
+        "unableToCheck": 3
+      },
+      "markdownNegotiation": {
+        "fail": 87,
+        "pass": 13
+      },
+      "mcpServerCard": {
+        "fail": 100
+      },
+      "mpp": {
+        "neutral": 79,
+        "unableToCheck": 21
+      },
+      "oauthDiscovery": {
+        "fail": 94,
+        "pass": 6
+      },
+      "oauthProtectedResource": {
+        "fail": 100
+      },
+      "personalAgentProtocol": {
+        "fail": 97,
+        "unableToCheck": 3
+      },
+      "robotsTxt": {
+        "fail": 5,
+        "pass": 95
+      },
+      "robotsTxtAiRules": {
+        "fail": 6,
+        "pass": 94
+      },
+      "sitemap": {
+        "fail": 21,
+        "pass": 79
+      },
+      "ucp": {
+        "neutral": 95,
+        "unableToCheck": 5
+      },
+      "webBotAuth": {
+        "neutral": 99,
+        "unableToCheck": 1
+      },
+      "webMcp": {
+        "fail": 100
+      },
+      "x402": {
+        "neutral": 90,
+        "unableToCheck": 10
+      }
+    },
+    "bot_access": {
+      "amazonbot": {
+        "allowed": 96,
+        "disallowed": 4
+      },
+      "anthropic-ai": {
+        "allowed": 96,
+        "disallowed": 4
+      },
+      "applebot-extended": {
+        "allowed": 97,
+        "disallowed": 3
+      },
+      "bytespider": {
+        "allowed": 93,
+        "disallowed": 7
+      },
+      "ccbot": {
+        "allowed": 96,
+        "disallowed": 4
+      },
+      "chatgpt-user": {
+        "allowed": 98,
+        "disallowed": 2
+      },
+      "claude-searchbot": {
+        "allowed": 98,
+        "disallowed": 2
+      },
+      "claude-user": {
+        "allowed": 98,
+        "disallowed": 2
+      },
+      "claude-web": {
+        "allowed": 96,
+        "disallowed": 4
+      },
+      "claudebot": {
+        "allowed": 94,
+        "disallowed": 6
+      },
+      "cohere-ai": {
+        "allowed": 96,
+        "disallowed": 4
+      },
+      "diffbot": {
+        "allowed": 95,
+        "disallowed": 5
+      },
+      "facebookbot": {
+        "allowed": 97,
+        "disallowed": 3
+      },
+      "google-extended": {
+        "allowed": 94,
+        "disallowed": 6
+      },
+      "gptbot": {
+        "allowed": 93,
+        "disallowed": 7
+      },
+      "meta-externalagent": {
+        "allowed": 94,
+        "disallowed": 6
+      },
+      "oai-searchbot": {
+        "allowed": 99,
+        "disallowed": 1
+      },
+      "omgilibot": {
+        "allowed": 97,
+        "disallowed": 3
+      },
+      "perplexity-user": {
+        "allowed": 99,
+        "disallowed": 1
+      },
+      "perplexitybot": {
+        "allowed": 96,
+        "disallowed": 4
+      }
+    },
+    "bot_groups": {
+      "user_fetchers": {
+        "allowed": 97,
+        "disallowed": 3
+      },
+      "training_subset": {
+        "allowed": 92,
+        "disallowed": 8
+      },
+      "ai_search": {
+        "allowed": 95,
+        "disallowed": 5
+      }
+    },
+    "lh_audits": {
+      "accesskeys": {
+        "notApplicable": 98,
+        "pass": 1
+      },
+      "agent-accessibility-tree": {
+        "fail": 61,
+        "pass": 38
+      },
+      "ard-schema": {
+        "notApplicable": 88,
+        "fail": 11
+      },
+      "aria-allowed-attr": {
+        "notApplicable": 4,
+        "pass": 89,
+        "fail": 6
+      },
+      "aria-allowed-role": {
+        "notApplicable": 69,
+        "informative": 30
+      },
+      "aria-command-name": {
+        "notApplicable": 65,
+        "pass": 33,
+        "fail": 1
+      },
+      "aria-conditional-attr": {
+        "notApplicable": 4,
+        "pass": 95
+      },
+      "aria-deprecated-role": {
+        "notApplicable": 13,
+        "pass": 86
+      },
+      "aria-dialog-name": {
+        "notApplicable": 75,
+        "pass": 24
+      },
+      "aria-hidden-body": {
+        "pass": 99
+      },
+      "aria-hidden-focus": {
+        "notApplicable": 7,
+        "pass": 88,
+        "fail": 4
+      },
+      "aria-input-field-name": {
+        "notApplicable": 94,
+        "fail": 1,
+        "pass": 4
+      },
+      "aria-meter-name": {
+        "notApplicable": 99
+      },
+      "aria-progressbar-name": {
+        "notApplicable": 99
+      },
+      "aria-prohibited-attr": {
+        "notApplicable": 4,
+        "pass": 92,
+        "fail": 3
+      },
+      "aria-required-attr": {
+        "notApplicable": 13,
+        "pass": 83,
+        "fail": 3
+      },
+      "aria-required-children": {
+        "notApplicable": 58,
+        "pass": 27,
+        "fail": 14
+      },
+      "aria-required-parent": {
+        "notApplicable": 62,
+        "pass": 27,
+        "fail": 10
+      },
+      "aria-roles": {
+        "notApplicable": 13,
+        "pass": 86
+      },
+      "aria-text": {
+        "notApplicable": 99
+      },
+      "aria-toggle-field-name": {
+        "notApplicable": 98,
+        "pass": 1
+      },
+      "aria-tooltip-name": {
+        "notApplicable": 98,
+        "pass": 1
+      },
+      "aria-treeitem-name": {
+        "notApplicable": 98,
+        "pass": 1
+      },
+      "aria-valid-attr": {
+        "notApplicable": 4,
+        "pass": 95
+      },
+      "aria-valid-attr-value": {
+        "notApplicable": 4,
+        "pass": 92,
+        "fail": 3
+      },
+      "autocomplete-valid": {
+        "notApplicable": 66,
+        "pass": 33
+      },
+      "button-name": {
+        "notApplicable": 8,
+        "pass": 87,
+        "fail": 4
+      },
+      "bypass": {
+        "notApplicable": 98,
+        "informative": 1
+      },
+      "color-contrast": {
+        "pass": 67,
+        "fail": 31,
+        "notApplicable": 1
+      },
+      "cumulative-layout-shift": {
+        "pass": 59,
+        "partial": 40
+      },
+      "custom-controls-labels": {
+        "manual": 99
+      },
+      "custom-controls-roles": {
+        "manual": 99
+      },
+      "definition-list": {
+        "notApplicable": 99
+      },
+      "dlitem": {
+        "notApplicable": 99
+      },
+      "document-title": {
+        "pass": 99
+      },
+      "duplicate-id-aria": {
+        "notApplicable": 87,
+        "informative": 12
+      },
+      "empty-heading": {
+        "notApplicable": 95,
+        "informative": 4
+      },
+      "focus-traps": {
+        "manual": 99
+      },
+      "focusable-controls": {
+        "manual": 99
+      },
+      "form-field-multiple-labels": {
+        "notApplicable": 99
+      },
+      "frame-title": {
+        "notApplicable": 78,
+        "pass": 17,
+        "fail": 4
+      },
+      "heading-order": {
+        "pass": 47,
+        "fail": 51,
+        "notApplicable": 1
+      },
+      "html-has-lang": {
+        "fail": 2,
+        "pass": 97
+      },
+      "html-lang-valid": {
+        "notApplicable": 2,
+        "pass": 97
+      },
+      "html-xml-lang-mismatch": {
+        "notApplicable": 92,
+        "pass": 7
+      },
+      "identical-links-same-purpose": {
+        "notApplicable": 34,
+        "informative": 65
+      },
+      "image-alt": {
+        "notApplicable": 1,
+        "pass": 92,
+        "fail": 6
+      },
+      "image-redundant-alt": {
+        "notApplicable": 90,
+        "informative": 9
+      },
+      "input-button-name": {
+        "notApplicable": 87,
+        "fail": 3,
+        "pass": 9
+      },
+      "input-image-alt": {
+        "fail": 1,
+        "notApplicable": 98
+      },
+      "interactive-element-affordance": {
+        "manual": 99
+      },
+      "label": {
+        "fail": 4,
+        "pass": 64,
+        "notApplicable": 31
+      },
+      "label-content-name-mismatch": {
+        "notApplicable": 41,
+        "fail": 23,
+        "pass": 35
+      },
+      "landmark-one-main": {
+        "fail": 21,
+        "pass": 78
+      },
+      "link-in-text-block": {
+        "pass": 44,
+        "notApplicable": 54,
+        "fail": 1
+      },
+      "link-name": {
+        "fail": 22,
+        "pass": 77
+      },
+      "list": {
+        "notApplicable": 5,
+        "pass": 89,
+        "fail": 5
+      },
+      "listitem": {
+        "notApplicable": 5,
+        "pass": 82,
+        "fail": 12
+      },
+      "llms-txt": {
+        "notApplicable": 80,
+        "fail": 10,
+        "pass": 9
+      },
+      "logical-tab-order": {
+        "manual": 99
+      },
+      "managed-focus": {
+        "manual": 99
+      },
+      "meta-refresh": {
+        "notApplicable": 99
+      },
+      "meta-viewport": {
+        "notApplicable": 3,
+        "pass": 93,
+        "fail": 3
+      },
+      "object-alt": {
+        "notApplicable": 99
+      },
+      "offscreen-content-hidden": {
+        "manual": 99
+      },
+      "presentation-role-conflict": {
+        "notApplicable": 24,
+        "pass": 74,
+        "fail": 1
+      },
+      "select-name": {
+        "fail": 5,
+        "notApplicable": 90,
+        "pass": 4
+      },
+      "skip-link": {
+        "notApplicable": 62,
+        "pass": 35,
+        "fail": 2
+      },
+      "svg-img-alt": {
+        "notApplicable": 94,
+        "pass": 5
+      },
+      "tabindex": {
+        "notApplicable": 26,
+        "pass": 72,
+        "fail": 1
+      },
+      "table-duplicate-name": {
+        "notApplicable": 99
+      },
+      "table-fake-caption": {
+        "notApplicable": 99
+      },
+      "target-size": {
+        "fail": 16,
+        "pass": 83
+      },
+      "td-has-header": {
+        "notApplicable": 99
+      },
+      "td-headers-attr": {
+        "pass": 6,
+        "notApplicable": 93
+      },
+      "th-has-data-cells": {
+        "notApplicable": 99
+      },
+      "use-landmarks": {
+        "manual": 99
+      },
+      "valid-lang": {
+        "notApplicable": 95,
+        "pass": 4
+      },
+      "video-caption": {
+        "notApplicable": 91,
+        "informative": 8
+      },
+      "visual-order-follows-dom": {
+        "manual": 99
+      },
+      "webmcp-form-coverage": {
+        "notApplicable": 99
+      },
+      "webmcp-registered-tools": {
+        "notApplicable": 99
+      },
+      "webmcp-schema-validity": {
+        "notApplicable": 99
+      }
+    },
+    "agentic_weights": {
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 0, \"cumulative-layout-shift\": 1, \"llms-txt\": 0, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 78,
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 1, \"cumulative-layout-shift\": 1, \"llms-txt\": 1, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 9,
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 0, \"cumulative-layout-shift\": 1, \"llms-txt\": 1, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 10,
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 1, \"cumulative-layout-shift\": 1, \"llms-txt\": 0, \"webmcp-form-coverage\": 0, \"webmcp-registered-tools\": 0, \"webmcp-schema-validity\": 0}": 2,
+      "{\"agent-accessibility-tree\": 1, \"ard-schema\": 1, \"cumulative-layout-shift\": 1, \"llms-txt\": 1, \"webmcp-form-coverage\": 1, \"webmcp-registered-tools\": 1, \"webmcp-schema-validity\": 1}": 1
+    },
+    "versions": {
+      "13.6.0": 100
+    }
+  },
+  "reliability": {
+    "lh_first": {
+      "n": 99,
+      "rho": 0.9495955507567847,
+      "p": 1.152044568628138e-50,
+      "exact_agreement": 0.8080808080808081,
+      "absolute_change": {
+        "n": 99,
+        "mean": 0.033939393939393936,
+        "sd": 0.09351217515206112,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": 0.0,
+        "max": 0.5
+      },
+      "signed_change": {
+        "n": 99,
+        "mean": 0.011919191919191916,
+        "sd": 0.0988162257154485,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": -0.31000000000000005,
+        "max": 0.5
+      }
+    },
+    "lh_last": {
+      "n": 99,
+      "rho": 0.9492610767076332,
+      "p": 1.5751250288632878e-50,
+      "exact_agreement": 0.8080808080808081,
+      "absolute_change": {
+        "n": 99,
+        "mean": 0.029898989898989904,
+        "sd": 0.08696110964566874,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": 0.0,
+        "max": 0.5
+      },
+      "signed_change": {
+        "n": 99,
+        "mean": 0.0012121212121212097,
+        "sd": 0.09199903201878441,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": -0.31000000000000005,
+        "max": 0.5
+      }
+    },
+    "cf_level": {
+      "n": 100,
+      "rho": 0.9708051301319174,
+      "p": 1.4301563197638264e-62,
+      "exact_agreement": 0.99,
+      "absolute_change": {
+        "n": 100,
+        "mean": 0.01,
+        "sd": 0.09999999999999999,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "signed_change": {
+        "n": 100,
+        "mean": -0.01,
+        "sd": 0.09999999999999999,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": -1.0,
+        "max": 0.0
+      }
+    },
+    "cf_pass_count": {
+      "n": 100,
+      "rho": 0.9805285173876545,
+      "p": 4.329231752918221e-71,
+      "exact_agreement": 0.99,
+      "absolute_change": {
+        "n": 100,
+        "mean": 0.03,
+        "sd": 0.29999999999999993,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": 0.0,
+        "max": 3.0
+      },
+      "signed_change": {
+        "n": 100,
+        "mean": -0.03,
+        "sd": 0.29999999999999993,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": -3.0,
+        "max": 0.0
+      }
+    }
+  },
+  "rechecks": {
+    "lh_first_to_last": {
+      "n": 130,
+      "rho": 0.9183297569957395,
+      "p": 2.30698548069545e-53,
+      "exact_agreement": 0.5692307692307692,
+      "absolute_change": {
+        "n": 130,
+        "mean": 0.03323076923076923,
+        "sd": 0.07644439013001172,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.02999999999999997,
+        "min": 0.0,
+        "max": 0.44999999999999996
+      },
+      "signed_change": {
+        "n": 130,
+        "mean": 0.004000000000000001,
+        "sd": 0.08330945394298939,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.010000000000000009,
+        "min": -0.44999999999999996,
+        "max": 0.33999999999999997
+      }
+    },
+    "cf_first_to_last": {
+      "n": 168,
+      "rho": 0.937828238739447,
+      "p": 3.421028463998226e-78,
+      "exact_agreement": 0.9761904761904762,
+      "absolute_change": {
+        "n": 168,
+        "mean": 0.041666666666666664,
+        "sd": 0.2967723913968568,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": 0.0,
+        "max": 3.0
+      },
+      "signed_change": {
+        "n": 168,
+        "mean": 0.02976190476190476,
+        "sd": 0.2982101344497965,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": -1.0,
+        "max": 3.0
+      }
+    }
+  }
+}

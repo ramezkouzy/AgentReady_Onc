@@ -1,0 +1,1255 @@
+{
+  "study_dataset": {
+    "hospitals": 1374,
+    "websites_exported": 752,
+    "websites_active": 752,
+    "modeled_hospitals": 1287,
+    "modeled_clusters": 724,
+    "overall": {
+      "n": 1287,
+      "websites": 733,
+      "clusters": 724,
+      "cf": {
+        "n": 809,
+        "mean": 41.331273176761435,
+        "median": 43.0
+      },
+      "lh": {
+        "n": 1123,
+        "mean": 0.6442564559216385,
+        "median": 0.5
+      },
+      "a11y": {
+        "n": 1123,
+        "mean": 0.9367943009795191,
+        "median": 0.96
+      },
+      "h4_n": 1169,
+      "h4_events": 229,
+      "h4_rate": 0.1958939264328486,
+      "both": 944,
+      "neither": 150,
+      "cf_read": 958,
+      "lh_read": 1123
+    },
+    "tier": {
+      "academic": {
+        "n": 261,
+        "websites": 213,
+        "clusters": 210,
+        "cf": {
+          "n": 166,
+          "mean": 41.75903614457831,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 227,
+          "mean": 0.6483113069016153,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 227,
+          "mean": 0.9403964757709251,
+          "median": 0.96
+        },
+        "h4_n": 232,
+        "h4_events": 27,
+        "h4_rate": 0.11637931034482758,
+        "both": 206,
+        "neither": 30,
+        "cf_read": 210,
+        "lh_read": 227
+      },
+      "large_community": {
+        "n": 802,
+        "websites": 422,
+        "clusters": 423,
+        "cf": {
+          "n": 499,
+          "mean": 41.46092184368737,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 708,
+          "mean": 0.6530131826741996,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 708,
+          "mean": 0.9380367231638418,
+          "median": 0.96
+        },
+        "h4_n": 738,
+        "h4_events": 164,
+        "h4_rate": 0.2222222222222222,
+        "both": 577,
+        "neither": 88,
+        "cf_read": 583,
+        "lh_read": 708
+      },
+      "nci": {
+        "n": 67,
+        "websites": 65,
+        "clusters": 65,
+        "cf": {
+          "n": 44,
+          "mean": 39.06818181818182,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 60,
+          "mean": 0.6,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 60,
+          "mean": 0.9298333333333333,
+          "median": 0.95
+        },
+        "h4_n": 63,
+        "h4_events": 13,
+        "h4_rate": 0.20634920634920634,
+        "both": 51,
+        "neither": 6,
+        "cf_read": 52,
+        "lh_read": 60
+      },
+      "small_community": {
+        "n": 157,
+        "websites": 146,
+        "clusters": 144,
+        "cf": {
+          "n": 100,
+          "mean": 40.97,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 128,
+          "mean": 0.609375,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 128,
+          "mean": 0.9267968750000001,
+          "median": 0.95
+        },
+        "h4_n": 136,
+        "h4_events": 25,
+        "h4_rate": 0.18382352941176472,
+        "both": 110,
+        "neither": 26,
+        "cf_read": 113,
+        "lh_read": 128
+      }
+    },
+    "rural": {
+      "False": {
+        "n": 1108,
+        "websites": 620,
+        "clusters": 613,
+        "cf": {
+          "n": 692,
+          "mean": 41.50867052023121,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 969,
+          "mean": 0.650326797385621,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 969,
+          "mean": 0.9374819401444789,
+          "median": 0.96
+        },
+        "h4_n": 1014,
+        "h4_events": 200,
+        "h4_rate": 0.19723865877712032,
+        "both": 817,
+        "neither": 127,
+        "cf_read": 829,
+        "lh_read": 969
+      },
+      "True": {
+        "n": 172,
+        "websites": 148,
+        "clusters": 148,
+        "cf": {
+          "n": 112,
+          "mean": 40.294642857142854,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 147,
+          "mean": 0.6077097505668934,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 147,
+          "mean": 0.9322448979591834,
+          "median": 0.95
+        },
+        "h4_n": 149,
+        "h4_events": 29,
+        "h4_rate": 0.19463087248322147,
+        "both": 121,
+        "neither": 23,
+        "cf_read": 123,
+        "lh_read": 147
+      },
+      "nan": {
+        "n": 7,
+        "websites": 7,
+        "clusters": 7,
+        "cf": {
+          "n": 5,
+          "mean": 40.0,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 7,
+          "mean": 0.5714285714285714,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 7,
+          "mean": 0.9371428571428572,
+          "median": 0.94
+        },
+        "h4_n": 6,
+        "h4_events": 0,
+        "h4_rate": 0.0,
+        "both": 6,
+        "neither": 0,
+        "cf_read": 6,
+        "lh_read": 7
+      }
+    },
+    "safety_net": {
+      "False": {
+        "n": 758,
+        "websites": 458,
+        "clusters": 456,
+        "cf": {
+          "n": 498,
+          "mean": 41.6285140562249,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 665,
+          "mean": 0.6421052631578946,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 665,
+          "mean": 0.9379398496240602,
+          "median": 0.96
+        },
+        "h4_n": 685,
+        "h4_events": 129,
+        "h4_rate": 0.18832116788321168,
+        "both": 567,
+        "neither": 87,
+        "cf_read": 573,
+        "lh_read": 665
+      },
+      "True": {
+        "n": 280,
+        "websites": 226,
+        "clusters": 226,
+        "cf": {
+          "n": 173,
+          "mean": 39.91329479768786,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 239,
+          "mean": 0.6680613668061368,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 239,
+          "mean": 0.9311715481171547,
+          "median": 0.96
+        },
+        "h4_n": 251,
+        "h4_events": 49,
+        "h4_rate": 0.1952191235059761,
+        "both": 200,
+        "neither": 36,
+        "cf_read": 205,
+        "lh_read": 239
+      },
+      "nan": {
+        "n": 249,
+        "websites": 192,
+        "clusters": 188,
+        "cf": {
+          "n": 138,
+          "mean": 42.03623188405797,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 219,
+          "mean": 0.6248097412480973,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 219,
+          "mean": 0.9394520547945205,
+          "median": 0.96
+        },
+        "h4_n": 233,
+        "h4_events": 51,
+        "h4_rate": 0.21888412017167383,
+        "both": 177,
+        "neither": 27,
+        "cf_read": 180,
+        "lh_read": 219
+      }
+    },
+    "h4_components": {
+      "named": 21,
+      "star": 6,
+      "edge": 202,
+      "union": 229,
+      "checker_only_confirmed": 54,
+      "union_without_checker_only": 175,
+      "h4_on_lh_measured": 175,
+      "h4_on_lh_unmeasured": 54,
+      "confirmed_tools": {
+        "cloudflare": 197,
+        "cloudflare+lighthouse": 5
+      },
+      "confirmed_sources": {
+        "cloudflare_page": 143,
+        "cloudflare_checker": 59
+      }
+    },
+    "readability": {
+      "both_read": 944,
+      "cf_only": 14,
+      "lh_only": 179,
+      "neither_read": 150
+    },
+    "active_website_readability": {
+      "cf": 533,
+      "lh": 614
+    },
+    "active_website_flags": {
+      "robots_refuses_named_ai": 18,
+      "robots_refuses_star_only": 4,
+      "robots_refuses_training_only": 21,
+      "edge_block_confirmed": 120,
+      "cf_scanner_blocked": 123,
+      "cf_score_missing": 170,
+      "lh_challenge_passed": 4
+    },
+    "h4_websites": {
+      "n": 752,
+      "population": 656,
+      "events": 142
+    },
+    "tool_correlation": {
+      "n": 450,
+      "rho": 0.09657108640579909
+    },
+    "h1": {
+      "n": 502,
+      "mean": 0.4591633466135458,
+      "per_check": {
+        "cf_h1_robotsTxt": 0.9023904382470119,
+        "cf_h1_sitemap": 0.7529880478087649,
+        "cf_h1_linkHeaders": 0.11752988047808766,
+        "cf_h1_markdownNegotiation": 0.06374501992031872
+      }
+    },
+    "h4_cluster_concentration": {
+      "events_by_cluster_top10": {
+        "cl-0056": {
+          "sum": 17,
+          "size": 17
+        },
+        "cl-0401": {
+          "sum": 12,
+          "size": 12
+        },
+        "cl-0003": {
+          "sum": 10,
+          "size": 10
+        },
+        "cl-0045": {
+          "sum": 7,
+          "size": 7
+        },
+        "cl-0063": {
+          "sum": 5,
+          "size": 5
+        },
+        "cl-0098": {
+          "sum": 5,
+          "size": 5
+        },
+        "cl-0040": {
+          "sum": 5,
+          "size": 5
+        },
+        "cl-0355": {
+          "sum": 5,
+          "size": 5
+        },
+        "cl-0454": {
+          "sum": 4,
+          "size": 4
+        },
+        "cl-0546": {
+          "sum": 4,
+          "size": 4
+        }
+      },
+      "clusters_with_events": 133,
+      "clusters_total": 622
+    },
+    "covariates_missing": {
+      "ccn": 224,
+      "rural": 7,
+      "safety_net": 249,
+      "beds": 224,
+      "ownership": 224
+    },
+    "exploratory_models": {
+      "cf_content_site_score": {
+        "n": 809,
+        "clusters": 436,
+        "formula": "cf_content_site_score ~ tier_score",
+        "coefficients": {
+          "Intercept": {
+            "coef": 41.81965602554348,
+            "se": 1.5736201549306126,
+            "p": 3.773840655695939e-93,
+            "ci": [
+              38.72681194240775,
+              44.91250010867921
+            ]
+          },
+          "tier_score": {
+            "coef": -0.22296937057826857,
+            "se": 0.5798440777168083,
+            "p": 0.7007711190083354,
+            "ci": [
+              -1.3626137245785521,
+              0.916674983422015
+            ]
+          }
+        }
+      },
+      "cf_content_site_score_adjusted": {
+        "n": 671,
+        "clusters": 382,
+        "formula": "cf_content_site_score ~ tier_score + rural + safety_net + log_beds + C(ownership)",
+        "coefficients": {
+          "Intercept": {
+            "coef": 45.77600173968053,
+            "se": 4.2046318450638696,
+            "p": 3.2404364589768462e-24,
+            "ci": [
+              37.50881294465074,
+              54.04319053471032
+            ]
+          },
+          "rural[T.True]": {
+            "coef": -1.4560550233433118,
+            "se": 1.5779391045623885,
+            "p": 0.3567176104238736,
+            "ci": [
+              -4.558614525619868,
+              1.646504478933244
+            ]
+          },
+          "safety_net[T.True]": {
+            "coef": -1.4617551806792544,
+            "se": 1.3056364786669301,
+            "p": 0.2636011146861555,
+            "ci": [
+              -4.0289105618309256,
+              1.1054002004724168
+            ]
+          },
+          "C(ownership)[T.government]": {
+            "coef": 2.413696373851603,
+            "se": 2.0785129777348876,
+            "p": 0.24626273191815604,
+            "ci": [
+              -1.6730964377537232,
+              6.500489185456929
+            ]
+          },
+          "C(ownership)[T.nonprofit]": {
+            "coef": 1.7137502269993308,
+            "se": 1.725353758643201,
+            "p": 0.32120650239183296,
+            "ci": [
+              -1.6786574287774687,
+              5.10615788277613
+            ]
+          },
+          "tier_score": {
+            "coef": 0.06874544412578805,
+            "se": 0.7754449920667618,
+            "p": 0.9294043485198545,
+            "ci": [
+              -1.4559421827118275,
+              1.5934330709634035
+            ]
+          },
+          "log_beds": {
+            "coef": -1.0043802255958763,
+            "se": 0.7205435562602421,
+            "p": 0.16415413495582784,
+            "ci": [
+              -2.4211201053641376,
+              0.41235965417238507
+            ]
+          }
+        }
+      },
+      "lh_agentic_fraction": {
+        "n": 1123,
+        "clusters": 581,
+        "formula": "lh_agentic_fraction ~ tier_score",
+        "coefficients": {
+          "Intercept": {
+            "coef": 0.6439603541086236,
+            "se": 0.04537967697540883,
+            "p": 1.896531905929265e-39,
+            "ci": [
+              0.554831831810398,
+              0.7330888764068493
+            ]
+          },
+          "tier_score": {
+            "coef": 0.0001348974993981792,
+            "se": 0.015840281175806412,
+            "p": 0.9932081416452565,
+            "ci": [
+              -0.030976404918049393,
+              0.031246199916845754
+            ]
+          }
+        }
+      },
+      "lh_agentic_fraction_adjusted": {
+        "n": 904,
+        "clusters": 500,
+        "formula": "lh_agentic_fraction ~ tier_score + rural + safety_net + log_beds + C(ownership)",
+        "coefficients": {
+          "Intercept": {
+            "coef": 0.7262248929759925,
+            "se": 0.13306095063797774,
+            "p": 7.605918161957144e-08,
+            "ci": [
+              0.46479613246479873,
+              0.9876536534871863
+            ]
+          },
+          "rural[T.True]": {
+            "coef": -0.005669576402917452,
+            "se": 0.04131034022652076,
+            "p": 0.8908936716197534,
+            "ci": [
+              -0.08683321599766283,
+              0.07549406319182791
+            ]
+          },
+          "safety_net[T.True]": {
+            "coef": 0.02836922250971166,
+            "se": 0.030342722742757545,
+            "p": 0.350261296301954,
+            "ci": [
+              -0.031246016665573938,
+              0.08798446168499727
+            ]
+          },
+          "C(ownership)[T.government]": {
+            "coef": -0.20545178026507993,
+            "se": 0.05275526642798753,
+            "p": 0.00011182606018401567,
+            "ci": [
+              -0.3091016027455319,
+              -0.10180195778462799
+            ]
+          },
+          "C(ownership)[T.nonprofit]": {
+            "coef": -0.16338915469254184,
+            "se": 0.04760662360967607,
+            "p": 0.000648764459943771,
+            "ci": [
+              -0.2569232873041597,
+              -0.06985502208092399
+            ]
+          },
+          "tier_score": {
+            "coef": -0.0075952366353094596,
+            "se": 0.021283005235951113,
+            "p": 0.7213410247329088,
+            "ci": [
+              -0.04941058255092698,
+              0.03422010928030805
+            ]
+          },
+          "log_beds": {
+            "coef": 0.014668219880599707,
+            "se": 0.023876903308658465,
+            "p": 0.5392794300475503,
+            "ci": [
+              -0.032243433815692196,
+              0.06157987357689161
+            ]
+          }
+        }
+      }
+    }
+  },
+  "corrected_dataset": {
+    "hospitals": 1374,
+    "websites_exported": 780,
+    "websites_active": 690,
+    "modeled_hospitals": 1287,
+    "modeled_clusters": 663,
+    "overall": {
+      "n": 1287,
+      "websites": 673,
+      "clusters": 663,
+      "cf": {
+        "n": 883,
+        "mean": 41.42242355605889,
+        "median": 43.0
+      },
+      "lh": {
+        "n": 1227,
+        "mean": 0.6314860092366205,
+        "median": 0.5
+      },
+      "a11y": {
+        "n": 1227,
+        "mean": 0.9357049714751428,
+        "median": 0.96
+      },
+      "h4_n": 1234,
+      "h4_events": 206,
+      "h4_rate": 0.16693679092382496,
+      "both": 1036,
+      "neither": 46,
+      "cf_read": 1050,
+      "lh_read": 1227
+    },
+    "tier": {
+      "academic": {
+        "n": 261,
+        "websites": 203,
+        "clusters": 199,
+        "cf": {
+          "n": 181,
+          "mean": 41.54696132596685,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 247,
+          "mean": 0.631578947368421,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 247,
+          "mean": 0.9376923076923077,
+          "median": 0.96
+        },
+        "h4_n": 249,
+        "h4_events": 27,
+        "h4_rate": 0.10843373493975904,
+        "both": 224,
+        "neither": 10,
+        "cf_read": 228,
+        "lh_read": 247
+      },
+      "large_community": {
+        "n": 802,
+        "websites": 382,
+        "clusters": 384,
+        "cf": {
+          "n": 540,
+          "mean": 41.55185185185185,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 768,
+          "mean": 0.6421440972222222,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 768,
+          "mean": 0.93796875,
+          "median": 0.96
+        },
+        "h4_n": 770,
+        "h4_events": 146,
+        "h4_rate": 0.18961038961038962,
+        "both": 630,
+        "neither": 28,
+        "cf_read": 636,
+        "lh_read": 768
+      },
+      "nci": {
+        "n": 67,
+        "websites": 65,
+        "clusters": 65,
+        "cf": {
+          "n": 48,
+          "mean": 39.979166666666664,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 65,
+          "mean": 0.5846153846153846,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 65,
+          "mean": 0.9312307692307691,
+          "median": 0.95
+        },
+        "h4_n": 64,
+        "h4_events": 9,
+        "h4_rate": 0.140625,
+        "both": 56,
+        "neither": 1,
+        "cf_read": 57,
+        "lh_read": 65
+      },
+      "small_community": {
+        "n": 157,
+        "websites": 141,
+        "clusters": 138,
+        "cf": {
+          "n": 114,
+          "mean": 41.219298245614034,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 147,
+          "mean": 0.5963718820861678,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 147,
+          "mean": 0.922517006802721,
+          "median": 0.94
+        },
+        "h4_n": 151,
+        "h4_events": 24,
+        "h4_rate": 0.15894039735099338,
+        "both": 126,
+        "neither": 7,
+        "cf_read": 129,
+        "lh_read": 147
+      }
+    },
+    "rural": {
+      "False": {
+        "n": 1108,
+        "websites": 568,
+        "clusters": 560,
+        "cf": {
+          "n": 752,
+          "mean": 41.607712765957444,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 1056,
+          "mean": 0.6354166666666666,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 1056,
+          "mean": 0.9364867424242425,
+          "median": 0.96
+        },
+        "h4_n": 1064,
+        "h4_events": 178,
+        "h4_rate": 0.16729323308270677,
+        "both": 893,
+        "neither": 40,
+        "cf_read": 905,
+        "lh_read": 1056
+      },
+      "True": {
+        "n": 172,
+        "websites": 143,
+        "clusters": 143,
+        "cf": {
+          "n": 126,
+          "mean": 40.37301587301587,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 164,
+          "mean": 0.608739837398374,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 164,
+          "mean": 0.930609756097561,
+          "median": 0.95
+        },
+        "h4_n": 164,
+        "h4_events": 28,
+        "h4_rate": 0.17073170731707318,
+        "both": 137,
+        "neither": 6,
+        "cf_read": 139,
+        "lh_read": 164
+      },
+      "nan": {
+        "n": 7,
+        "websites": 7,
+        "clusters": 7,
+        "cf": {
+          "n": 5,
+          "mean": 40.0,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 7,
+          "mean": 0.5714285714285714,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 7,
+          "mean": 0.9371428571428572,
+          "median": 0.94
+        },
+        "h4_n": 6,
+        "h4_events": 0,
+        "h4_rate": 0.0,
+        "both": 6,
+        "neither": 0,
+        "cf_read": 6,
+        "lh_read": 7
+      }
+    },
+    "safety_net": {
+      "False": {
+        "n": 758,
+        "websites": 426,
+        "clusters": 425,
+        "cf": {
+          "n": 541,
+          "mean": 41.78927911275416,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 720,
+          "mean": 0.631712962962963,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 720,
+          "mean": 0.9372083333333333,
+          "median": 0.96
+        },
+        "h4_n": 723,
+        "h4_events": 119,
+        "h4_rate": 0.16459197786998617,
+        "both": 617,
+        "neither": 32,
+        "cf_read": 623,
+        "lh_read": 720
+      },
+      "True": {
+        "n": 280,
+        "websites": 214,
+        "clusters": 214,
+        "cf": {
+          "n": 193,
+          "mean": 39.865284974093264,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 271,
+          "mean": 0.6439114391143912,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 271,
+          "mean": 0.9289667896678967,
+          "median": 0.95
+        },
+        "h4_n": 274,
+        "h4_events": 46,
+        "h4_rate": 0.1678832116788321,
+        "both": 228,
+        "neither": 4,
+        "cf_read": 233,
+        "lh_read": 271
+      },
+      "nan": {
+        "n": 249,
+        "websites": 188,
+        "clusters": 182,
+        "cf": {
+          "n": 149,
+          "mean": 42.10738255033557,
+          "median": 43.0
+        },
+        "lh": {
+          "n": 236,
+          "mean": 0.6165254237288136,
+          "median": 0.5
+        },
+        "a11y": {
+          "n": 236,
+          "mean": 0.9388559322033898,
+          "median": 0.96
+        },
+        "h4_n": 237,
+        "h4_events": 41,
+        "h4_rate": 0.1729957805907173,
+        "both": 191,
+        "neither": 10,
+        "cf_read": 194,
+        "lh_read": 236
+      }
+    },
+    "h4_components": {
+      "named": 22,
+      "star": 10,
+      "edge": 174,
+      "union": 206,
+      "checker_only_confirmed": 59,
+      "union_without_checker_only": 147,
+      "h4_on_lh_measured": 191,
+      "h4_on_lh_unmeasured": 15,
+      "confirmed_tools": {
+        "cloudflare": 169,
+        "cloudflare+lighthouse": 5
+      },
+      "confirmed_sources": {
+        "cloudflare_page": 110,
+        "cloudflare_checker": 64
+      }
+    },
+    "readability": {
+      "both_read": 1036,
+      "cf_only": 14,
+      "lh_only": 191,
+      "neither_read": 46
+    },
+    "active_website_readability": {
+      "cf": 557,
+      "lh": 642
+    },
+    "active_website_flags": {
+      "robots_refuses_named_ai": 19,
+      "robots_refuses_star_only": 4,
+      "robots_refuses_training_only": 21,
+      "edge_block_confirmed": 92,
+      "cf_scanner_blocked": 95,
+      "cf_score_missing": 115,
+      "lh_challenge_passed": 4
+    },
+    "h4_websites": {
+      "n": 690,
+      "population": 652,
+      "events": 115
+    },
+    "tool_correlation": {
+      "n": 471,
+      "rho": 0.10522386441601732
+    },
+    "h1": {
+      "n": 526,
+      "mean": 0.4619771863117871,
+      "per_check": {
+        "cf_h1_robotsTxt": 0.9049429657794676,
+        "cf_h1_sitemap": 0.7585551330798479,
+        "cf_h1_linkHeaders": 0.12167300380228137,
+        "cf_h1_markdownNegotiation": 0.06273764258555133
+      }
+    },
+    "h4_cluster_concentration": {
+      "events_by_cluster_top10": {
+        "cl-0048": {
+          "sum": 17,
+          "size": 17
+        },
+        "cl-0003": {
+          "sum": 13,
+          "size": 13
+        },
+        "cl-0371": {
+          "sum": 12,
+          "size": 12
+        },
+        "cl-0499": {
+          "sum": 8,
+          "size": 8
+        },
+        "cl-0037": {
+          "sum": 7,
+          "size": 7
+        },
+        "cl-0096": {
+          "sum": 6,
+          "size": 7
+        },
+        "cl-0418": {
+          "sum": 6,
+          "size": 6
+        },
+        "cl-0326": {
+          "sum": 5,
+          "size": 5
+        },
+        "cl-0053": {
+          "sum": 5,
+          "size": 5
+        },
+        "cl-0033": {
+          "sum": 5,
+          "size": 5
+        }
+      },
+      "clusters_with_events": 105,
+      "clusters_total": 619
+    },
+    "covariates_missing": {
+      "ccn": 224,
+      "rural": 7,
+      "safety_net": 249,
+      "beds": 224,
+      "ownership": 224
+    },
+    "exploratory_models": {
+      "cf_content_site_score": {
+        "n": 883,
+        "clusters": 458,
+        "formula": "cf_content_site_score ~ tier_score",
+        "coefficients": {
+          "Intercept": {
+            "coef": 41.8663855923381,
+            "se": 1.468766658728028,
+            "p": 1.8993736998471666e-103,
+            "ci": [
+              38.98001163340135,
+              44.75275955127485
+            ]
+          },
+          "tier_score": {
+            "coef": -0.20322367964466878,
+            "se": 0.5421868376170745,
+            "p": 0.7079665566748565,
+            "ci": [
+              -1.2687121693762275,
+              0.86226481008689
+            ]
+          }
+        }
+      },
+      "cf_content_site_score_adjusted": {
+        "n": 734,
+        "clusters": 400,
+        "formula": "cf_content_site_score ~ tier_score + rural + safety_net + log_beds + C(ownership)",
+        "coefficients": {
+          "Intercept": {
+            "coef": 43.96893125826967,
+            "se": 3.8227743388625046,
+            "p": 1.2300765879703465e-26,
+            "ci": [
+              36.45363483935425,
+              51.48422767718509
+            ]
+          },
+          "rural[T.True]": {
+            "coef": -1.1862796392659816,
+            "se": 1.4604274368449037,
+            "p": 0.41711390937612136,
+            "ci": [
+              -4.057373801071041,
+              1.6848145225390778
+            ]
+          },
+          "safety_net[T.True]": {
+            "coef": -1.7015853227374405,
+            "se": 1.2077852522814516,
+            "p": 0.1596590508582102,
+            "ci": [
+              -4.076003317808146,
+              0.6728326723332656
+            ]
+          },
+          "C(ownership)[T.government]": {
+            "coef": 2.096685926464001,
+            "se": 2.002586258722739,
+            "p": 0.29573843778157827,
+            "ci": [
+              -1.840253061994963,
+              6.0336249149229655
+            ]
+          },
+          "C(ownership)[T.nonprofit]": {
+            "coef": 1.8156937113271379,
+            "se": 1.6827909353089847,
+            "p": 0.28124953991605894,
+            "ci": [
+              -1.4925509217249033,
+              5.123938344379179
+            ]
+          },
+          "tier_score": {
+            "coef": -0.12435484987655149,
+            "se": 0.744220793653528,
+            "p": 0.8673807149175896,
+            "ci": [
+              -1.58743882231187,
+              1.3387291225587672
+            ]
+          },
+          "log_beds": {
+            "coef": -0.6058562110887543,
+            "se": 0.6647280518985166,
+            "p": 0.36261669357651494,
+            "ci": [
+              -1.9126632326803121,
+              0.7009508105028036
+            ]
+          }
+        }
+      },
+      "lh_agentic_fraction": {
+        "n": 1227,
+        "clusters": 607,
+        "formula": "lh_agentic_fraction ~ tier_score",
+        "coefficients": {
+          "Intercept": {
+            "coef": 0.6347389617169947,
+            "se": 0.044773524161495167,
+            "p": 1.3195409058499436e-39,
+            "ci": [
+              0.5468088500813335,
+              0.722669073352656
+            ]
+          },
+          "tier_score": {
+            "coef": -0.0014870986190086972,
+            "se": 0.014693101479529614,
+            "p": 0.919416705077639,
+            "ci": [
+              -0.030342679625076065,
+              0.02736848238705867
+            ]
+          }
+        }
+      },
+      "lh_agentic_fraction_adjusted": {
+        "n": 991,
+        "clusters": 523,
+        "formula": "lh_agentic_fraction ~ tier_score + rural + safety_net + log_beds + C(ownership)",
+        "coefficients": {
+          "Intercept": {
+            "coef": 0.7223310940670276,
+            "se": 0.12468811317431203,
+            "p": 1.1953804366274428e-08,
+            "ci": [
+              0.4773789339147124,
+              0.9672832542193427
+            ]
+          },
+          "rural[T.True]": {
+            "coef": 0.007242205405943048,
+            "se": 0.04003198281548358,
+            "p": 0.8565080568019079,
+            "ci": [
+              -0.0714013831141955,
+              0.08588579392608159
+            ]
+          },
+          "safety_net[T.True]": {
+            "coef": 0.013007859400814743,
+            "se": 0.029052225319449995,
+            "p": 0.6545262032717077,
+            "ci": [
+              -0.04406578754163627,
+              0.07008150634326576
+            ]
+          },
+          "C(ownership)[T.government]": {
+            "coef": -0.2114237005122126,
+            "se": 0.051649741171029655,
+            "p": 4.924470897243789e-05,
+            "ci": [
+              -0.3128905953834565,
+              -0.1099568056409687
+            ]
+          },
+          "C(ownership)[T.nonprofit]": {
+            "coef": -0.1848062708675095,
+            "se": 0.04840783731970409,
+            "p": 0.00015087239072599174,
+            "ci": [
+              -0.27990438421522396,
+              -0.08970815751979504
+            ]
+          },
+          "tier_score": {
+            "coef": -0.006792521593997524,
+            "se": 0.020968176713536443,
+            "p": 0.7461099478380036,
+            "ci": [
+              -0.04798490192343516,
+              0.0343998587354401
+            ]
+          },
+          "log_beds": {
+            "coef": 0.01623662081024394,
+            "se": 0.022625578682600588,
+            "p": 0.47331119161340884,
+            "ci": [
+              -0.02821175708165101,
+              0.06068499870213889
+            ]
+          }
+        }
+      }
+    }
+  },
+  "address_changes": {
+    "n_hospitals_changed": 105,
+    "by_tier": {
+      "academic": 20,
+      "descriptive": 0,
+      "large_community": 60,
+      "missing": 1,
+      "nci": 5,
+      "small_community": 19
+    },
+    "old_origins": 90,
+    "new_origins": 68
+  },
+  "reliability": {
+    "cf": {
+      "n": 96,
+      "rho": 1.0,
+      "unchanged": 96,
+      "mean_absolute_change": 0.0
+    },
+    "lh": {
+      "n": 99,
+      "rho": 0.9222042533726644,
+      "unchanged": 92,
+      "mean_absolute_change": 0.02861952861952862
+    }
+  },
+  "benchmark": {
+    "Health & Fitness": 0.4653591441670912,
+    "top200k_all": 0.4337924448217317
+  }
+}

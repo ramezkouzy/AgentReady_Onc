@@ -1,0 +1,16 @@
+component,missing_urls,latest_archive_candidate_urls,distinct_observed_origins_with_missing_component
+access_http,217,0,25
+robots_present,429,8,175
+retrieval_allowed,429,8,175
+content_signal,391,14,143
+sitemap,514,29,233
+link_header,657,87,345
+markdown,568,95,281
+llms_within_ceiling,479,7,216
+ssr_ratio,435,0,202
+healthcare_jsonld,276,0,75
+semantic_controls,276,0,75
+canonical,276,0,75
+temporal,276,0,75
+protocol,584,35,291
+html_efficiency,375,0,154

@@ -1,0 +1,86 @@
+{
+  "generated_utc": "2026-11-28T01:59:23.930052+00:00",
+  "targets": 1204,
+  "lighthouse": {
+    "source_kinds": {
+      "original_project": 473,
+      "new_delta_scan": 685,
+      "current_session_completed": 36,
+      "invalid_url": 6,
+      "shared_exact_url_delta": 4
+    },
+    "states": {
+      "measured": 925,
+      "lighthouse_error": 212,
+      "http_error": 55,
+      "invalid_url": 6,
+      "historical_edge_blocked": 6
+    },
+    "retained_audit_rows": 99434,
+    "distinct_selected_source_files": 1180,
+    "source_file_links": 1198
+  },
+  "cloudflare": {
+    "source_kinds": {
+      "original_project": 473,
+      "new_delta_scan": 720,
+      "current_session_completed": 1,
+      "invalid_url": 6,
+      "shared_exact_url_delta": 4
+    },
+    "states": {
+      "historical_scanner_blocked": 99,
+      "scan_failed_or_checks_missing": 336,
+      "measured": 712,
+      "http_error": 48,
+      "api_url_rejected": 2,
+      "api_submission_uncertain": 1,
+      "invalid_url": 6
+    },
+    "retained_check_rows": 21965,
+    "origin_latest_rows": 12078,
+    "distinct_effective_origins": 671,
+    "observed_scanner_countries": {
+      "United States": 404,
+      "not_reported": 702,
+      "US": 81,
+      "Netherlands": 7,
+      "United Kingdom": 4
+    },
+    "distinct_selected_source_files": 1180,
+    "source_file_links": 1198,
+    "reported_visibility": {
+      "public": 824,
+      "unlisted": 371,
+      "not_reported": 3
+    }
+  },
+  "reuse_plan": {
+    "targets": 1204,
+    "match_rule": "Exact submitted URL after scheme/host case, default port and empty root-slash normalization; fragment removed; paths/queries retained; failures are reused, not automatically retried",
+    "tools": {
+      "cloudflare": {
+        "reuse_existing": 474,
+        "new_scan_required": 720,
+        "invalid_url": 6,
+        "reuse_original_project": 473,
+        "reuse_current_session": 1,
+        "new_nonroot_or_query_urls": 356,
+        "new_root_urls": 364,
+        "reuse_scheduled_url": 4
+      },
+      "lighthouse": {
+        "reuse_existing": 509,
+        "new_scan_required": 685,
+        "invalid_url": 6,
+        "reuse_original_project": 473,
+        "reuse_current_session": 36,
+        "new_nonroot_or_query_urls": 341,
+        "new_root_urls": 344,
+        "reuse_scheduled_url": 4
+      }
+    },
+    "within_cohort_reuse": "Four URL spellings share their equivalent normalized submitted URL in each delta run."
+  },
+  "interpretation": "Exact-URL historical and new observations combined with explicit source and date. No same-domain imputation. Missing values and tool failures are not failed technical criteria. Domain checks are not counted as independent page-level findings."
+}

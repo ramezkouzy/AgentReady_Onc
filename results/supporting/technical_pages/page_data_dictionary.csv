@@ -1,0 +1,189 @@
+table,field,definition,unit
+page_metrics.csv,page_id,Stable hash of the exact trimmed listed URL; distinct URL strings are not deduplicated by origin,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,listed_url,"Original listed URL string, trimmed only at its ends",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,target_url,"Directed request target, preserving supplied path, query and fragment",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,url_normalization,Explicit normalization rule; none or prepend_https,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,url_eligible,URL can be requested safely; false entries remain invalid_url records without network requests,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,url_issue,Syntactic or embedded-credential issue preventing a request,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,requested_host,Hostname parsed from the listed target; not an identity validation,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,listed_has_path_or_query,"Listed path differs from empty/root, or a query is present",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,n_program_records,Number of program records sharing this exact listed URL,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,hospital_ids,Program record identifiers sharing this exact listed URL,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,domain_origin_ids,Separate corrected origin identifiers linked to this URL; not page measurements,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,domain_site_ids,Separate mapped registrable domains used for context and throttling,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,tiers,Distinct supplied tiers represented by this exact listed URL,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.scan_state,completed or not_attempted; completed includes failed and invalid target observations,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.requested_url,"WHATWG URL sent to both clients, with path/query retained; malformed entries are not requested",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.started_utc,UTC start of the new observation,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.finished_utc,UTC end of the new observation,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.duration_ms,"Total observation duration in milliseconds, including both clients and extraction",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.warnings,Technical capture warnings; retained as a JSON array,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.collector_error,Unexpected collector exception; missing measurements must not be interpreted as negative features,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.state,"measured, http_error, challenge_signature, non_html, extraction_error, network_error, or browser_error",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.status,Final observed main-document HTTP status; null for no response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.url,Final observed URL,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.duration_ms,Elapsed milliseconds for client retrieval stage,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.error,"Standalone HTTP client exception, if any",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.last_modified,Observed Last-Modified response header; not clinical freshness,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.last_modified_present,Nonempty Last-Modified header on a measured observation; null on failures,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.x_robots_tag,Observed X-Robots-Tag header; search indexing directives are not equivalent to denial of all agent access,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.x_robots_tag_present,"Nonempty observed header on a usable HTML observation; false means absent, null means unusable observation",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.final_host_changed,Final observed HTTP(S) hostname differs from requested hostname; null without a usable final URL,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.final_host_outside_mapped_domains,"Final hostname is outside every supplied mapped registrable domain; identity-review flag, not a confirmed wrong destination",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.final_document_key,Observed HTTP(S) final URL with fragment removed; query retained; used only to describe destination convergence,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http.nonroot_request_ended_at_root,"A nonroot requested path ended at an empty/root path on a measured page; descriptive, not proof of lost cancer content",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.state,"measured, http_error, challenge_signature, non_html, extraction_error, network_error, or browser_error",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.status,Final observed main-document HTTP status; null for no response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.url,Final observed URL,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.duration_ms,Elapsed milliseconds for client retrieval stage,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.navigation_error,"Browser navigation exception, if any",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.challenge_encountered,"Any main navigation status 401/403/429/503 or cf-mitigated challenge header; an encounter, not proven bot blocking",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.challenge_resolved,Challenge encountered but final browser state is measured,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.last_modified,Observed Last-Modified response header; not clinical freshness,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.last_modified_present,Nonempty Last-Modified header on a measured observation; null on failures,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.x_robots_tag,Observed X-Robots-Tag header; search indexing directives are not equivalent to denial of all agent access,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.x_robots_tag_present,"Nonempty observed header on a usable HTML observation; false means absent, null means unusable observation",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.final_host_changed,Final observed HTTP(S) hostname differs from requested hostname; null without a usable final URL,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.final_host_outside_mapped_domains,"Final hostname is outside every supplied mapped registrable domain; identity-review flag, not a confirmed wrong destination",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.final_document_key,Observed HTTP(S) final URL with fragment removed; query retained; used only to describe destination convergence,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.browser.nonroot_request_ended_at_root,"A nonroot requested path ended at an empty/root path on a measured page; descriptive, not proof of lost cancer content",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_title,Whitespace-normalized HTML title; not a validation of hospital identity; representation: http,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_main_tokens,Standalone HTTP response parsed offline; Unicode alphanumeric tokens in extracted main text,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_main_selector,Tag and optional ID of the main-text region selected by the extraction heuristic; representation: http,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_language,"html lang attribute, or null when absent; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_anchor_count,"Number of a[href] elements; all schemes included, rendered profile restricted to visible elements; representation: http",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_http_anchor_count,Number of a[href] resolving to HTTP(S); rendered view excludes hidden anchors; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_unique_http_destinations,Distinct resolved HTTP(S) anchor destinations; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_unnamed_http_anchor_count,"HTTP anchors without a DOM-name proxy: aria-labelledby, aria-label, text, image alt, title in that order; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_generic_named_http_anchor_count,"Names exactly matching fixed list: click here, here, read more, learn more, more, details, view more, see more, continue, next, previous, back, go, link; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_repeated_name_multiple_destinations_count,"Distinct nonempty names shared by anchors pointing to more than one distinct destination; descriptive, not necessarily an error; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_pdf_anchor_count,"Anchor href ends in .pdf, optionally followed by query or fragment; destination not fetched; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_telephone_anchor_count,Anchor href starts with tel:; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_email_anchor_count,Anchor href starts with mailto:; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_heading_count,"Number of h1-h6 elements, visible in rendered profile; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_h1_count,"Number of h1 elements, visible in rendered profile; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_empty_heading_count,Heading elements with empty normalized text; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_heading_level_jump_count,"Adjacent headings in DOM order jump upward numerically by >1, e.g. h2 to h4; not a conformance verdict; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_canonical_count,link elements whose rel token list contains canonical; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_canonical_valid_http_count,Canonical href values resolving syntactically to HTTP(S); not verified by visiting destination; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_canonical_distinct_valid_count,Number of distinct syntactically valid canonical targets; >1 is a conflicting-target signal; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_canonical_cross_origin,At least one canonical resolves outside observed page origin; descriptive only; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_jsonld_block_count,script[type=application/ld+json] count; includes invalid JSON; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_jsonld_parseable_count,JSON-LD blocks that parse as JSON; not full vocabulary validation; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_jsonld_invalid_count,JSON-LD blocks that fail JSON.parse; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_jsonld_schema_context_block_count,Parseable blocks containing explicit http(s)://schema.org context; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_schema_org_types,"Distinct @type names inside an explicit/inherited schema.org context, walking arrays and @graph; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_medical_schema_object_count,"Objects typed Hospital, MedicalClinic, Physician, MedicalOrganization or MedicalBusiness in schema.org context; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_medical_schema_name_count,Medical objects with nonempty name; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_medical_schema_telephone_count,Medical objects with nonempty telephone; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_medical_schema_address_count,Medical objects with nonempty address; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_medical_schema_name_telephone_address_count,Medical objects exposing all three fields; does not verify accuracy or which hospital they describe; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_schema_contactpoint_object_count,Objects explicitly typed ContactPoint in schema.org context; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_machine_date_evidence_count,datePublished/dateModified in schema.org JSON-LD; fixed date meta names; time datetime attributes; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_machine_date_iso_count,Those dates parse as ISO date/date-time with a real calendar date; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_machine_date_future_count,ISO dates >24 hours after observation; not an accuracy judgment; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_meta_robots_noindex,robots/googlebot/bingbot meta content contains noindex or none; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_meta_robots_nofollow,robots/googlebot/bingbot meta content contains nofollow or none; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_challenge_title_or_text,Predefined challenge-title/main-text pattern flag; failed-page features are suppressed in exported measurements; representation: http,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_title,Whitespace-normalized HTML title; not a validation of hospital identity; representation: initial,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_main_tokens,HTML payload of the final browser main navigation parsed offline; Unicode alphanumeric tokens in extracted main text,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_main_selector,Tag and optional ID of the main-text region selected by the extraction heuristic; representation: initial,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_language,"html lang attribute, or null when absent",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_anchor_count,"Number of a[href] elements; all schemes included, rendered profile restricted to visible elements; representation: initial",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_http_anchor_count,Number of a[href] resolving to HTTP(S); rendered view excludes hidden anchors,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_unique_http_destinations,Distinct resolved HTTP(S) anchor destinations,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_unnamed_http_anchor_count,"HTTP anchors without a DOM-name proxy: aria-labelledby, aria-label, text, image alt, title in that order",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_generic_named_http_anchor_count,"Names exactly matching fixed list: click here, here, read more, learn more, more, details, view more, see more, continue, next, previous, back, go, link",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_repeated_name_multiple_destinations_count,"Distinct nonempty names shared by anchors pointing to more than one distinct destination; descriptive, not necessarily an error",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_pdf_anchor_count,"Anchor href ends in .pdf, optionally followed by query or fragment; destination not fetched",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_telephone_anchor_count,Anchor href starts with tel:,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_email_anchor_count,Anchor href starts with mailto:,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_heading_count,"Number of h1-h6 elements, visible in rendered profile",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_h1_count,"Number of h1 elements, visible in rendered profile",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_empty_heading_count,Heading elements with empty normalized text,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_heading_level_jump_count,"Adjacent headings in DOM order jump upward numerically by >1, e.g. h2 to h4; not a conformance verdict",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_canonical_count,link elements whose rel token list contains canonical,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_canonical_valid_http_count,Canonical href values resolving syntactically to HTTP(S); not verified by visiting destination,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_canonical_distinct_valid_count,Number of distinct syntactically valid canonical targets; >1 is a conflicting-target signal,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_canonical_cross_origin,At least one canonical resolves outside observed page origin; descriptive only,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_jsonld_block_count,script[type=application/ld+json] count; includes invalid JSON,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_jsonld_parseable_count,JSON-LD blocks that parse as JSON; not full vocabulary validation,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_jsonld_invalid_count,JSON-LD blocks that fail JSON.parse,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_jsonld_schema_context_block_count,Parseable blocks containing explicit http(s)://schema.org context,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_schema_org_types,"Distinct @type names inside an explicit/inherited schema.org context, walking arrays and @graph",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_medical_schema_object_count,"Objects typed Hospital, MedicalClinic, Physician, MedicalOrganization or MedicalBusiness in schema.org context",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_medical_schema_name_count,Medical objects with nonempty name,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_medical_schema_telephone_count,Medical objects with nonempty telephone,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_medical_schema_address_count,Medical objects with nonempty address,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_medical_schema_name_telephone_address_count,Medical objects exposing all three fields; does not verify accuracy or which hospital they describe,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_schema_contactpoint_object_count,Objects explicitly typed ContactPoint in schema.org context,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_machine_date_evidence_count,datePublished/dateModified in schema.org JSON-LD; fixed date meta names; time datetime attributes,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_machine_date_iso_count,Those dates parse as ISO date/date-time with a real calendar date,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_machine_date_future_count,ISO dates >24 hours after observation; not an accuracy judgment,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_meta_robots_noindex,robots/googlebot/bingbot meta content contains noindex or none,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_meta_robots_nofollow,robots/googlebot/bingbot meta content contains nofollow or none,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_challenge_title_or_text,Predefined challenge-title/main-text pattern flag; failed-page features are suppressed in exported measurements; representation: initial,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_title,Whitespace-normalized HTML title; not a validation of hospital identity; representation: rendered,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_main_tokens,Browser DOM four seconds after DOMContentLoaded or navigation timeout; Unicode alphanumeric tokens in extracted main text,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_main_selector,Tag and optional ID of the main-text region selected by the extraction heuristic; representation: rendered,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_language,"html lang attribute, or null when absent",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_anchor_count,"Number of a[href] elements; all schemes included, rendered profile restricted to visible elements; representation: rendered",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_http_anchor_count,Number of a[href] resolving to HTTP(S); rendered view excludes hidden anchors,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_unique_http_destinations,Distinct resolved HTTP(S) anchor destinations,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_unnamed_http_anchor_count,"HTTP anchors without a DOM-name proxy: aria-labelledby, aria-label, text, image alt, title in that order",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_generic_named_http_anchor_count,"Names exactly matching fixed list: click here, here, read more, learn more, more, details, view more, see more, continue, next, previous, back, go, link",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_repeated_name_multiple_destinations_count,"Distinct nonempty names shared by anchors pointing to more than one distinct destination; descriptive, not necessarily an error",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_pdf_anchor_count,"Anchor href ends in .pdf, optionally followed by query or fragment; destination not fetched",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_telephone_anchor_count,Anchor href starts with tel:,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_email_anchor_count,Anchor href starts with mailto:,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_heading_count,"Number of h1-h6 elements, visible in rendered profile",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_h1_count,"Number of h1 elements, visible in rendered profile",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_empty_heading_count,Heading elements with empty normalized text,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_heading_level_jump_count,"Adjacent headings in DOM order jump upward numerically by >1, e.g. h2 to h4; not a conformance verdict",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_canonical_count,link elements whose rel token list contains canonical,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_canonical_valid_http_count,Canonical href values resolving syntactically to HTTP(S); not verified by visiting destination,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_canonical_distinct_valid_count,Number of distinct syntactically valid canonical targets; >1 is a conflicting-target signal,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_canonical_cross_origin,At least one canonical resolves outside observed page origin; descriptive only,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_jsonld_block_count,script[type=application/ld+json] count; includes invalid JSON,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_jsonld_parseable_count,JSON-LD blocks that parse as JSON; not full vocabulary validation,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_jsonld_invalid_count,JSON-LD blocks that fail JSON.parse,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_jsonld_schema_context_block_count,Parseable blocks containing explicit http(s)://schema.org context,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_schema_org_types,"Distinct @type names inside an explicit/inherited schema.org context, walking arrays and @graph",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_medical_schema_object_count,"Objects typed Hospital, MedicalClinic, Physician, MedicalOrganization or MedicalBusiness in schema.org context",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_medical_schema_name_count,Medical objects with nonempty name,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_medical_schema_telephone_count,Medical objects with nonempty telephone,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_medical_schema_address_count,Medical objects with nonempty address,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_medical_schema_name_telephone_address_count,Medical objects exposing all three fields; does not verify accuracy or which hospital they describe,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_schema_contactpoint_object_count,Objects explicitly typed ContactPoint in schema.org context,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_machine_date_evidence_count,datePublished/dateModified in schema.org JSON-LD; fixed date meta names; time datetime attributes,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_machine_date_iso_count,Those dates parse as ISO date/date-time with a real calendar date,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_machine_date_future_count,ISO dates >24 hours after observation; not an accuracy judgment,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_meta_robots_noindex,robots/googlebot/bingbot meta content contains noindex or none,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_meta_robots_nofollow,robots/googlebot/bingbot meta content contains nofollow or none,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_challenge_title_or_text,Predefined challenge-title/main-text pattern flag; failed-page features are suppressed in exported measurements; representation: rendered,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_html_token_coverage,"sum over tokens of min(count_initial, count_rendered) / rendered token count; lowercase Unicode alphanumeric tokenization; same browser navigation",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_to_rendered_token_ratio,"initial extracted token count / rendered extracted token count, not capped at 1",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_html_link_coverage,Distinct rendered visible HTTP anchor destinations also present in initial HTML / distinct rendered visible HTTP anchor destinations,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_to_rendered_token_coverage,Multiset coverage of rendered tokens by separate HTTP response; transport/cookie/timing differences remain,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.clients_same_final_url,Whether HTTP and browser final URLs are identical; needed when interpreting cross-client coverage,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_microdata_schema_scope_count,itemscope elements with an explicit schema.org itemtype URI; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_microdata_schema_types,Distinct schema.org types in microdata itemtype attributes; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_rdfa_schema_typed_element_count,"Elements with schema.org RDFa typeof resolved from a full URI, inherited vocab or declared prefix; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_rdfa_schema_types,Distinct resolved schema.org RDFa types; representation: separate HTTP response,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.http_schema_any_format_present,"Parseable JSON-LD with explicit schema.org context or type, a schema.org microdata scope, or a schema.org RDFa typed element; representation: separate HTTP response",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_microdata_schema_scope_count,itemscope elements with an explicit schema.org itemtype URI,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_microdata_schema_types,Distinct schema.org types in microdata itemtype attributes,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_rdfa_schema_typed_element_count,"Elements with schema.org RDFa typeof resolved from a full URI, inherited vocab or declared prefix",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_rdfa_schema_types,Distinct resolved schema.org RDFa types,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_schema_any_format_present,"Parseable JSON-LD with explicit schema.org context or type, a schema.org microdata scope, or a schema.org RDFa typed element",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_microdata_schema_scope_count,itemscope elements with an explicit schema.org itemtype URI,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_microdata_schema_types,Distinct schema.org types in microdata itemtype attributes,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_rdfa_schema_typed_element_count,"Elements with schema.org RDFa typeof resolved from a full URI, inherited vocab or declared prefix",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_rdfa_schema_types,Distinct resolved schema.org RDFa types,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_schema_any_format_present,"Parseable JSON-LD with explicit schema.org context or type, a schema.org microdata scope, or a schema.org RDFa typed element",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_unnamed_http_anchor_fraction,initial_unnamed_http_anchor_count / initial_http_anchor_count,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_generic_named_http_anchor_fraction,initial_generic_named_http_anchor_count / initial_http_anchor_count,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.initial_language_present,"Nonempty html lang attribute; false means absent, null means page unmeasurable",Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_unnamed_http_anchor_fraction,rendered_unnamed_http_anchor_count / rendered_http_anchor_count,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_generic_named_http_anchor_fraction,rendered_generic_named_http_anchor_count / rendered_http_anchor_count,Distinct listed-URL observation or its linkage metadata
+page_metrics.csv,page.rendered_language_present,"Nonempty html lang attribute; false means absent, null means page unmeasurable",Distinct listed-URL observation or its linkage metadata

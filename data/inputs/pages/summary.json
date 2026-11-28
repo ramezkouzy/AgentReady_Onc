@@ -1,0 +1,136 @@
+{
+  "generated_utc": "2026-11-27T23:24:36.270428+00:00",
+  "unit": "Distinct exact listed URL target; no pre-scan origin deduplication",
+  "targets": 1204,
+  "completed": 1204,
+  "unattempted": 0,
+  "program_records": 1374,
+  "program_records_with_listed_url": 1367,
+  "program_records_without_listed_url": 7,
+  "linked_origin_policy_rows": 690,
+  "registrable_domains": 668,
+  "listed_targets_without_corrected_domain_mapping": 6,
+  "targets_with_path_or_query": 357,
+  "http_states": {
+    "measured": 829,
+    "http_error": 157,
+    "network_error": 211,
+    "non_html": 1,
+    "invalid_url": 6
+  },
+  "browser_states": {
+    "measured": 928,
+    "http_error": 56,
+    "browser_error": 212,
+    "invalid_url": 6,
+    "extraction_error": 2
+  },
+  "browser_measured_program_records": 1068,
+  "distinct_measured_browser_final_urls": 838,
+  "distinct_measured_browser_document_keys": 838,
+  "destination_groups_with_multiple_listed_targets": 59,
+  "listed_targets_in_convergent_groups": 149,
+  "nonroot_targets_ending_at_root": 15,
+  "measured_targets_final_host_outside_mapped_domains": 50,
+  "same_navigation_text_coverage": {
+    "n": 896,
+    "median": 0.9900185284800669,
+    "below_25_percent": 35,
+    "below_75_percent": 136
+  },
+  "headline_components": [
+    {
+      "stratum": "All listed targets",
+      "measure": "Any schema.org markup",
+      "variable": "page.rendered_schema_any_format_present",
+      "n": 652,
+      "denominator": 928,
+      "percent": 70.25862068965517
+    },
+    {
+      "stratum": "All listed targets",
+      "measure": "Medical entity in JSON-LD",
+      "variable": "page.rendered_medical_schema_object_count",
+      "n": 331,
+      "denominator": 928,
+      "percent": 35.668103448275865
+    },
+    {
+      "stratum": "All listed targets",
+      "measure": "Medical JSON-LD with name, telephone and address",
+      "variable": "page.rendered_medical_schema_name_telephone_address_count",
+      "n": 172,
+      "denominator": 928,
+      "percent": 18.53448275862069
+    },
+    {
+      "stratum": "All listed targets",
+      "measure": "Invalid JSON-LD block",
+      "variable": "page.rendered_jsonld_invalid_count",
+      "n": 18,
+      "denominator": 928,
+      "percent": 1.9396551724137931
+    },
+    {
+      "stratum": "All listed targets",
+      "measure": "Syntactically valid canonical URL",
+      "variable": "page.rendered_canonical_valid_http_count",
+      "n": 813,
+      "denominator": 928,
+      "percent": 87.60775862068965
+    },
+    {
+      "stratum": "All listed targets",
+      "measure": "Parseable machine-readable date",
+      "variable": "page.rendered_machine_date_iso_count",
+      "n": 166,
+      "denominator": 928,
+      "percent": 17.887931034482758
+    },
+    {
+      "stratum": "All listed targets",
+      "measure": "Unnamed visible HTTP link (DOM proxy)",
+      "variable": "page.rendered_unnamed_http_anchor_count",
+      "n": 162,
+      "denominator": 928,
+      "percent": 17.45689655172414
+    },
+    {
+      "stratum": "All listed targets",
+      "measure": "Generic visible HTTP link name",
+      "variable": "page.rendered_generic_named_http_anchor_count",
+      "n": 421,
+      "denominator": 928,
+      "percent": 45.366379310344826
+    }
+  ],
+  "source_manifest": {
+    "source_directory": "/Volumes/Kouzy/AnalysisAgentReady/agent_ready_oncology_data/corrected_dataset",
+    "source_sha256": {
+      "hospitals.csv": "536beb6fe801c4226aaea2ad723c6e00ba8d94d96252c32a42946df23c4facff",
+      "websites.csv": "5f60f317adb126bfccc624a9de97c51d36cfa8b8103d42e0ba7db0d726989246"
+    },
+    "unique_listed_url_targets": 1204,
+    "program_records": 1374,
+    "records_with_listed_url": 1367,
+    "records_without_listed_url": 7,
+    "listed_targets_without_corrected_domain_mapping": 6,
+    "targets_with_path_or_query": 357,
+    "eligible_url_targets": 1198,
+    "invalid_url_targets": 6,
+    "normalizations": {
+      "none": 1204
+    },
+    "homepage_run": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/expanded_audit/runs/full_v1",
+    "pilot_targets": 14
+  },
+  "homepage_reference_sha256": "a474528f871a3748a5a9b530e12550d96a0e48ea44dfcd084f86a25e6d1dd098",
+  "collector_fingerprint": "0eed38cf1246ab077bdcbc42b3f4c2c2a7db6d398a46e32a8563f7956e72ab14",
+  "metadata_parser_version": "1.0.0",
+  "interpretation": "Exploratory listed-URL technical audit. Listed URLs are not verified cancer landing pages. Failures do not prove AI-specific denial. Lighthouse and Cloudflare exact-URL results are exported separately, reusing historical observations and scanning missing URLs only. No patient-task outcomes, clinical validation, or new composite index.",
+  "processing_sha256": {
+    "summarize_pages.py": "b7791e57a5ce628ea680c2a3b11f1c029a51fb29bdb2f249a248f9dd040129f2",
+    "prepare_pages.py": "d4f1a972185e0e4ab37cb2f3dc5949837c228f4a7013dd5a25f5195a9e5806c2",
+    "metadata.py": "a710cb691d2e8df55c92ca8f4cccd87b0c8d909aaf1102f1b2bc37c423454bf5"
+  }
+}

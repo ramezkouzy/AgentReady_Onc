@@ -1,0 +1,5 @@
+unit,endpoint,frame_n,observed_n,pass_n,unknown_n,pass_rate
+Listed URL,functional_accessibility,1204,808,562,396,0.6955445544554455
+Listed URL,functional_user_fetcher_sensitivity,1204,807,572,397,0.7087980173482032
+Program record,functional_accessibility,1374,919,652,455,0.7094668117519043
+Program record,functional_user_fetcher_sensitivity,1374,918,662,456,0.7211328976034859

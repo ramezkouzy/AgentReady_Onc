@@ -1,0 +1,53 @@
+{
+  "version": "exploratory-composite-1.0",
+  "analysis_date": "2026-11-28",
+  "domains": {
+    "Access and bot governance": 25,
+    "Machine-readable delivery": 25,
+    "Semantic and JS interpretability": 25,
+    "Protocols and trust signals": 25
+  },
+  "component_weights": {
+    "access_http": 10,
+    "robots_present": 5,
+    "retrieval_allowed": 5,
+    "content_signal": 5,
+    "sitemap": 5,
+    "link_header": 5,
+    "markdown": 10,
+    "llms_within_ceiling": 5,
+    "ssr_ratio": 10,
+    "healthcare_jsonld": 8,
+    "semantic_controls": 7,
+    "canonical": 5,
+    "temporal": 5,
+    "protocol": 10,
+    "html_efficiency": 5
+  },
+  "primary": "Sum of all 15 observed weighted components; complete 100-point measurements only",
+  "secondary": "Sum of four separately prorated domain scores; each domain must have at least 20/25 observed possible points",
+  "unknowns": "Not zero. Export known-point lower and unknown-point upper bounds for every URL.",
+  "assumptions": {
+    "llms_token_ceiling": 32768,
+    "llms_token_estimator": "ceil(recorded content_length / 4); approximate, not tokenizer output",
+    "ssr": "clip(raw HTTP clean-main-text Unicode character count / rendered count, 0, 1); require same final document and >=50 rendered tokens",
+    "semantics": "7 * mean(main landmark, nav landmark, exactly one visible H1, labeled-control proportion). No eligible controls => proportion 1.",
+    "controls": "DOM structural naming proxy from archived rendered HTML; external CSS, closed shadow DOM and full accessible-name computation unavailable",
+    "efficiency": "5 * clip(raw HTTP clean-main-text UTF-8 bytes / raw HTML bytes, 0, 1)",
+    "healthcare_types": [
+      "Hospital",
+      "MedicalOrganization",
+      "Physician",
+      "FAQPage",
+      "Organization",
+      "MedicalClinic",
+      "MedicalBusiness"
+    ],
+    "markdown": "Cloudflare target-page Markdown negotiation check; /index.md fallback was not separately measured",
+    "temporal": "Parseable HTTP Last-Modified, schema dateModified, time datetime, or visible Updated/Modified/Reviewed date. Presence, not recency.",
+    "root_source": "Retain original mapped-origin base scan, including failures; use earliest selected page scan only for origins without an original base scan. Match actual resource origin.",
+    "robots": "Evaluate full archived processor rules at the observed page path+query for the exact three plan tokens. 403/429/5xx are unknown, not inferred permission.",
+    "protocol": "Any valid checked MCP server card, API catalog, OAuth discovery/protected-resource manifest, or archived nonempty WebMCP toolname attribute.",
+    "status": "Exploratory operationalization chosen after data collection; not preregistered or clinically validated"
+  }
+}

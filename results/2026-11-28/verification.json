@@ -1,0 +1,11 @@
+{
+  "input_hashes_unchanged": true,
+  "source_join_cardinality_checked": true,
+  "scores_missing_on_failed_reports": true,
+  "aliases_excluded_from_vendor_inference": true,
+  "component_counts_match_prior_verified_exports": true,
+  "all_1374_program_records_retained": true,
+  "no_network_requests": true,
+  "models_estimated": 14,
+  "models_not_estimated": 0
+}
