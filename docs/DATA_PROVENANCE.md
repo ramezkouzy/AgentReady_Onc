@@ -62,3 +62,17 @@ No new Lighthouse/Cloudflare scans were submitted. Vendor scores remain frozen;
 only missing composite components received archive recovery or targeted direct
 checks. Statistical reproduction uses measured exports; reconstructing original
 measurements from raw responses requires the original archive tree.
+
+## External comparator extension
+
+`data/comparators/2026-11-28/` and `results/comparators-2026-11-28/` contain the
+52-portal comparator extension. Collection occurred November 29 UTC, November 28
+locally. Every planned core/resource job has a saved record. No original oncology
+scan or score input was replaced. Selection and source-mode limitations are in
+[comparator methods](COMPARATOR_METHODS.md).
+
+Measured inputs, 780 cell decisions, endpoint validation details, redacted
+transport records, exact client manifests and source hashes are included. Raw
+HTML/DOM/session captures remain local under the existing boundary. Public OAuth
+discovery metadata is preserved with its source hash; authentication and token
+exchange were not performed. Statistical reproduction uses measured exports.

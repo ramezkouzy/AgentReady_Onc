@@ -1,0 +1,28 @@
+[
+  {
+    "url": "https://www.airbnb.com/.well-known/oauth-authorization-server",
+    "kind": "oauth",
+    "status": 200,
+    "minimal_structure_positive": true,
+    "working_authenticated_endpoint_tested": false,
+    "source_file": "outputs/comparator_panels_2026_11_28/resources/sites/oauth-66d3a5ffe4d64ee0cca3.json",
+    "body_sha256": "5744885bfb2b151de878d0b1c701fae1a47dbe9e7c00b3c5c69f30bed125407d",
+    "parsed_public_discovery_metadata": {
+      "issuer": "https://www.airbnb.com",
+      "authorization_endpoint": "https://www.airbnb.com/oauth2/auth",
+      "token_endpoint": "https://api.airbnb.com/v2/oauth2/authorizations?_unwrapped=true",
+      "scopes_supported": [
+        "ai_agent"
+      ],
+      "response_types_supported": [
+        "code"
+      ],
+      "grant_types_supported": [
+        "authorization_code"
+      ],
+      "code_challenge_methods_supported": [
+        "S256"
+      ]
+    }
+  }
+]

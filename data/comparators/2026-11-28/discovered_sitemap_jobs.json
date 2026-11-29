@@ -1,0 +1,436 @@
+[
+  {
+    "job_id": "sitemap-58c6414a66d713841a8f",
+    "kind": "sitemap",
+    "url": "https://www.pnc.com/en/personal-banking.sitemap.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-34f8b49eff665360"
+    ],
+    "rate_keys": [
+      "pnc.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-a436547d49112f8b9ca6",
+    "kind": "sitemap",
+    "url": "https://www.pnc.com/en/small-business.sitemap.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-34f8b49eff665360"
+    ],
+    "rate_keys": [
+      "pnc.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-8eefa8a27cf6c12d0d1a",
+    "kind": "sitemap",
+    "url": "https://www.pnc.com/en/corporate-and-institutional.sitemap.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-34f8b49eff665360"
+    ],
+    "rate_keys": [
+      "pnc.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-4c7e8b31ae668f205edc",
+    "kind": "sitemap",
+    "url": "https://www.pnc.com/en/about-pnc.sitemap.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-34f8b49eff665360"
+    ],
+    "rate_keys": [
+      "pnc.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-095f10142ee2dcf445f1",
+    "kind": "sitemap",
+    "url": "https://www.airbnb.com/sitemap-master-index.xml.gz",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-cd70b7f44b045d35"
+    ],
+    "rate_keys": [
+      "airbnb.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-a1adc0ffa38293f6cbfc",
+    "kind": "sitemap",
+    "url": "https://clinicaltrials.gov/assets/sitemap.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-30aef3a4a3499e39"
+    ],
+    "rate_keys": [
+      "clinicaltrials.gov"
+    ]
+  },
+  {
+    "job_id": "sitemap-32609b20b272d8e532d4",
+    "kind": "sitemap",
+    "url": "https://www.citizensbank.com/sitemap1.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-4e8b05228c17389d"
+    ],
+    "rate_keys": [
+      "citizensbank.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-8d599ac6e698b2d0ba3a",
+    "kind": "sitemap",
+    "url": "https://www.53.com/content/fifth-third/en.sitemap.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-bdb1bf866e43c7b7"
+    ],
+    "rate_keys": [
+      "53.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-5dbef86cf127e228c9cb",
+    "kind": "sitemap",
+    "url": "https://www.walmart.com/sitemap_category.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-f1cee2e3108d2375"
+    ],
+    "rate_keys": [
+      "walmart.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-0760a3360fe65d0795c6",
+    "kind": "sitemap",
+    "url": "https://www.walmart.com/sitemap_store_main.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-f1cee2e3108d2375"
+    ],
+    "rate_keys": [
+      "walmart.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-b5278e3492bde6e6dc3b",
+    "kind": "sitemap",
+    "url": "https://www.walmart.com/help/sitemap_gm.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-f1cee2e3108d2375"
+    ],
+    "rate_keys": [
+      "walmart.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-00e9250f98631c5c46e7",
+    "kind": "sitemap",
+    "url": "https://www.walmart.com/sitemap_browse_fst.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-f1cee2e3108d2375"
+    ],
+    "rate_keys": [
+      "walmart.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-f3026888a428634feeab",
+    "kind": "sitemap",
+    "url": "https://www.aa.com/sitemap_index-cms.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-91e4063b1347e36e"
+    ],
+    "rate_keys": [
+      "aa.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-3ae3f64cb630191224e1",
+    "kind": "sitemap",
+    "url": "https://www.huntington.com/~/media/SEO_Files/sitemap.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-3c6ae15fe75102ab"
+    ],
+    "rate_keys": [
+      "huntington.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-27518595e631e5c857d8",
+    "kind": "sitemap",
+    "url": "https://www.wellsfargo.com/seo-sitemap/wellsfargositemap_index.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-68de7de79f1a289f"
+    ],
+    "rate_keys": [
+      "wellsfargo.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-3ca6f540e9680613dc46",
+    "kind": "sitemap",
+    "url": "https://www.ebay.com/lst/AUCTION-0-index.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-4f0783365fcc0c95"
+    ],
+    "rate_keys": [
+      "ebay.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-ebab106fd45f2205e5c5",
+    "kind": "sitemap",
+    "url": "https://www.ebay.com/lst/BROWSE-0-index.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-4f0783365fcc0c95"
+    ],
+    "rate_keys": [
+      "ebay.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-d7b610c3d96c77d87d72",
+    "kind": "sitemap",
+    "url": "https://www.ebay.com/lst/KWSRP-0-index.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-4f0783365fcc0c95"
+    ],
+    "rate_keys": [
+      "ebay.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-b814191cf7d9893d9376",
+    "kind": "sitemap",
+    "url": "https://www.ebay.com/lst/NGS-0-index.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-4f0783365fcc0c95"
+    ],
+    "rate_keys": [
+      "ebay.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-b1a88f8fbf20e02a35b1",
+    "kind": "sitemap",
+    "url": "https://www.ikea.com/sitemaps/sitemap.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-cc7c814542ae9768"
+    ],
+    "rate_keys": [
+      "ikea.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-18d95f1cf79a021de092",
+    "kind": "sitemap",
+    "url": "https://www.booking.com/sitembk-airport-index.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-10e1acb075d17e4d"
+    ],
+    "rate_keys": [
+      "booking.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-f28d5acc210d23c0dd6c",
+    "kind": "sitemap",
+    "url": "https://www.booking.com/sitembk-attractions-category-city-index.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-10e1acb075d17e4d"
+    ],
+    "rate_keys": [
+      "booking.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-b60d572f57026e6e0fca",
+    "kind": "sitemap",
+    "url": "https://www.booking.com/sitembk-attractions-category-region-index.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-10e1acb075d17e4d"
+    ],
+    "rate_keys": [
+      "booking.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-7e7ac0b02f750ec4951d",
+    "kind": "sitemap",
+    "url": "https://www.booking.com/sitembk-attractions-city-index.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-10e1acb075d17e4d"
+    ],
+    "rate_keys": [
+      "booking.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-e8a861028379236ebde8",
+    "kind": "sitemap",
+    "url": "https://www.homedepot.com/sitemap/main.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-1ea66232f2fa7609"
+    ],
+    "rate_keys": [
+      "homedepot.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-5c3ff90063391a128346",
+    "kind": "sitemap",
+    "url": "https://www.target.com/sitemap_keywords-index.xml.gz",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-562d46a4a1dea22b"
+    ],
+    "rate_keys": [
+      "target.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-71b78584ee7c211215e4",
+    "kind": "sitemap",
+    "url": "https://www.target.com/sitemap_stores-index.xml.gz",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-562d46a4a1dea22b"
+    ],
+    "rate_keys": [
+      "target.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-fd552b3c8589f32d49a1",
+    "kind": "sitemap",
+    "url": "https://www.target.com/sitemap_taxonomy-categories-index.xml.gz",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-562d46a4a1dea22b"
+    ],
+    "rate_keys": [
+      "target.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-f61d1143a2c3fc5ce060",
+    "kind": "sitemap",
+    "url": "https://www.target.com/sitemap_pdp-index.xml.gz",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-562d46a4a1dea22b"
+    ],
+    "rate_keys": [
+      "target.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-93000db71c3b3ac9247c",
+    "kind": "sitemap",
+    "url": "https://www.key.com/about/seo/sitemap.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-1fbb97ff3bac4974"
+    ],
+    "rate_keys": [
+      "key.com"
+    ]
+  },
+  {
+    "job_id": "sitemap-f73da8784859901c965b",
+    "kind": "sitemap",
+    "url": "https://www.cdc.gov/wcms-auto-sitemap-index.xml",
+    "headers": {
+      "Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"
+    },
+    "page_ids": [
+      "x-b5c782d1c6d2015d"
+    ],
+    "rate_keys": [
+      "cdc.gov"
+    ]
+  }
+]

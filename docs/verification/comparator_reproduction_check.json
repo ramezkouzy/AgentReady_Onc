@@ -1,0 +1,12 @@
+{
+  "tables_compared": [
+    "core_client_summary.csv",
+    "component_comparison_summary.csv",
+    "comparator_score_summary.csv",
+    "paired_client_restrictions.csv"
+  ],
+  "matches_frozen_results": true,
+  "numerical_tolerance": 1e-10,
+  "website_requests": 0,
+  "raw_measurement_extraction_repeated": false
+}

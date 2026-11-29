@@ -1,0 +1,21 @@
+{
+  "panel_urls": 52,
+  "panel_sizes": {
+    "consumer_finance": 20,
+    "consumer_travel_retail": 20,
+    "oncology_reference": 12
+  },
+  "valid_normalized_oncology_urls": 1180,
+  "exact_requested_address_overlap_with_oncology": [],
+  "planned_resource_jobs": 825,
+  "completed_resource_records": 825,
+  "collection_complete": true,
+  "composite_complete_by_panel": {
+    "consumer_finance": 10,
+    "consumer_travel_retail": 5,
+    "oncology_reference": 8
+  },
+  "lighthouse_scans": 0,
+  "cloudflare_scans": 0,
+  "interpretation": "Selected descriptive panels, not population samples or a verified high-traffic ranking. Core client is identical; oncology resource/composite comparisons remain mixed-wave/mixed-provider. Direct-only sensitivity has missing-variable selection and incomplete endpoint panels. No universal WAF, regulation-equivalence or clinical/task-performance claim."
+}

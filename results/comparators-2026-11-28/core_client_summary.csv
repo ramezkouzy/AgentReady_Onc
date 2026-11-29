@@ -1,0 +1,37 @@
+panel,scope,metric,label,frame_urls,positive,determinate,unknown,rate,ci_low,ci_high,all_target_lower,all_target_upper
+oncology_reference,all_requested_addresses,http_restriction,http restriction,12,2,12,0,0.16666666666666666,0.04696514218385381,0.4480308622529735,0.16666666666666666,0.16666666666666666
+oncology_reference,all_requested_addresses,browser_restriction,browser restriction,12,0,12,0,0.0,0.0,0.24249400665524096,0.0,0.0
+oncology_reference,all_requested_addresses,http_measured_html,http measured html,12,10,12,0,0.8333333333333334,0.5519691377470265,0.9530348578161462,0.8333333333333334,0.8333333333333334
+oncology_reference,all_requested_addresses,browser_measured_html,browser measured html,12,12,12,0,1.0,0.7575059933447589,0.9999999999999999,1.0,1.0
+oncology_reference,all_requested_addresses,http_transport_failure,http transport failure,12,0,12,0,0.0,0.0,0.24249400665524096,0.0,0.0
+oncology_reference,all_requested_addresses,browser_transport_failure,browser transport failure,12,0,12,0,0.0,0.0,0.24249400665524096,0.0,0.0
+consumer_finance,all_requested_addresses,http_restriction,http restriction,20,1,20,0,0.05,0.008881448800795402,0.2361311934467421,0.05,0.05
+consumer_finance,all_requested_addresses,browser_restriction,browser restriction,20,0,20,0,0.0,0.0,0.1611251580528194,0.0,0.0
+consumer_finance,all_requested_addresses,http_measured_html,http measured html,20,19,20,0,0.95,0.7638688065532577,0.9911185511992044,0.95,0.95
+consumer_finance,all_requested_addresses,browser_measured_html,browser measured html,20,19,20,0,0.95,0.7638688065532577,0.9911185511992044,0.95,0.95
+consumer_finance,all_requested_addresses,http_transport_failure,http transport failure,20,0,20,0,0.0,0.0,0.1611251580528194,0.0,0.0
+consumer_finance,all_requested_addresses,browser_transport_failure,browser transport failure,20,0,20,0,0.0,0.0,0.1611251580528194,0.0,0.0
+consumer_travel_retail,all_requested_addresses,http_restriction,http restriction,20,5,20,0,0.25,0.11186170140766563,0.4687008776187441,0.25,0.25
+consumer_travel_retail,all_requested_addresses,browser_restriction,browser restriction,20,3,20,0,0.15,0.052368745896216595,0.36041886474075696,0.15,0.15
+consumer_travel_retail,all_requested_addresses,http_measured_html,http measured html,20,13,20,0,0.65,0.43285427668523624,0.818808175898918,0.65,0.65
+consumer_travel_retail,all_requested_addresses,browser_measured_html,browser measured html,20,17,20,0,0.85,0.639581135259243,0.9476312541037833,0.85,0.85
+consumer_travel_retail,all_requested_addresses,http_transport_failure,http transport failure,20,0,20,0,0.0,0.0,0.1611251580528194,0.0,0.0
+consumer_travel_retail,all_requested_addresses,browser_transport_failure,browser transport failure,20,0,20,0,0.0,0.0,0.1611251580528194,0.0,0.0
+oncology_programs,all_requested_addresses,http_restriction,http restriction,1180,103,972,208,0.10596707818930041,0.08814431009440563,0.1268921150583931,0.08728813559322034,0.2635593220338983
+oncology_programs,all_requested_addresses,browser_restriction,browser restriction,1180,11,992,188,0.011088709677419355,0.006202884136418842,0.01974648620943558,0.009322033898305085,0.16864406779661018
+oncology_programs,all_requested_addresses,http_measured_html,http measured html,1180,814,1180,0,0.6898305084745763,0.662857846079065,0.71557120509328,0.6898305084745763,0.6898305084745763
+oncology_programs,all_requested_addresses,browser_measured_html,browser measured html,1180,912,1180,0,0.7728813559322034,0.7481132131128876,0.7958785479473582,0.7728813559322034,0.7728813559322034
+oncology_programs,all_requested_addresses,http_transport_failure,http transport failure,1180,208,1180,0,0.17627118644067796,0.15559003785829215,0.199053276660298,0.17627118644067796,0.17627118644067796
+oncology_programs,all_requested_addresses,browser_transport_failure,browser transport failure,1180,188,1180,0,0.15932203389830507,0.13955070991485732,0.18130429646334487,0.15932203389830507,0.15932203389830507
+oncology_programs,root_requests,http_restriction,http restriction,823,67,647,176,0.1035548686244204,0.08237050173236779,0.1294191083985831,0.08140947752126367,0.29526123936816523
+oncology_programs,root_requests,browser_restriction,browser restriction,823,4,662,161,0.006042296072507553,0.002352165820990201,0.015432035904248026,0.004860267314702308,0.20048602673147023
+oncology_programs,root_requests,http_measured_html,http measured html,823,560,823,0,0.6804374240583232,0.647804034450289,0.7113942094592564,0.6804374240583232,0.6804374240583232
+oncology_programs,root_requests,browser_measured_html,browser measured html,823,630,823,0,0.7654921020656136,0.7353530514188085,0.7931642300238559,0.7654921020656136,0.7654921020656136
+oncology_programs,root_requests,http_transport_failure,http transport failure,823,176,823,0,0.21385176184690158,0.1872019187653863,0.24316046210533462,0.21385176184690158,0.21385176184690158
+oncology_programs,root_requests,browser_transport_failure,browser transport failure,823,161,823,0,0.19562575941676794,0.16996463096690073,0.22411509900386617,0.19562575941676794,0.19562575941676794
+oncology_programs,path_or_query_requests,http_restriction,http restriction,357,36,325,32,0.11076923076923077,0.08109152803966506,0.14954076234330593,0.10084033613445378,0.19047619047619047
+oncology_programs,path_or_query_requests,browser_restriction,browser restriction,357,7,330,27,0.021212121212121213,0.010312323029188917,0.04313058631981663,0.0196078431372549,0.09523809523809523
+oncology_programs,path_or_query_requests,http_measured_html,http measured html,357,254,357,0,0.711484593837535,0.662431614333693,0.7560347129378457,0.711484593837535,0.711484593837535
+oncology_programs,path_or_query_requests,browser_measured_html,browser measured html,357,282,357,0,0.7899159663865546,0.7446847141839771,0.8289744232015096,0.7899159663865546,0.7899159663865546
+oncology_programs,path_or_query_requests,http_transport_failure,http transport failure,357,32,357,0,0.0896358543417367,0.06420856831615063,0.12380047876622818,0.0896358543417367,0.0896358543417367
+oncology_programs,path_or_query_requests,browser_transport_failure,browser transport failure,357,27,357,0,0.07563025210084033,0.052495464211581924,0.10780058106473471,0.07563025210084033,0.07563025210084033

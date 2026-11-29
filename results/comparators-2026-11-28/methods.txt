@@ -1,0 +1,23 @@
+The 52 URLs and analysis rules were fixed before the study-client wave. No unsuccessful site was replaced. Selection was purposive, not random, traffic-ranked or matched to hospital size. The consumer panel is a proposed upper benchmark, not an assumed high-scoring group.
+
+The core collector fingerprint, protocol, Chromium 158.0.8127.37, Node v24.22.3 and identifying User-Agent exactly match the original oncology page run. Resource checks use the unchanged supplement collector, validators, User-Agent and Node v22.14.0. Collection manifests retain dates and hashes.
+
+The oncology comparison uses 1,180 distinct valid normalized requested addresses, choosing the first sorted page ID without filtering for success. The original 1,204-string / 1,374-program frame and 636 complete-string scores are unchanged. Comparator counts use one fixed supplied portal per row.
+
+Curated currently active brand portals and archival registry-listed oncology addresses differ in selection and possible URL staleness. Differences in transport failure or retrieval cannot be assigned to sector, regulation or anti-agent policy. Root-request oncology strata are reported separately.
+
+An observed restriction means HTTP 401/403/429 or the frozen challenge signature. It is a client-specific restriction proxy. Other HTTP errors, missing responses and extraction errors are separate; none alone establishes WAF presence, vendor, intent or a rule applying to all agents.
+
+Core-client outcomes are directly comparable. Oncology best-available resource/composite observations combine providers and dates; they are a contextual secondary comparison, not a single identical-wave experiment. The direct-only oncology endpoint sensitivity uses only the missing-variable follow-up and is highly selected with many unobserved panel alternatives.
+
+Rows showing restriction prevalence use returned-status denominators and explicitly retain transport unknowns. Interpretable-HTML and transport-outcome rates use all valid requested addresses. Resource positive rates use determinate denominators and show unknowns. Wilson intervals assume independent addresses and are descriptive conditional on this panel; shared NIH affiliation and possible shared technical infrastructure limit that approximation.
+
+The original 15-component composite is secondary. The sector-neutral sensitivity excludes the eight-point healthcare JSON-LD term and scales the remaining 92 possible points to 100, requiring all 14 components. It is an explicitly additional comparator sensitivity and changes no original score.
+
+Robots permissions are declared exact-path policies for OAI-SearchBot, Claude-User and PerplexityBot. They do not establish the actual behavior or authorization of those bots. llms size uses the frozen approximate byte/4 rule and 32,768 ceiling. Markdown /index.md fallback remains unmeasured.
+
+Protocol positives establish minimum discovery JSON structure or an observed WebMCP attribute, not operational API/MCP functionality or complete conformance. Negative results apply only to the finite frozen path panel. External sitemap declarations remain unknown when no same-origin positive resolves the component.
+
+Banking and healthcare regulation are not equivalent, and a selected banking panel cannot isolate regulation as the cause of access behavior. No login, forms, purchases, appointment tasks or clinical-accuracy tests were performed.
+
+Initial endpoint jobs were frozen after the core run; declared sitemap follow-ups were frozen after the initial resource pass. One earlier unexecuted discovery draft was retained locally and superseded before any such request. No comparator retries or oncology rescans were performed.

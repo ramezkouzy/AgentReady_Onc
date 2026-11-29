@@ -99,3 +99,21 @@ accuracy, accessibility conformance, or commercial-agent task success. RUCC/SVI,
 an identical-pipeline external sector benchmark, and an independently labeled
 manual-validation sample were not collected. Planned versus achieved endpoints
 are listed in `results/2026-11-28/planned_endpoint_status.csv`.
+
+## External comparator extension
+
+Run `python scripts/reproduce_comparators.py` to regenerate four comparator tables,
+figures and HTML in a new `reproduced_comparator_results/` directory. Inputs are in
+`data/comparators/2026-11-28/`; no website requests are made. Tables are compared
+at tolerance 1e-10. Use `--out /path/to/new/directory` for another destination.
+
+`analyze_comparator_panels.py` extracts raw-dependent measurements and requires
+the original workspace/archive tree. `summarize_comparator_panels.py`,
+`verify_comparator_analysis.py` without `--archives`, and
+`present_comparator_panels.py` are the portable offline sequence. Direct calls use
+`ARO_COMPARATOR_BUNDLE` and `ARO_COMPARATOR_OUT` to select exported inputs/outputs.
+Collection and preparation scripts are not invoked by the portable runner.
+
+See [comparator methods](COMPARATOR_METHODS.md) for selection, missingness and
+historical-source limits. Older uncollected-benchmark statements describe the
+original frozen snapshot; this 52-portal extension is separately labeled.

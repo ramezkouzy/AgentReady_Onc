@@ -12,6 +12,39 @@ Reproducible research on technical agent-readiness signals in oncology-program w
 - [Recovery methods, decisions and limitations](docs/RECOVERY_METHODS.md), [reproduction guide](docs/REPRODUCIBILITY.md), and [data provenance](docs/DATA_PROVENANCE.md).
 - [Original delivered analysis](results/2026-11-28/analysis_report.html) and [original gap audit](results/gap_audit_2026-11-28/).
 
+## External comparator extension
+
+The [52-portal comparator report](results/comparators-2026-11-28/comparator_report.html)
+adds 12 oncology-reference, 20 banking/consumer-finance and 20 consumer/travel/retail
+portals. [Fixed URLs and protocol](data/comparators/2026-11-28/analysis_plan.json),
+[core-client outcomes](results/comparators-2026-11-28/core_client_summary.csv),
+[resource signals](results/comparators-2026-11-28/component_comparison_summary.csv)
+and [methods](docs/COMPARATOR_METHODS.md) are separate from the original oncology
+scores. All 52 core visits and 825 finite resource jobs finished. No oncology
+Lighthouse or Cloudflare scan was repeated.
+
+Banking was not universally restrictive to this frozen client: 19/20 portals
+provided interpretable raw HTML and 19/20 interpretable browser HTML. Observed
+raw restriction proxies were 2/12 reference, 1/20 banking and 5/20 consumer
+portals; browser restriction proxies were 0/12, 0/20 and 3/20. These are selected
+panels, not population estimates or causal effects of regulation. Curated active
+portals and registry-listed oncology addresses differ in selection and potential
+URL staleness.
+
+Across comparators, Markdown negotiation and useful Link headers had zero
+positives among 33 determinate cases each, with 19 unknown each. llms.txt met the
+frozen size rule in 6/50 determinate cases; the protocol panel had one positive
+among 33 determinate cases (Airbnb OAuth discovery), with 19 unknown. Discovery
+metadata does not establish functional authenticated operations. The proposed
+consumer upper benchmark did not uniformly exhibit these conventions.
+
+Core collector bytes, protocol, Chrome, Node and User-Agent exactly matched the
+original oncology run. Historical oncology resource/composite results remain
+mixed-source and mixed-date; they are contextual comparisons. The direct-only
+sensitivity is separately labeled and selected by prior missingness. No original
+oncology score was changed. Reproduce the extension with
+`python scripts/reproduce_comparators.py`.
+
 ## Coverage and interpretation
 
 | Measure | Original | Archive supplement | Completed supplement |
@@ -73,4 +106,4 @@ The runner regenerates scores, all statistical models, sensitivity analyses, fig
 
 This private research repository contains exported analysis inputs/results, code, per-cell decisions, endpoint decision details, redacted transport records, collection manifests, protocols and hashes. Raw HTML/DOM, full vendor/worker captures and session material remain in the original workspace/external study archive. Original absolute paths are provenance metadata, not dependencies of the portable statistical runner. Raw measurement extraction requires those original archives; statistical reproduction does not. Credentials, dependency caches, temporary logs and duplicate ZIPs are excluded.
 
-No blanket open-data or software license is assigned. Supplied source reuse terms and Cloudflare Radar attribution remain in [data provenance](docs/DATA_PROVENANCE.md). Uncompleted study-plan endpoints, including independent manual validation, RUCC/SVI and a matched external-sector benchmark, remain explicitly unestimated.
+No blanket open-data or software license is assigned. Supplied source reuse terms and Cloudflare Radar attribution remain in [data provenance](docs/DATA_PROVENANCE.md). Independent manual validation and RUCC/SVI remain unestimated. The comparator extension above is a purpose-selected 52-portal supplement, not the originally proposed matched or probability-sampled external benchmark.

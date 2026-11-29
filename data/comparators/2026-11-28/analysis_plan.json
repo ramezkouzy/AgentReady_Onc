@@ -1,0 +1,52 @@
+{
+  "version": "comparator-panel-1.0",
+  "frozen_utc": "2026-11-29T01:32:30.019287+00:00",
+  "seed": 20261128,
+  "panel_sizes": {
+    "oncology_reference": 12,
+    "consumer_finance": 20,
+    "consumer_travel_retail": 20
+  },
+  "sampling": "Purpose-selected convenience panels fixed before study-client collection. Familiar prominent consumer brands, not a verified top-traffic ranking. No replacement of blocked or unsuccessful sites. Official-site reconnaissance is not scored and used no outcome-based substitutions.",
+  "primary_endpoints": [
+    "raw HTTP 401/403/429 or challenge signature",
+    "browser 401/403/429 or challenge signature",
+    "raw/browser interpretable HTML",
+    "robots exact-path retrieval allowance",
+    "Markdown negotiation",
+    "llms.txt within frozen approximate-token ceiling",
+    "useful Link header",
+    "finite protocol panel plus WebMCP"
+  ],
+  "blocking_definition": "Observed study-client restriction proxy: HTTP 401/403/429 or challenge_signature. Other server errors, transport errors and non-HTML responses are separate. Never label every failed response a WAF or infer vendor/intent.",
+  "confidence": "Report observed numerator, determinate denominator, unknowns and 95% Wilson intervals for binary endpoints. These are descriptive intervals conditional on a selected panel, not population estimates.",
+  "composite": "Unchanged 15-component 0-100 index secondary only. Additional sector-neutral sensitivity excludes the eight-point healthcare JSON-LD component and scales the remaining 92 possible points to 100; requires all remaining 14 observed. Original oncology scores are not modified.",
+  "oncology_comparison": "Deduplicate 1180 valid normalized requested oncology addresses. Frozen collect.mjs core outcomes are directly comparable. Supplemented resource/composite results remain mixed-provider/mixed-wave; additionally report direct-resource-only evidence and root-request strata, without extrapolating that selected missing-variable subset.",
+  "root_scope": "Use retained observed final HTTP document (browser final only if HTTP unavailable), otherwise requested URL. Mark inconsistent HTTP/browser final documents. Exact-path robots evaluation. No invented corrections or follow-link crawl.",
+  "resource_collection": "Unchanged targeted_composite.mjs and targeted_protocol.json. Initial Link GET because collect.mjs does not save Link headers; robots, llms, Markdown, four sitemap paths and frozen seven protocol paths (plus path-qualified protected resource). Up to four same-origin Sitemap directives; no external sitemap fetch or XML crawling. All attempts retained; one attempt per endpoint, no retries in this comparator wave.",
+  "completion": "No imputation of access/transport failures as absence. Every planned valid job must have a saved record; unresolved cells retained with source and reason. No repeated oncology Lighthouse or Cloudflare scans; no new vendor scans for comparators.",
+  "limitations": [
+    "small convenience sample; no population/universality claim",
+    "no verified traffic-ranking inclusion threshold",
+    "homepage-versus-listed-oncology-path selection",
+    "oncology historical and comparator later collection dates",
+    "provider versus direct validator heterogeneity for retained oncology resources",
+    "shared NIH affiliation and other possible corporate/technical dependence",
+    "banking and healthcare do not have equivalent regulatory frameworks",
+    "no login, form, task-completion, clinical-accuracy or full protocol-conformance test"
+  ],
+  "code_sha256": {
+    "expanded_audit/collect.mjs": "29f6fee47f985b4ab0ac9a7082c1b36f59121819aaa99a5321e97073b2430c63",
+    "expanded_audit/extract.mjs": "2fb970d4713d15fb0270b9b57e57dce04c94e4e2864fd56dcc1af052cd66a70f",
+    "expanded_audit/target.mjs": "67eda50530cc986b6e7078e6e6d2a83fb1bdc62f71a5f187fda98af361c65e45",
+    "expanded_audit/targeted_composite.mjs": "1f1ee7a5c4b9ed2e2d6058b1b4acd27bde359e1a2ce77876dbf0797412c4aa12",
+    "analysis/recovery_html.py": "9598253bab5dc317cb09110d0153c3ac1f9cbc9e06456c6f09e73583f1a2e08a",
+    "analysis/recovery_resources.py": "6f9586a8737e1f969cbc94a574dbe8e6129bfbc16df255337597c79a9acbd5bf",
+    "analysis/composite_measures.py": "f28e05cf7777beb4c54598ee478a141f98ba3c005fae2d99c1c70b70db214c4d"
+  },
+  "references": [
+    "https://banks.data.fdic.gov/bankfind-suite/bankfind",
+    "https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-discover/",
+    "https://developers.cloudflare.com/radar/glossary/"
+  ]
+}

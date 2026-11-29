@@ -1,0 +1,22 @@
+{
+  "schema": "aro.targeted-composite/1",
+  "fingerprint": "4e7c06e0d2dcfb9de730bbfa64d0d9f9043dbcf9bd2d535eed6a4edcd8d529ca",
+  "started_utc": "2026-11-29T01:39:38.893Z",
+  "job_count": 31,
+  "code_sha256": "1f1ee7a5c4b9ed2e2d6058b1b4acd27bde359e1a2ce77876dbf0797412c4aa12",
+  "jobs_sha256": "b89f0444a64ccd93fa181dd161f42de77c75025dc0ea4aa619bc01e3ce6c7a16",
+  "protocol_sha256": "672139d17f30f208c3757e63568c650b7e36a980d191dc442d3dcb0c8f860527",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.37 Safari/537.36 AgentReadyOncologyResearch/1.1.1",
+  "node": "v22.14.0",
+  "chrome": "158.0.8127.37",
+  "lighthouse_scans": 0,
+  "cloudflare_scans": 0,
+  "finished_utc": "2026-11-29T01:41:06.358Z",
+  "completed_this_invocation": 31,
+  "skipped": 0,
+  "outcomes": {
+    "200": 22,
+    "403": 4,
+    "network_error": 5
+  }
+}

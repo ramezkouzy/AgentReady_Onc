@@ -70,3 +70,18 @@ assert len(observations) == 4896
 assert len({r['record']['job_id'] for r in observations}) == len(observations)
 assert all('\n' not in ((r['record'].get('response') or {}).get('error') or '') for r in observations)
 print(json.dumps({'recovered_strict_scores': 636, 'qualified_scores': 693, 'provenance_cells': len(provenance), 'remaining_unknown_cells': len(residual), 'unique_collection_jobs': len(observations), 'original_complete_scores_unchanged': True, 'vendor_scans_repeated': 0}, indent=2))
+
+comparators = read('data/comparators/2026-11-28/comparator_url_measurements.csv')
+comparator_cells = read('data/comparators/2026-11-28/comparator_component_provenance.csv')
+assert len(comparators) == 52 and len({r['page_id'] for r in comparators}) == 52
+assert len(comparator_cells) == 780 and len({(r['page_id'], r['component']) for r in comparator_cells}) == 780
+from collections import Counter
+assert Counter(r['panel'] for r in comparators) == {'oncology_reference': 12, 'consumer_finance': 20, 'consumer_travel_retail': 20}
+assert Counter(r['panel'] for r in comparators if r['strict_composite']) == {'oncology_reference': 8, 'consumer_finance': 10, 'consumer_travel_retail': 5}
+obs = [json.loads(line) for line in gzip.decompress((ROOT / 'data/comparators/2026-11-28/direct_observations.jsonl.gz').read_bytes()).decode().splitlines()]
+assert len(obs) == 877
+resource_ids = [r['record']['job_id'] for r in obs if 'job_id' in r['record']]
+assert len(resource_ids) == len(set(resource_ids)) == 825
+summary = json.loads((ROOT / 'data/comparators/2026-11-28/measurement_summary.json').read_text())
+assert summary['collection_complete'] and summary['planned_resource_jobs'] == summary['completed_resource_records'] == 825
+print(json.dumps({'comparator_portals': 52, 'completed_resource_jobs': 825, 'comparator_component_cells': 780, 'strict_comparator_scores': 23, 'no_repeated_resource_job_ids': True}, indent=2))

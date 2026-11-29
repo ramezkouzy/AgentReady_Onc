@@ -1,0 +1,886 @@
+[
+  {
+    "page_id": "x-77259b2de3a96b6c",
+    "panel": "oncology_reference",
+    "name": "National Cancer Institute",
+    "target_url": "https://www.cancer.gov/",
+    "listed_url": "https://www.cancer.gov/",
+    "subtype": "federal",
+    "organization_cluster": "NIH",
+    "requested_host": "www.cancer.gov",
+    "domain_site_ids": [
+      "cancer.gov"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.cancer.gov/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-7ca3c47b5be8a002",
+    "panel": "oncology_reference",
+    "name": "American Cancer Society",
+    "target_url": "https://www.cancer.org/",
+    "listed_url": "https://www.cancer.org/",
+    "subtype": "advocacy",
+    "organization_cluster": "ACS",
+    "requested_host": "www.cancer.org",
+    "domain_site_ids": [
+      "cancer.org"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.cancer.org/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-b3374df4c5690965",
+    "panel": "oncology_reference",
+    "name": "American Society of Clinical Oncology",
+    "target_url": "https://www.asco.org/",
+    "listed_url": "https://www.asco.org/",
+    "subtype": "professional",
+    "organization_cluster": "ASCO",
+    "requested_host": "www.asco.org",
+    "domain_site_ids": [
+      "asco.org"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.asco.org/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-00d94c7d95d005bb",
+    "panel": "oncology_reference",
+    "name": "National Comprehensive Cancer Network",
+    "target_url": "https://www.nccn.org/",
+    "listed_url": "https://www.nccn.org/",
+    "subtype": "professional",
+    "organization_cluster": "NCCN",
+    "requested_host": "www.nccn.org",
+    "domain_site_ids": [
+      "nccn.org"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.nccn.org/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-30aef3a4a3499e39",
+    "panel": "oncology_reference",
+    "name": "ClinicalTrials.gov",
+    "target_url": "https://clinicaltrials.gov/",
+    "listed_url": "https://clinicaltrials.gov/",
+    "subtype": "federal",
+    "organization_cluster": "NIH",
+    "requested_host": "clinicaltrials.gov",
+    "domain_site_ids": [
+      "clinicaltrials.gov"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://clinicaltrials.gov/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-b5c782d1c6d2015d",
+    "panel": "oncology_reference",
+    "name": "CDC Cancer",
+    "target_url": "https://www.cdc.gov/cancer/index.html",
+    "listed_url": "https://www.cdc.gov/cancer/index.html",
+    "subtype": "federal",
+    "organization_cluster": "CDC",
+    "requested_host": "www.cdc.gov",
+    "domain_site_ids": [
+      "cdc.gov"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": true,
+    "selection_source_url": "https://www.cdc.gov/cancer/index.html",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-fd487c4896e2f689",
+    "panel": "oncology_reference",
+    "name": "MedlinePlus Cancer",
+    "target_url": "https://medlineplus.gov/cancer.html",
+    "listed_url": "https://medlineplus.gov/cancer.html",
+    "subtype": "federal",
+    "organization_cluster": "NIH",
+    "requested_host": "medlineplus.gov",
+    "domain_site_ids": [
+      "medlineplus.gov"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": true,
+    "selection_source_url": "https://medlineplus.gov/cancer.html",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-74cbe7862bad023c",
+    "panel": "oncology_reference",
+    "name": "Leukemia & Lymphoma Society",
+    "target_url": "https://www.lls.org/",
+    "listed_url": "https://www.lls.org/",
+    "subtype": "advocacy",
+    "organization_cluster": "LLS",
+    "requested_host": "www.lls.org",
+    "domain_site_ids": [
+      "lls.org"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.lls.org/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-b0c9a12691760e2d",
+    "panel": "oncology_reference",
+    "name": "Pancreatic Cancer Action Network",
+    "target_url": "https://pancan.org/",
+    "listed_url": "https://pancan.org/",
+    "subtype": "advocacy",
+    "organization_cluster": "PanCAN",
+    "requested_host": "pancan.org",
+    "domain_site_ids": [
+      "pancan.org"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://pancan.org/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-e21878e3a1cc4f41",
+    "panel": "oncology_reference",
+    "name": "LUNGevity Foundation",
+    "target_url": "https://www.lungevity.org/",
+    "listed_url": "https://www.lungevity.org/",
+    "subtype": "advocacy",
+    "organization_cluster": "LUNGevity",
+    "requested_host": "www.lungevity.org",
+    "domain_site_ids": [
+      "lungevity.org"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.lungevity.org/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-bd7410e9a41d1205",
+    "panel": "oncology_reference",
+    "name": "Breastcancer.org",
+    "target_url": "https://www.breastcancer.org/",
+    "listed_url": "https://www.breastcancer.org/",
+    "subtype": "advocacy",
+    "organization_cluster": "Breastcancer.org",
+    "requested_host": "www.breastcancer.org",
+    "domain_site_ids": [
+      "breastcancer.org"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.breastcancer.org/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-3af80c40a6c8b0a6",
+    "panel": "oncology_reference",
+    "name": "CancerCare",
+    "target_url": "https://www.cancercare.org/",
+    "listed_url": "https://www.cancercare.org/",
+    "subtype": "advocacy",
+    "organization_cluster": "CancerCare",
+    "requested_host": "www.cancercare.org",
+    "domain_site_ids": [
+      "cancercare.org"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.cancercare.org/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-dc71eae379335a99",
+    "panel": "consumer_finance",
+    "name": "Chase",
+    "target_url": "https://www.chase.com/",
+    "listed_url": "https://www.chase.com/",
+    "subtype": "bank",
+    "organization_cluster": "JPMorgan Chase",
+    "requested_host": "www.chase.com",
+    "domain_site_ids": [
+      "chase.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.chase.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-7b775fa206d07631",
+    "panel": "consumer_finance",
+    "name": "Bank of America",
+    "target_url": "https://www.bankofamerica.com/",
+    "listed_url": "https://www.bankofamerica.com/",
+    "subtype": "bank",
+    "organization_cluster": "Bank of America",
+    "requested_host": "www.bankofamerica.com",
+    "domain_site_ids": [
+      "bankofamerica.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.bankofamerica.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-68de7de79f1a289f",
+    "panel": "consumer_finance",
+    "name": "Wells Fargo",
+    "target_url": "https://www.wellsfargo.com/",
+    "listed_url": "https://www.wellsfargo.com/",
+    "subtype": "bank",
+    "organization_cluster": "Wells Fargo",
+    "requested_host": "www.wellsfargo.com",
+    "domain_site_ids": [
+      "wellsfargo.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.wellsfargo.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-3b3a311763e782cf",
+    "panel": "consumer_finance",
+    "name": "Citi",
+    "target_url": "https://www.citi.com/",
+    "listed_url": "https://www.citi.com/",
+    "subtype": "bank",
+    "organization_cluster": "Citigroup",
+    "requested_host": "www.citi.com",
+    "domain_site_ids": [
+      "citi.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.citi.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-703174ef3abaa27e",
+    "panel": "consumer_finance",
+    "name": "U.S. Bank",
+    "target_url": "https://www.usbank.com/",
+    "listed_url": "https://www.usbank.com/",
+    "subtype": "bank",
+    "organization_cluster": "US Bancorp",
+    "requested_host": "www.usbank.com",
+    "domain_site_ids": [
+      "usbank.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.usbank.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-34f8b49eff665360",
+    "panel": "consumer_finance",
+    "name": "PNC",
+    "target_url": "https://www.pnc.com/",
+    "listed_url": "https://www.pnc.com/",
+    "subtype": "bank",
+    "organization_cluster": "PNC",
+    "requested_host": "www.pnc.com",
+    "domain_site_ids": [
+      "pnc.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.pnc.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-50ba697e87554ae9",
+    "panel": "consumer_finance",
+    "name": "Truist",
+    "target_url": "https://www.truist.com/",
+    "listed_url": "https://www.truist.com/",
+    "subtype": "bank",
+    "organization_cluster": "Truist",
+    "requested_host": "www.truist.com",
+    "domain_site_ids": [
+      "truist.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.truist.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-0483abeb10e6a9a0",
+    "panel": "consumer_finance",
+    "name": "Capital One",
+    "target_url": "https://www.capitalone.com/",
+    "listed_url": "https://www.capitalone.com/",
+    "subtype": "bank",
+    "organization_cluster": "Capital One",
+    "requested_host": "www.capitalone.com",
+    "domain_site_ids": [
+      "capitalone.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.capitalone.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-5ed3f879172191e5",
+    "panel": "consumer_finance",
+    "name": "TD Bank US",
+    "target_url": "https://www.td.com/us/en/personal-banking",
+    "listed_url": "https://www.td.com/us/en/personal-banking",
+    "subtype": "bank",
+    "organization_cluster": "TD",
+    "requested_host": "www.td.com",
+    "domain_site_ids": [
+      "td.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": true,
+    "selection_source_url": "https://www.td.com/us/en/personal-banking",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-346206890b8691a5",
+    "panel": "consumer_finance",
+    "name": "BMO US",
+    "target_url": "https://www.bmo.com/en-us/main/personal/",
+    "listed_url": "https://www.bmo.com/en-us/main/personal/",
+    "subtype": "bank",
+    "organization_cluster": "BMO",
+    "requested_host": "www.bmo.com",
+    "domain_site_ids": [
+      "bmo.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": true,
+    "selection_source_url": "https://www.bmo.com/en-us/main/personal/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-4e8b05228c17389d",
+    "panel": "consumer_finance",
+    "name": "Citizens",
+    "target_url": "https://www.citizensbank.com/",
+    "listed_url": "https://www.citizensbank.com/",
+    "subtype": "bank",
+    "organization_cluster": "Citizens",
+    "requested_host": "www.citizensbank.com",
+    "domain_site_ids": [
+      "citizensbank.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.citizensbank.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-bdb1bf866e43c7b7",
+    "panel": "consumer_finance",
+    "name": "Fifth Third",
+    "target_url": "https://www.53.com/",
+    "listed_url": "https://www.53.com/",
+    "subtype": "bank",
+    "organization_cluster": "Fifth Third",
+    "requested_host": "www.53.com",
+    "domain_site_ids": [
+      "53.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.53.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-3c6ae15fe75102ab",
+    "panel": "consumer_finance",
+    "name": "Huntington",
+    "target_url": "https://www.huntington.com/",
+    "listed_url": "https://www.huntington.com/",
+    "subtype": "bank",
+    "organization_cluster": "Huntington",
+    "requested_host": "www.huntington.com",
+    "domain_site_ids": [
+      "huntington.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.huntington.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-1fbb97ff3bac4974",
+    "panel": "consumer_finance",
+    "name": "KeyBank",
+    "target_url": "https://www.key.com/",
+    "listed_url": "https://www.key.com/",
+    "subtype": "bank",
+    "organization_cluster": "KeyCorp",
+    "requested_host": "www.key.com",
+    "domain_site_ids": [
+      "key.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.key.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-b40f7f8dc82ca87a",
+    "panel": "consumer_finance",
+    "name": "Regions",
+    "target_url": "https://www.regions.com/",
+    "listed_url": "https://www.regions.com/",
+    "subtype": "bank",
+    "organization_cluster": "Regions",
+    "requested_host": "www.regions.com",
+    "domain_site_ids": [
+      "regions.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.regions.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-241db037a3d9e086",
+    "panel": "consumer_finance",
+    "name": "Ally",
+    "target_url": "https://www.ally.com/",
+    "listed_url": "https://www.ally.com/",
+    "subtype": "bank",
+    "organization_cluster": "Ally",
+    "requested_host": "www.ally.com",
+    "domain_site_ids": [
+      "ally.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.ally.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-9f48995a14ee1693",
+    "panel": "consumer_finance",
+    "name": "American Express",
+    "target_url": "https://www.americanexpress.com/",
+    "listed_url": "https://www.americanexpress.com/",
+    "subtype": "consumer_finance",
+    "organization_cluster": "American Express",
+    "requested_host": "www.americanexpress.com",
+    "domain_site_ids": [
+      "americanexpress.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.americanexpress.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-e423297f9e1bf484",
+    "panel": "consumer_finance",
+    "name": "M&T Bank",
+    "target_url": "https://www.mtb.com/",
+    "listed_url": "https://www.mtb.com/",
+    "subtype": "bank",
+    "organization_cluster": "M&T",
+    "requested_host": "www.mtb.com",
+    "domain_site_ids": [
+      "mtb.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.mtb.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-d9c2585935ae56fd",
+    "panel": "consumer_finance",
+    "name": "First Citizens",
+    "target_url": "https://www.firstcitizens.com/",
+    "listed_url": "https://www.firstcitizens.com/",
+    "subtype": "bank",
+    "organization_cluster": "First Citizens",
+    "requested_host": "www.firstcitizens.com",
+    "domain_site_ids": [
+      "firstcitizens.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.firstcitizens.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-ad88f6bd4723f89a",
+    "panel": "consumer_finance",
+    "name": "Santander Bank US",
+    "target_url": "https://www.santanderbank.com/",
+    "listed_url": "https://www.santanderbank.com/",
+    "subtype": "bank",
+    "organization_cluster": "Santander",
+    "requested_host": "www.santanderbank.com",
+    "domain_site_ids": [
+      "santanderbank.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.santanderbank.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-77b186a302352fa8",
+    "panel": "consumer_travel_retail",
+    "name": "Amazon",
+    "target_url": "https://www.amazon.com/",
+    "listed_url": "https://www.amazon.com/",
+    "subtype": "retail",
+    "organization_cluster": "Amazon",
+    "requested_host": "www.amazon.com",
+    "domain_site_ids": [
+      "amazon.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.amazon.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-f1cee2e3108d2375",
+    "panel": "consumer_travel_retail",
+    "name": "Walmart",
+    "target_url": "https://www.walmart.com/",
+    "listed_url": "https://www.walmart.com/",
+    "subtype": "retail",
+    "organization_cluster": "Walmart",
+    "requested_host": "www.walmart.com",
+    "domain_site_ids": [
+      "walmart.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.walmart.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-562d46a4a1dea22b",
+    "panel": "consumer_travel_retail",
+    "name": "Target",
+    "target_url": "https://www.target.com/",
+    "listed_url": "https://www.target.com/",
+    "subtype": "retail",
+    "organization_cluster": "Target",
+    "requested_host": "www.target.com",
+    "domain_site_ids": [
+      "target.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.target.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-1290248fc5ad43d0",
+    "panel": "consumer_travel_retail",
+    "name": "Costco",
+    "target_url": "https://www.costco.com/",
+    "listed_url": "https://www.costco.com/",
+    "subtype": "retail",
+    "organization_cluster": "Costco",
+    "requested_host": "www.costco.com",
+    "domain_site_ids": [
+      "costco.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.costco.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-98024e21f1f95892",
+    "panel": "consumer_travel_retail",
+    "name": "Best Buy",
+    "target_url": "https://www.bestbuy.com/",
+    "listed_url": "https://www.bestbuy.com/",
+    "subtype": "retail",
+    "organization_cluster": "Best Buy",
+    "requested_host": "www.bestbuy.com",
+    "domain_site_ids": [
+      "bestbuy.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.bestbuy.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-1ea66232f2fa7609",
+    "panel": "consumer_travel_retail",
+    "name": "Home Depot",
+    "target_url": "https://www.homedepot.com/",
+    "listed_url": "https://www.homedepot.com/",
+    "subtype": "retail",
+    "organization_cluster": "Home Depot",
+    "requested_host": "www.homedepot.com",
+    "domain_site_ids": [
+      "homedepot.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.homedepot.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-f9e9e06b0fc37602",
+    "panel": "consumer_travel_retail",
+    "name": "Lowe's",
+    "target_url": "https://www.lowes.com/",
+    "listed_url": "https://www.lowes.com/",
+    "subtype": "retail",
+    "organization_cluster": "Lowes",
+    "requested_host": "www.lowes.com",
+    "domain_site_ids": [
+      "lowes.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.lowes.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-4f0783365fcc0c95",
+    "panel": "consumer_travel_retail",
+    "name": "eBay",
+    "target_url": "https://www.ebay.com/",
+    "listed_url": "https://www.ebay.com/",
+    "subtype": "retail",
+    "organization_cluster": "eBay",
+    "requested_host": "www.ebay.com",
+    "domain_site_ids": [
+      "ebay.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.ebay.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-bfc328c769d020b3",
+    "panel": "consumer_travel_retail",
+    "name": "Etsy",
+    "target_url": "https://www.etsy.com/",
+    "listed_url": "https://www.etsy.com/",
+    "subtype": "retail",
+    "organization_cluster": "Etsy",
+    "requested_host": "www.etsy.com",
+    "domain_site_ids": [
+      "etsy.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.etsy.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-cc7c814542ae9768",
+    "panel": "consumer_travel_retail",
+    "name": "IKEA US",
+    "target_url": "https://www.ikea.com/us/en/",
+    "listed_url": "https://www.ikea.com/us/en/",
+    "subtype": "retail",
+    "organization_cluster": "IKEA",
+    "requested_host": "www.ikea.com",
+    "domain_site_ids": [
+      "ikea.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": true,
+    "selection_source_url": "https://www.ikea.com/us/en/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-10e1acb075d17e4d",
+    "panel": "consumer_travel_retail",
+    "name": "Booking.com",
+    "target_url": "https://www.booking.com/",
+    "listed_url": "https://www.booking.com/",
+    "subtype": "travel",
+    "organization_cluster": "Booking Holdings",
+    "requested_host": "www.booking.com",
+    "domain_site_ids": [
+      "booking.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.booking.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-9a934ee910a5b2dc",
+    "panel": "consumer_travel_retail",
+    "name": "Expedia",
+    "target_url": "https://www.expedia.com/",
+    "listed_url": "https://www.expedia.com/",
+    "subtype": "travel",
+    "organization_cluster": "Expedia Group",
+    "requested_host": "www.expedia.com",
+    "domain_site_ids": [
+      "expedia.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.expedia.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-cd70b7f44b045d35",
+    "panel": "consumer_travel_retail",
+    "name": "Airbnb",
+    "target_url": "https://www.airbnb.com/",
+    "listed_url": "https://www.airbnb.com/",
+    "subtype": "travel",
+    "organization_cluster": "Airbnb",
+    "requested_host": "www.airbnb.com",
+    "domain_site_ids": [
+      "airbnb.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.airbnb.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-5b2fc0d2e60c2785",
+    "panel": "consumer_travel_retail",
+    "name": "Marriott",
+    "target_url": "https://www.marriott.com/",
+    "listed_url": "https://www.marriott.com/",
+    "subtype": "travel",
+    "organization_cluster": "Marriott",
+    "requested_host": "www.marriott.com",
+    "domain_site_ids": [
+      "marriott.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.marriott.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-7a1bfbc433016125",
+    "panel": "consumer_travel_retail",
+    "name": "Hilton",
+    "target_url": "https://www.hilton.com/",
+    "listed_url": "https://www.hilton.com/",
+    "subtype": "travel",
+    "organization_cluster": "Hilton",
+    "requested_host": "www.hilton.com",
+    "domain_site_ids": [
+      "hilton.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.hilton.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-ec7c99f34f2e512e",
+    "panel": "consumer_travel_retail",
+    "name": "Delta",
+    "target_url": "https://www.delta.com/",
+    "listed_url": "https://www.delta.com/",
+    "subtype": "travel",
+    "organization_cluster": "Delta",
+    "requested_host": "www.delta.com",
+    "domain_site_ids": [
+      "delta.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.delta.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-15c9c7cc00095b88",
+    "panel": "consumer_travel_retail",
+    "name": "United Airlines",
+    "target_url": "https://www.united.com/",
+    "listed_url": "https://www.united.com/",
+    "subtype": "travel",
+    "organization_cluster": "United Airlines",
+    "requested_host": "www.united.com",
+    "domain_site_ids": [
+      "united.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.united.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-91e4063b1347e36e",
+    "panel": "consumer_travel_retail",
+    "name": "American Airlines",
+    "target_url": "https://www.aa.com/",
+    "listed_url": "https://www.aa.com/",
+    "subtype": "travel",
+    "organization_cluster": "American Airlines",
+    "requested_host": "www.aa.com",
+    "domain_site_ids": [
+      "aa.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.aa.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-b3772d81283effbc",
+    "panel": "consumer_travel_retail",
+    "name": "Southwest",
+    "target_url": "https://www.southwest.com/",
+    "listed_url": "https://www.southwest.com/",
+    "subtype": "travel",
+    "organization_cluster": "Southwest",
+    "requested_host": "www.southwest.com",
+    "domain_site_ids": [
+      "southwest.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.southwest.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  },
+  {
+    "page_id": "x-2628a1730e5d2396",
+    "panel": "consumer_travel_retail",
+    "name": "Uber",
+    "target_url": "https://www.uber.com/",
+    "listed_url": "https://www.uber.com/",
+    "subtype": "consumer_transport",
+    "organization_cluster": "Uber",
+    "requested_host": "www.uber.com",
+    "domain_site_ids": [
+      "uber.com"
+    ],
+    "url_eligible": true,
+    "listed_has_path_or_query": false,
+    "selection_source_url": "https://www.uber.com/",
+    "selection_rationale": "Purpose-selected public institutional/consumer portal; no selection on study-client outcomes; not a probability or traffic-ranked sample"
+  }
+]

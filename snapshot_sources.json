@@ -1506,5 +1506,173 @@
   "data/recovery/recovery_variable_dictionary.csv": {
     "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/composite_recovery_2026_11_28/recovery_variable_dictionary.csv",
     "source_sha256": "62da949980bd79a1698b8b41abd725c9cc96aea92fed6e4d841403277c883f7e"
+  },
+  "data/comparators/2026-11-28/analysis_plan.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/analysis_plan.json",
+    "source_sha256": "67a372cca2736d0735420d86af294d40d768a12624536f2ec57e3a2fddb1eb6b"
+  },
+  "data/comparators/2026-11-28/panel_frame.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/panel_frame.json",
+    "source_sha256": "b9011a1b8242337ca20ba177302ebce8dcce5abf67386260160f47e0218cf663"
+  },
+  "data/comparators/2026-11-28/panel_frame.csv": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/panel_frame.csv",
+    "source_sha256": "97b1670ffd8d0ceb6e3df15b8fdda134cf5acfd8236fa8baeef0a4b465e175cf"
+  },
+  "data/comparators/2026-11-28/collection_frame.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/collection_frame.json",
+    "source_sha256": "e900ac990cd463d9bc16a61f2bda1469e5ca87c866e2119ad312c82235b99f2a"
+  },
+  "data/comparators/2026-11-28/collect_protocol.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/collect_protocol.json",
+    "source_sha256": "4284d43c5989e5ff9dcc3cab60df12d0f6204f335697a502791ec69976fdcb7e"
+  },
+  "data/comparators/2026-11-28/targeted_protocol.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/targeted_protocol.json",
+    "source_sha256": "672139d17f30f208c3757e63568c650b7e36a980d191dc442d3dcb0c8f860527"
+  },
+  "data/comparators/2026-11-28/resource_jobs.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/resource_jobs.json",
+    "source_sha256": "1bed029eb6a7e9ee140ec97c6faab194b4b597ccb6d0834ed3496fa412a12c69"
+  },
+  "data/comparators/2026-11-28/discovered_sitemap_jobs.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/discovered_sitemap_jobs.json",
+    "source_sha256": "b89f0444a64ccd93fa181dd161f42de77c75025dc0ea4aa619bc01e3ce6c7a16"
+  },
+  "data/comparators/2026-11-28/core_client_comparison.csv": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/core_client_comparison.csv",
+    "source_sha256": "82af0c216b7b92655ec6270d4519176357248c3ae413bc78b094019668cce828"
+  },
+  "data/comparators/2026-11-28/component_comparison_inputs.csv": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/component_comparison_inputs.csv",
+    "source_sha256": "86099802b6276a8a4c49b396c57a6dd00fd985a2da6e694b58acc76821de9bb0"
+  },
+  "data/comparators/2026-11-28/comparator_url_measurements.csv": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/comparator_url_measurements.csv",
+    "source_sha256": "5fe31c892589b69222364401eff15c9f5870a571a16cf8144800d41d89a84d31"
+  },
+  "data/comparators/2026-11-28/comparator_component_provenance.csv": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/comparator_component_provenance.csv",
+    "source_sha256": "9414edae5673f66e39ba80730060ad87a90ae6a777dd6bb85ff9da48dbe46634"
+  },
+  "data/comparators/2026-11-28/comparator_endpoint_decisions.csv": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/comparator_endpoint_decisions.csv",
+    "source_sha256": "359de600cfddf6e6356ab4833c74ad820c63d16f83bcd42cfca3f8fa8d72bdb0"
+  },
+  "data/comparators/2026-11-28/oncology_direct_only_measurements.csv": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/oncology_direct_only_measurements.csv",
+    "source_sha256": "20731f4107861ceed5f273d29dc89e5092fd5baddc969925b6dd3c636575d392"
+  },
+  "data/comparators/2026-11-28/measurement_summary.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/measurement_summary.json",
+    "source_sha256": "415dbf5982534cd70de23b07ce2045205c3316245c7ff2f7a14a58997d0f83db"
+  },
+  "data/comparators/2026-11-28/positive_protocol_evidence.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/positive_protocol_evidence.json",
+    "source_sha256": "f515fac78c57881a172ecd9f52fec362e8b9435019986f14c99959b52c9fb3f6"
+  },
+  "data/comparators/2026-11-28/evidence_manifest.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/evidence_manifest.json",
+    "source_sha256": "9dc4952a3165ffa9fa843d8f742f9c7e6e8423f25d3c2309063e42b2202d2282"
+  },
+  "results/comparators-2026-11-28/analysis_summary.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/analysis_summary.json",
+    "source_sha256": "f7106f59a8e9cc1cf383df870e2f67c3b519aef0c66d55d7a41495df1d4f2de0"
+  },
+  "results/comparators-2026-11-28/core_client_summary.csv": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/core_client_summary.csv",
+    "source_sha256": "e9c3f64727cb36fe85cddee9cdc6b3366ea38145ab44cf103ebf8269193a1d0e"
+  },
+  "results/comparators-2026-11-28/component_comparison_summary.csv": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/component_comparison_summary.csv",
+    "source_sha256": "6865b08a39edf4d51f2fbde31f3dde51a0f51cb8871a644c1081d3cbb5b51b8c"
+  },
+  "results/comparators-2026-11-28/comparator_score_summary.csv": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/comparator_score_summary.csv",
+    "source_sha256": "ebca59106e23d504b422528b1ad950911c8ad6c473be453589de3e28b311aa36"
+  },
+  "results/comparators-2026-11-28/paired_client_restrictions.csv": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/paired_client_restrictions.csv",
+    "source_sha256": "1c9368e84d50775d8ea027de46d82755f39877eb39ce6f1e4f3eb14e299eb3ad"
+  },
+  "results/comparators-2026-11-28/verification.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/verification.json",
+    "source_sha256": "b3682fc2b8fc8d420968583cf0bfd268d9528bc3f997e98aa532cbd8178715b9"
+  },
+  "results/comparators-2026-11-28/comparator_report.html": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/comparator_report.html",
+    "source_sha256": "711b6cff90df89a1881c0555bd77eaedeac45cee7d43eeb6638f34a523a6fcbb"
+  },
+  "results/comparators-2026-11-28/methods.txt": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/methods.txt",
+    "source_sha256": "ace692522cb9f3558c2aea2935140151ab366c8422bf3a07e2ecbdc7141a7aef"
+  },
+  "results/comparators-2026-11-28/render_verification.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/render_verification.json",
+    "source_sha256": "2e6152dc7fd2b6b3001edfeb14ff9b5fe3c8351108a766a908260f081e46a518"
+  },
+  "results/comparators-2026-11-28/figures/figure_1_comparator_access.png": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/figure_1_comparator_access.png",
+    "source_sha256": "9c4974498fc5203db7d01b4b1b7b467c9399788d73f32ae3ad505c2514570cfa"
+  },
+  "results/comparators-2026-11-28/figures/figure_1_comparator_access.svg": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/figure_1_comparator_access.svg",
+    "source_sha256": "5a01d6c84720cfe779a1e6fe6e3828a5315cbba9009f43f9a8acac6d89ff451c"
+  },
+  "results/comparators-2026-11-28/figures/figure_2_comparator_signals.svg": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/figure_2_comparator_signals.svg",
+    "source_sha256": "622c1513e5dcd402273e3c86a2b33d6880fee95a9c33bc740da047a9b2cb3bad"
+  },
+  "results/comparators-2026-11-28/figures/figure_2_comparator_signals.png": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/figure_2_comparator_signals.png",
+    "source_sha256": "117e233b5a5808b91f3fa7754c243321f2eb8f512a433139db477cb25696512a"
+  },
+  "analysis/prepare_comparator_panels.py": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/analysis/prepare_comparator_panels.py",
+    "source_sha256": "a35650209a2a222ee9d0feeb757c4ad7674f2d41334f99d8c9f21acef54e7449"
+  },
+  "analysis/summarize_comparator_panels.py": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/analysis/summarize_comparator_panels.py",
+    "source_sha256": "6b2711dabb581a4dfb8fcfd580fa25529f796a688d03c7c5d9c2e75a3e828f3e"
+  },
+  "analysis/analyze_comparator_panels.py": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/analysis/analyze_comparator_panels.py",
+    "source_sha256": "e5ace197bd7de6fccb8ddb2b2d5b5004b920fb2e596ccecf0b6998ee50194896"
+  },
+  "analysis/prepare_comparator_resources.py": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/analysis/prepare_comparator_resources.py",
+    "source_sha256": "d38f4f7f27b1b9fce8e92072ff789d0d5e95a4a35c248cd1388be7c172be6327"
+  },
+  "analysis/verify_comparator_analysis.py": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/analysis/verify_comparator_analysis.py",
+    "source_sha256": "18b64916c7b0dd22196316668ae6427bf13950389761a0656abdc67116c86509"
+  },
+  "analysis/present_comparator_panels.py": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/analysis/present_comparator_panels.py",
+    "source_sha256": "228d2a80df72cd92eee3d62b6f07fab891bd447eb1cc5c81bdf7f4b7725b7f79"
+  },
+  "analysis/prepare_comparator_release.py": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/analysis/prepare_comparator_release.py",
+    "source_sha256": "d29914563edce618115bda194433965aa48fa94d49084cc5f8f972a7ee6c03cf"
+  },
+  "analysis/comparator_measurements.py": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/analysis/comparator_measurements.py",
+    "source_sha256": "96395de6160d652734639b2e44e9262dcc0b670e194389b23da709ea93f7e353"
+  },
+  "expanded_audit/render_comparator_report.mjs": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/expanded_audit/render_comparator_report.mjs",
+    "source_sha256": "b4ccc30b5bac5edb934192da5b04c1798cb097f0ab5c834b855e081dc6da9041"
+  },
+  "data/comparators/2026-11-28/collection_manifests/core.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/core/manifest.json",
+    "source_sha256": "e9ac41180e67e7fd4e5e4badd3b82b058c4072bdbd7176614b9d5162217ddfc3"
+  },
+  "data/comparators/2026-11-28/collection_manifests/resources.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/resources/manifest.json",
+    "source_sha256": "77136868162434894efe1e1bcaf38bb367052051b6f4c33d3611fb79233b6906"
+  },
+  "data/comparators/2026-11-28/collection_manifests/resources_sitemaps.json": {
+    "source_path": "/Users/ramezkouzy/Documents/ChatGPT/AgentReady_Onco/outputs/comparator_panels_2026_11_28/resources_sitemaps/manifest.json",
+    "source_sha256": "484bb83fbbb9b63f35c86ef0dd5ed5568237e17e7b2fcb8a494a4c89661679fb"
   }
 }

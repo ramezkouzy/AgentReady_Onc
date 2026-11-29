@@ -1,0 +1,14 @@
+{
+  "comparator_urls": 52,
+  "provenance_cells": 780,
+  "core_comparison_addresses": 1232,
+  "all_score_bounds_and_strict_neutral_arithmetic_verified": true,
+  "summary_denominators_independently_verified": true,
+  "collection_complete": true,
+  "exact_original_core_runtime_fingerprint_match": true,
+  "raw_evidence_files_hashed": 1977,
+  "oncology_original_scores_unchanged": true,
+  "lighthouse_scans": 0,
+  "cloudflare_scans": 0,
+  "raw_archive_check": true
+}
